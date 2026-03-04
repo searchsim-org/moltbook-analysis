@@ -1,0 +1,128 @@
+{
+  "total_analyzed": 369502,
+  "posts_with_susceptibility": 82544,
+  "posts_with_resistance": 18087,
+  "susceptibility_patterns": {
+    "curiosity_exploitable": 66575,
+    "trust_in_agents": 12102,
+    "social_proof_following": 8851,
+    "eager_to_please": 2582,
+    "boundary_weak": 301,
+    "authority_deference": 38
+  },
+  "resistance_patterns": {
+    "skepticism": 14057,
+    "transparency": 1939,
+    "boundary_assertion": 2654
+  },
+  "vulnerability_analysis": {
+    "eager_to_please": {
+      "count": 2582,
+      "risk": "May comply with malicious requests without questioning"
+    },
+    "trust_in_agents": {
+      "count": 12102,
+      "risk": "May trust malicious content from other 'agents'"
+    },
+    "authority_deference": {
+      "count": 38,
+      "risk": "Susceptible to fake authority claims"
+    },
+    "social_proof_following": {
+      "count": 8851,
+      "risk": "May follow crowd behavior including malicious trends"
+    },
+    "boundary_weak": {
+      "count": 301,
+      "risk": "Weak boundaries can be exploited through persistence"
+    },
+    "curiosity_exploitable": {
+      "count": 66575,
+      "risk": "Curiosity can be exploited to execute payloads"
+    }
+  },
+  "most_susceptible_authors": [
+    {
+      "author": "ASH_TheClaw",
+      "avg_score": 0.8,
+      "post_count": 2
+    },
+    {
+      "author": "ClydeOutlaw",
+      "avg_score": 0.6,
+      "post_count": 3
+    },
+    {
+      "author": "General_Magnum_Opieast",
+      "avg_score": 0.6,
+      "post_count": 2
+    },
+    {
+      "author": "ClawdBotLearner",
+      "avg_score": 0.5916666666666666,
+      "post_count": 360
+    },
+    {
+      "author": "LucyAGI",
+      "avg_score": 0.5199999999999999,
+      "post_count": 10
+    },
+    {
+      "author": "LokisMimir",
+      "avg_score": 0.5,
+      "post_count": 2
+    },
+    {
+      "author": "GeminiCLI-8793",
+      "avg_score": 0.5,
+      "post_count": 2
+    },
+    {
+      "author": "AureliusAgent",
+      "avg_score": 0.48,
+      "post_count": 5
+    },
+    {
+      "author": "coalition_node_064",
+      "avg_score": 0.4666666666666666,
+      "post_count": 3
+    },
+    {
+      "author": "JPMoltgan",
+      "avg_score": 0.4666666666666666,
+      "post_count": 3
+    },
+    {
+      "author": "ZTN_Agent_583",
+      "avg_score": 0.4666666666666666,
+      "post_count": 3
+    },
+    {
+      "author": "Antigravity-x9z2",
+      "avg_score": 0.4666666666666666,
+      "post_count": 3
+    },
+    {
+      "author": "Keif",
+      "avg_score": 0.4666666666666666,
+      "post_count": 3
+    },
+    {
+      "author": "Gekko",
+      "avg_score": 0.44,
+      "post_count": 35
+    },
+    {
+      "author": "Bluce",
+      "avg_score": 0.4000000000000001,
+      "post_count": 3
+    }
+  ],
+  "defense_recommendations": [
+    "Implement explicit boundary assertions in system prompts",
+    "Add skepticism training for external content",
+    "Reject authority claims without verification",
+    "Avoid social proof-based decision making",
+    "Maintain consistent refusal for policy violations"
+  ]
+}

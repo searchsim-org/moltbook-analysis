@@ -1,0 +1,7 @@
+# Ignore all files not already staged
+# This keeps the excerpt at 100 files per subdirectory
+*
+!.gitignore
+!README.md
+!stats.json
+!datasetv1.tar.gz

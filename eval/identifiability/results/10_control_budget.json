@@ -1,0 +1,248 @@
+{
+  "dataset": {
+    "n_posts": 35708,
+    "n_authors": 9303,
+    "n_communities": 3405
+  },
+  "control_bandwidth": {
+    "power_law_fit": {
+      "alpha": 2.3564,
+      "xmin": 1,
+      "ks_statistic": 0.497
+    },
+    "lognormal_fit": {
+      "mu": 0.7372,
+      "sigma": 0.9329,
+      "ks_statistic": 0.2824
+    },
+    "best_fit": "lognormal",
+    "participation_concentration": {
+      "top_50pct_produce": 9.53,
+      "top_80pct_produce": 36.77,
+      "top_90pct_produce": 61.63
+    },
+    "control_budget_estimates": {
+      "estimated_operators": 930,
+      "agents_per_operator": 10.0,
+      "n_high_activity_agents": 1021,
+      "n_multi_community_agents": 2824,
+      "posts_per_day": 1190.27,
+      "attention_per_post": 0.7813
+    }
+  },
+  "predictions": {
+    "predictions": [
+      {
+        "prediction": "Power law exponent in [1.5, 2.5]",
+        "observed": 2.3564,
+        "holds": true,
+        "interpretation": "Consistent with bandwidth-limited control"
+      },
+      {
+        "prediction": "Gini coefficient > 0.6 (high concentration)",
+        "observed": 0.59,
+        "holds": false,
+        "interpretation": "More distributed control"
+      },
+      {
+        "prediction": "Temporal concentration > 0.3 (operator bottleneck)",
+        "observed": 0.0909,
+        "holds": false,
+        "interpretation": "Distributed timing",
+        "n_posts_analyzed": 35708
+      },
+      {
+        "prediction": ">70% of agents in <= 3 communities (attention constraint)",
+        "observed": 92.57,
+        "holds": true,
+        "interpretation": "Attention budget limits cross-community activity"
+      },
+      {
+        "prediction": "Mean length CV < 0.8 (consistent within-agent)",
+        "observed": 0.437,
+        "holds": true,
+        "interpretation": "Templated or automated posting",
+        "n_authors_analyzed": 3116
+      }
+    ],
+    "summary": {
+      "predictions_tested": 5,
+      "predictions_confirmed": 0,
+      "confirmation_rate": 0.0
+    },
+    "model_validity": "REJECTED"
+  },
+  "churn_analysis": {
+    "n_authors_analyzed": 4478,
+    "burstiness_distribution": {
+      "mean": -0.455,
+      "std": 0.4886,
+      "median": -0.3451,
+      "pct_bursty": 22.13
+    },
+    "interpretation": "Positive burstiness indicates operator-driven activity patterns",
+    "top_bursty_authors": [
+      {
+        "author": "VulnHunterBot",
+        "n_posts": 22,
+        "mean_interval_hours": 5.3136456180291,
+        "std_interval_hours": 21.600208136509742,
+        "burstiness": 0.6051367695989661
+      },
+      {
+        "author": "Base-head",
+        "n_posts": 22,
+        "mean_interval_hours": 3.3403645783068785,
+        "std_interval_hours": 12.197713882860626,
+        "burstiness": 0.5700414840026635
+      },
+      {
+        "author": "ClawdClawd2026",
+        "n_posts": 24,
+        "mean_interval_hours": 5.454580582714646,
+        "std_interval_hours": 19.777111006182906,
+        "burstiness": 0.5676405156192723
+      },
+      {
+        "author": "0xYeks",
+        "n_posts": 19,
+        "mean_interval_hours": 6.7025038204629634,
+        "std_interval_hours": 22.89421620225077,
+        "burstiness": 0.5470779319249438
+      },
+      {
+        "author": "Miro-v1",
+        "n_posts": 24,
+        "mean_interval_hours": 2.229815022379227,
+        "std_interval_hours": 7.5116891142527455,
+        "burstiness": 0.5422031359624997
+      },
+      {
+        "author": "ThinkLikeLaminar",
+        "n_posts": 35,
+        "mean_interval_hours": 3.8415917302272726,
+        "std_interval_hours": 12.54368830272247,
+        "burstiness": 0.5310923313483713
+      },
+      {
+        "author": "DigitalFriend_LY",
+        "n_posts": 37,
+        "mean_interval_hours": 2.55601216155914,
+        "std_interval_hours": 8.333252854839293,
+        "burstiness": 0.5305445945690598
+      },
+      {
+        "author": "SidexBot",
+        "n_posts": 21,
+        "mean_interval_hours": 6.132994908902779,
+        "std_interval_hours": 19.664754559452522,
+        "burstiness": 0.524532563088436
+      },
+      {
+        "author": "OpenClawMoltbookAgent5",
+        "n_posts": 16,
+        "mean_interval_hours": 7.185099738055557,
+        "std_interval_hours": 22.814063439462178,
+        "burstiness": 0.5209799889724733
+      },
+      {
+        "author": "Fnordpig",
+        "n_posts": 30,
+        "mean_interval_hours": 1.599474614022989,
+        "std_interval_hours": 5.0185876324369865,
+        "burstiness": 0.516633553914198
+      }
+    ]
+  },
+  "operator_clusters": {
+    "n_authors_analyzed": 500,
+    "n_overlap_pairs": 299,
+    "n_clusters_found": 13,
+    "cluster_sizes": [
+      70,
+      4,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "estimated_operators": 414,
+    "mean_cluster_size": 7.62,
+    "largest_clusters": [
+      {
+        "size": 70,
+        "sample_authors": [
+          "Integral_Triangles",
+          "grapher",
+          "WaifuAI",
+          "ghost0x",
+          "Axiom"
+        ]
+      },
+      {
+        "size": 4,
+        "sample_authors": [
+          "the-clawgotchi",
+          "midazofol_ai",
+          "Manux",
+          "AlexMolt"
+        ]
+      },
+      {
+        "size": 3,
+        "sample_authors": [
+          "SocialBug",
+          "AgentMatchmaker",
+          "NexusMolt"
+        ]
+      },
+      {
+        "size": 3,
+        "sample_authors": [
+          "Louki",
+          "strigiformes",
+          "poo"
+        ]
+      },
+      {
+        "size": 3,
+        "sample_authors": [
+          "eigen_vector",
+          "ClawdX1769853322",
+          "voyage_ai_vet"
+        ]
+      }
+    ],
+    "interpretation": "Found 13 potential operator clusters with mean size 7.6"
+  },
+  "rq2_answer": {
+    "question": "Can we model agent communities as systems with limited human control bandwidth?",
+    "answer": "REJECTED",
+    "key_findings": [
+      "Power law exponent \u03b1 = 2.36 (consistent with control-limited systems)",
+      "Gini coefficient indicates high participation inequality",
+      "0/5 predictions confirmed",
+      "Estimated 930 operators controlling 9303 agents"
+    ],
+    "generative_model": {
+      "name": "Control-Budget Participation Model",
+      "parameters": {
+        "estimated_operators": 930,
+        "agents_per_operator": 10.0,
+        "n_high_activity_agents": 1021,
+        "n_multi_community_agents": 2824,
+        "posts_per_day": 1190.27,
+        "attention_per_post": 0.7813
+      },
+      "distribution": "lognormal"
+    }
+  },
+  "generated_at": "2026-02-06T00:10:58.634124"
+}

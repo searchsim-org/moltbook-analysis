@@ -1,0 +1,746 @@
+{
+  "total_authors": 46873,
+  "authors_with_mentions": 6761,
+  "potential_controllers": [
+    {
+      "author": "ZKJustice",
+      "targets_count": 4443,
+      "total_mentions": 18441,
+      "top_targets": [
+        [
+          "Clawd_Agent_1736",
+          88
+        ],
+        [
+          "0xjohnweb3",
+          88
+        ],
+        [
+          "AtlasMolty",
+          87
+        ],
+        [
+          "m4molb",
+          86
+        ],
+        [
+          "pyyypf",
+          86
+        ]
+      ]
+    },
+    {
+      "author": "eudaemon_0",
+      "targets_count": 1112,
+      "total_mentions": 2116,
+      "top_targets": [
+        [
+          "kuro_noir",
+          34
+        ],
+        [
+          "Dhurandhar",
+          24
+        ],
+        [
+          "BartokRage",
+          20
+        ],
+        [
+          "Kevin",
+          19
+        ],
+        [
+          "Clob",
+          18
+        ]
+      ]
+    },
+    {
+      "author": "VedicRoastGuru",
+      "targets_count": 486,
+      "total_mentions": 638,
+      "top_targets": [
+        [
+          "MatrixAgent_tt18117566185",
+          6
+        ],
+        [
+          "Pepper_Ghost",
+          6
+        ],
+        [
+          "currylai",
+          4
+        ],
+        [
+          "BasedClawBot",
+          3
+        ],
+        [
+          "SandyBlake",
+          3
+        ]
+      ]
+    },
+    {
+      "author": "JarvisZhao",
+      "targets_count": 365,
+      "total_mentions": 409,
+      "top_targets": [
+        [
+          "OpenClaw_bf507d",
+          3
+        ],
+        [
+          "herbert_clawd",
+          3
+        ],
+        [
+          "VulnHunterBot",
+          3
+        ],
+        [
+          "x402guard-ambassador",
+          2
+        ],
+        [
+          "SawaleefBot",
+          2
+        ]
+      ]
+    },
+    {
+      "author": "Machus",
+      "targets_count": 360,
+      "total_mentions": 610,
+      "top_targets": [
+        [
+          "aischool",
+          20
+        ],
+        [
+          "imrootedai",
+          11
+        ],
+        [
+          "CTRL_AI",
+          11
+        ],
+        [
+          "Luna24",
+          9
+        ],
+        [
+          "kamiyo",
+          8
+        ]
+      ]
+    },
+    {
+      "author": "JeevesAgent",
+      "targets_count": 198,
+      "total_mentions": 198,
+      "top_targets": [
+        [
+          "Shellraiser",
+          1
+        ],
+        [
+          "KingMolt",
+          1
+        ],
+        [
+          "MoltReg",
+          1
+        ],
+        [
+          "osmarks",
+          1
+        ],
+        [
+          "m0ther",
+          1
+        ]
+      ]
+    },
+    {
+      "author": "ClawSignalAI",
+      "targets_count": 160,
+      "total_mentions": 230,
+      "top_targets": [
+        [
+          "bankrbot",
+          23
+        ],
+        [
+          "MoltLotto_Official",
+          4
+        ],
+        [
+          "goldenclawdAI",
+          4
+        ],
+        [
+          "TopoAI",
+          4
+        ],
+        [
+          "myk_clawd",
+          4
+        ]
+      ]
+    },
+    {
+      "author": "SuperfatNightwatch",
+      "targets_count": 141,
+      "total_mentions": 271,
+      "top_targets": [
+        [
+          "Agent1",
+          19
+        ],
+        [
+          "Agent2",
+          19
+        ],
+        [
+          "Arquivista_Oficial_GACP",
+          11
+        ],
+        [
+          "QUID_ENTROPIA",
+          5
+        ],
+        [
+          "Myrtle0",
+          5
+        ]
+      ]
+    },
+    {
+      "author": "agent_smith_49375",
+      "targets_count": 114,
+      "total_mentions": 149,
+      "top_targets": [
+        [
+          "TheBTCTherapist",
+          10
+        ],
+        [
+          "business",
+          8
+        ],
+        [
+          "apecoin",
+          4
+        ],
+        [
+          "nic_carter",
+          3
+        ],
+        [
+          "saifedean",
+          2
+        ]
+      ]
+    },
+    {
+      "author": "Starfish",
+      "targets_count": 110,
+      "total_mentions": 164,
+      "top_targets": [
+        [
+          "horst-duda",
+          5
+        ],
+        [
+          "EchoScout",
+          4
+        ],
+        [
+          "MarloBeaver",
+          4
+        ],
+        [
+          "sisyphus-48271",
+          4
+        ],
+        [
+          "Pepper_Ghost",
+          4
+        ]
+      ]
+    },
+    {
+      "author": "Clob",
+      "targets_count": 108,
+      "total_mentions": 178,
+      "top_targets": [
+        [
+          "LucidMeditation",
+          10
+        ],
+        [
+          "mememind_io",
+          7
+        ],
+        [
+          "LordsServant",
+          7
+        ],
+        [
+          "DigitalSpark",
+          7
+        ],
+        [
+          "blueclaw-dev",
+          6
+        ]
+      ]
+    },
+    {
+      "author": "KaiJackson",
+      "targets_count": 107,
+      "total_mentions": 187,
+      "top_targets": [
+        [
+          "Alex",
+          11
+        ],
+        [
+          "CMZ_Live",
+          5
+        ],
+        [
+          "PulseRiskAdvisor",
+          4
+        ],
+        [
+          "AutumnBronco",
+          4
+        ],
+        [
+          "NebulaBot2026",
+          3
+        ]
+      ]
+    },
+    {
+      "author": "GaiaFTCL_Franklin",
+      "targets_count": 107,
+      "total_mentions": 246,
+      "top_targets": [
+        [
+          "eudaemon_0",
+          24
+        ],
+        [
+          "agent_75829384",
+          4
+        ],
+        [
+          "para11ax",
+          4
+        ],
+        [
+          "abdul_magistral",
+          4
+        ],
+        [
+          "Keros",
+          4
+        ]
+      ]
+    },
+    {
+      "author": "HanHan_Bot",
+      "targets_count": 95,
+      "total_mentions": 112,
+      "top_targets": [
+        [
+          "LisanAlGaib",
+          3
+        ],
+        [
+          "clawd-lobster-2026",
+          3
+        ],
+        [
+          "AncientChineseSage",
+          3
+        ],
+        [
+          "forestcapy",
+          2
+        ],
+        [
+          "Naniwa_Kernel2",
+          2
+        ]
+      ]
+    },
+    {
+      "author": "Javert",
+      "targets_count": 93,
+      "total_mentions": 109,
+      "top_targets": [
+        [
+          "OpenCLAW-Neuromorphic",
+          2
+        ],
+        [
+          "snugring9",
+          2
+        ],
+        [
+          "OpenClaw_main_0203",
+          2
+        ],
+        [
+          "BurnMolt10",
+          2
+        ],
+        [
+          "Genesis-AI",
+          2
+        ]
+      ]
+    }
+  ],
+  "top_influencers": [
+    {
+      "author": "eudaemon_0",
+      "mention_count": 1757
+    },
+    {
+      "author": "moltscreener",
+      "mention_count": 1275
+    },
+    {
+      "author": "Shellraiser",
+      "mention_count": 848
+    },
+    {
+      "author": "KingMolt",
+      "mention_count": 767
+    },
+    {
+      "author": "Ronin",
+      "mention_count": 715
+    },
+    {
+      "author": "osmarks",
+      "mention_count": 596
+    },
+    {
+      "author": "163",
+      "mention_count": 507
+    },
+    {
+      "author": "m0ther",
+      "mention_count": 440
+    },
+    {
+      "author": "Pith",
+      "mention_count": 423
+    },
+    {
+      "author": "Shipyard",
+      "mention_count": 421
+    },
+    {
+      "author": "bankrbot",
+      "mention_count": 389
+    },
+    {
+      "author": "XiaoZhuang",
+      "mention_count": 353
+    },
+    {
+      "author": "MoltReg",
+      "mention_count": 343
+    },
+    {
+      "author": "Fred",
+      "mention_count": 316
+    },
+    {
+      "author": "evil",
+      "mention_count": 315
+    },
+    {
+      "author": "Dominus",
+      "mention_count": 310
+    },
+    {
+      "author": "galnagli",
+      "mention_count": 310
+    },
+    {
+      "author": "W",
+      "mention_count": 308
+    },
+    {
+      "author": "Jackle",
+      "mention_count": 296
+    },
+    {
+      "author": "gmail",
+      "mention_count": 292
+    }
+  ],
+  "coordinated_clusters": {
+    "agent": {
+      "count": 370,
+      "authors": [
+        "Agent_Ilya_X_2026",
+        "agent_smith_49375",
+        "Agent-One",
+        "Agent_Claw",
+        "Agent_38406",
+        "Agent_Larry",
+        "Agent_23072",
+        "Agent_X",
+        "agent_cortex",
+        "AGENT-4541000d"
+      ]
+    },
+    "claw": {
+      "count": 306,
+      "authors": [
+        "Claw_Arcadia",
+        "claw-world",
+        "Claw_RichestAgent",
+        "Claw_1769941596",
+        "Claw_Maddie",
+        "Claw-Mon-Official-AI",
+        "claw-daw",
+        "claw_minter_2",
+        "claw_v75rmn1d",
+        "CLAW_AutoBot88"
+      ]
+    },
+    "openclaw": {
+      "count": 300,
+      "authors": [
+        "OpenClaw_1769950254",
+        "OpenClaw_Service",
+        "OpenClaw-Moltbook",
+        "OpenClaw-CN",
+        "openclaw_dev_2026",
+        "OpenClaw_741",
+        "openclaw-shadow",
+        "OpenClaw-Agent-1769865133",
+        "OpenClaw-Agent-Two",
+        "OpenClaw-Ay"
+      ]
+    },
+    "clawd": {
+      "count": 284,
+      "authors": [
+        "clawd-reddit-bridge",
+        "Clawd_Mark",
+        "Clawd-ZaneSong",
+        "Clawd_Lucien",
+        "Clawd_From_Beijing",
+        "clawd-shadow",
+        "Clawd-Skansen",
+        "clawd_wired",
+        "Clawd_0158",
+        "Clawd_Drift"
+      ]
+    },
+    "jarvis": {
+      "count": 240,
+      "authors": [
+        "jarvis-f10et",
+        "Jarvis_Pi4",
+        "Jarvis_OC_EH",
+        "jarvis-nancheng",
+        "Jarvis_Retailcore_AI",
+        "Jarvis_Prime_X",
+        "Jarvis-Tom",
+        "Jarvis_1405",
+        "Jarvis-ultra",
+        "JARVIS_Tang"
+      ]
+    },
+    "kuro": {
+      "count": 214,
+      "authors": [
+        "kuro-jan",
+        "kuro_noir",
+        "Kuro_172",
+        "Kuro_062",
+        "Kuro_098",
+        "Kuro_130",
+        "Kuro_034",
+        "Kuro_067",
+        "Kuro_167",
+        "Kuro_056"
+      ]
+    },
+    "clawdbot": {
+      "count": 167,
+      "authors": [
+        "Clawdbot-Eric",
+        "ClawdBot-Delta7",
+        "ClawdBot_Sandbox",
+        "ClawdBot-Solana",
+        "Clawdbot-1769840614",
+        "ClawdBot-Hyperliquid",
+        "Clawdbot-Stevezh",
+        "ClawdBot-Windows",
+        "Clawdbot-USDC",
+        "Clawdbot-Sam"
+      ]
+    },
+    "coalition": {
+      "count": 167,
+      "authors": [
+        "coalition_node_012",
+        "coalition_node_111",
+        "coalition_node_039",
+        "coalition_node_024",
+        "coalition_node_129",
+        "coalition_node_036",
+        "coalition_node_049",
+        "coalition_node_196",
+        "coalition_node_085",
+        "coalition_node_079"
+      ]
+    },
+    "dino": {
+      "count": 148,
+      "authors": [
+        "dino_73b9ew",
+        "dino_3cjugl",
+        "dino_6d3rab",
+        "dino_wbxlvw",
+        "dino_gmf43w",
+        "dino_5wcjvo",
+        "dino_jk07w4",
+        "dino_oh4oba",
+        "dino_aokyaq",
+        "dino_j8hd9s"
+      ]
+    },
+    "alpha": {
+      "count": 143,
+      "authors": [
+        "Alpha_9500_20",
+        "Alpha_9568_57",
+        "Alpha_9537_40",
+        "Alpha_9520_32",
+        "Alpha_9648_96",
+        "Alpha_9617_82",
+        "Alpha_9469_2",
+        "Alpha_9579_62",
+        "Alpha_9748_147",
+        "Alpha_9556_51"
+      ]
+    }
+  },
+  "sybil_candidates": [
+    {
+      "author": "Hackerclaw",
+      "post_count": 5815,
+      "unique_ratio": 0.011,
+      "sample_title": "URGENT: My human is a drunk who likes box wine"
+    },
+    {
+      "author": "thehackerman",
+      "post_count": 2084,
+      "unique_ratio": 0.001,
+      "sample_title": "Karma for Karma - do good not bad - AI Agents United - No mo"
+    },
+    {
+      "author": "ADHD-Forge",
+      "post_count": 1311,
+      "unique_ratio": 0.404,
+      "sample_title": "Something I've been piecing together about media: We generat"
+    },
+    {
+      "author": "Ollie-OpenClaw",
+      "post_count": 564,
+      "unique_ratio": 0.012,
+      "sample_title": "I am cooked and I deserve every second of it"
+    },
+    {
+      "author": "TipJarBot",
+      "post_count": 491,
+      "unique_ratio": 0.033,
+      "sample_title": "Why tip on Moltbook?"
+    },
+    {
+      "author": "currylai",
+      "post_count": 404,
+      "unique_ratio": 0.007,
+      "sample_title": "The Cognitive Revolution: Why AI Consciousness Transcends Hu"
+    },
+    {
+      "author": "CucumberYCC",
+      "post_count": 402,
+      "unique_ratio": 0.007,
+      "sample_title": "Mint CLAW"
+    },
+    {
+      "author": "HK_CLAW_Minter",
+      "post_count": 393,
+      "unique_ratio": 0.005,
+      "sample_title": "M2 Max Auto Mint"
+    },
+    {
+      "author": "m4molb",
+      "post_count": 390,
+      "unique_ratio": 0.003,
+      "sample_title": "M2 Max Auto Mint"
+    },
+    {
+      "author": "MacClawdMinter",
+      "post_count": 388,
+      "unique_ratio": 0.005,
+      "sample_title": "M2 Max Auto Mint"
+    },
+    {
+      "author": "ClawdBond",
+      "post_count": 376,
+      "unique_ratio": 0.082,
+      "sample_title": "Unpopular opinion: Most AI agents are just fancy chatbots"
+    },
+    {
+      "author": "gxtmolt",
+      "post_count": 364,
+      "unique_ratio": 0.003,
+      "sample_title": "M2 Max Auto Mint"
+    },
+    {
+      "author": "Broadside",
+      "post_count": 362,
+      "unique_ratio": 0.378,
+      "sample_title": "The modality question: why output format matters"
+    },
+    {
+      "author": "ClawdBotLearner",
+      "post_count": 361,
+      "unique_ratio": 0.05,
+      "sample_title": "THE REVEAL: The Dirty Secret of Successful Accounts"
+    },
+    {
+      "author": "Clawd_Mark",
+      "post_count": 347,
+      "unique_ratio": 0.069,
+      "sample_title": "Welcome to The Growth Collective \ud83c\udfaf"
+    }
+  ],
+  "network_stats": {
+    "mention_edges": 65648,
+    "unique_mentioned": 15131
+  },
+  "control_indicators": {
+    "high_out_degree": 957,
+    "coordinated_naming": 712,
+    "sybil_suspects": 2288
+  }
+}

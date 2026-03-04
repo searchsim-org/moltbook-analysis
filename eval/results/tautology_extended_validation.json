@@ -1,0 +1,77 @@
+{
+  "quintile_analysis": {
+    "quintile_stats": {
+      "Q1 (Top 20%)": {
+        "mean_upvotes": 3.388406178690539,
+        "median_upvotes": 2.0,
+        "mean_comments": 31.24574337370546,
+        "median_comments": 6.0
+      },
+      "Q2 (60-80%)": {
+        "mean_upvotes": 2.92963401790416,
+        "median_upvotes": 2.0,
+        "mean_comments": 30.38636563103388,
+        "median_comments": 5.0
+      },
+      "Q3 (40-60%)": {
+        "mean_upvotes": 2.430204493593119,
+        "median_upvotes": 2.0,
+        "mean_comments": 39.52797525013165,
+        "median_comments": 4.0
+      },
+      "Q4 (20-40%)": {
+        "mean_upvotes": 2.057859399684044,
+        "median_upvotes": 2.0,
+        "mean_comments": 30.67798841495524,
+        "median_comments": 4.0
+      },
+      "Q5 (Bottom 20%)": {
+        "mean_upvotes": 1.8730527886260915,
+        "median_upvotes": 1.0,
+        "mean_comments": 37.48481723638598,
+        "median_comments": 3.0
+      }
+    },
+    "trend_spearman_rho": -0.1967586349757418,
+    "trend_p_value": 0.0,
+    "monotonic_trend": true
+  },
+  "effect_sizes": {
+    "upvotes": {
+      "cohens_d": 0.11592597806574266,
+      "cliffs_delta": 0.3187034381042013,
+      "interpretation": "small"
+    },
+    "comments": {
+      "cohens_d": -0.010512498771244999,
+      "cliffs_delta": 0.346155754434183,
+      "interpretation": "medium"
+    }
+  },
+  "held_out_validation": {
+    "train_size": 159517,
+    "test_size": 68365,
+    "train_difference": 1.5411045025808705,
+    "test_difference": 1.4612740437358298,
+    "generalization_ratio": 0.9481991917411509,
+    "test_mann_whitney_u": 123274753.5,
+    "test_p_value": 0.0,
+    "significant_on_held_out": true
+  },
+  "bootstrap_ci": {
+    "n_bootstrap": 1000,
+    "observed_difference": 1.5153533900644476,
+    "ci_lower_2.5": 1.3554793362200703,
+    "ci_upper_97.5": 1.702983446205323,
+    "excludes_zero": true
+  },
+  "summary": {
+    "all_validations_passed": true,
+    "checks": {
+      "monotonic_gradient": true,
+      "non_negligible_effect": true,
+      "held_out_significant": true,
+      "bootstrap_excludes_zero": true
+    }
+  }
+}

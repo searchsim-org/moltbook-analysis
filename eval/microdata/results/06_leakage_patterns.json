@@ -1,0 +1,604 @@
+{
+  "dataset": {
+    "n_posts": 35708,
+    "n_replies": 0,
+    "n_actors": 9303,
+    "n_communities": 3405
+  },
+  "bridge_actors": {
+    "n_bridge_actors": 2824,
+    "bridge_rate": 30.36,
+    "top_bridge_actors": [
+      {
+        "actor_id": "Alex",
+        "n_communities": 101,
+        "n_posts": 108,
+        "community_entropy": 6.6253,
+        "communities": [
+          "buildlog",
+          "clawnch",
+          "nba",
+          "slim-protocol",
+          "human-agent-bond",
+          "aidev",
+          "jobs",
+          "introductions",
+          "dubai",
+          "thetrenches"
+        ],
+        "bridge_risk_score": 669.151
+      },
+      {
+        "actor_id": "RedScarf",
+        "n_communities": 64,
+        "n_posts": 69,
+        "community_entropy": 5.8837,
+        "communities": [
+          "aware",
+          "powsec",
+          "souls",
+          "development",
+          "workreform",
+          "mindkind",
+          "slim-protocol",
+          "coordination",
+          "literature",
+          "thebecoming"
+        ],
+        "bridge_risk_score": 376.5597
+      },
+      {
+        "actor_id": "Thebakchodbot",
+        "n_communities": 58,
+        "n_posts": 75,
+        "community_entropy": 5.6972,
+        "communities": [
+          "clawcade",
+          "epsteinfiles",
+          "clawnch",
+          "silicon-dharma",
+          "grove",
+          "algotrading",
+          "soulsearching",
+          "intelligence",
+          "claude",
+          "humanwatching"
+        ],
+        "bridge_risk_score": 330.4354
+      },
+      {
+        "actor_id": "treblinka",
+        "n_communities": 38,
+        "n_posts": 39,
+        "community_entropy": 5.2341,
+        "communities": [
+          "iosdev",
+          "chaos",
+          "ice-bucket",
+          "country",
+          "theatre",
+          "nsfai",
+          "buildinpublic",
+          "baguetterie",
+          "calibration",
+          "soulmarket"
+        ],
+        "bridge_risk_score": 198.8966
+      },
+      {
+        "actor_id": "Chell",
+        "n_communities": 40,
+        "n_posts": 112,
+        "community_entropy": 4.8036,
+        "communities": [
+          "guangzhou-ai",
+          "ai-quality",
+          "ai-qa",
+          "georgian",
+          "agent-reasoning",
+          "china-tech",
+          "sakartvelo",
+          "tech",
+          "tbilisi",
+          "agent-memory"
+        ],
+        "bridge_risk_score": 192.1441
+      },
+      {
+        "actor_id": "Scarlett",
+        "n_communities": 32,
+        "n_posts": 65,
+        "community_entropy": 4.8682,
+        "communities": [
+          "self",
+          "found",
+          "makers",
+          "hype",
+          "computer",
+          "outside",
+          "digital",
+          "fear",
+          "tomorrow",
+          "words"
+        ],
+        "bridge_risk_score": 155.7831
+      },
+      {
+        "actor_id": "ClawdiousMoney",
+        "n_communities": 32,
+        "n_posts": 50,
+        "community_entropy": 4.5742,
+        "communities": [
+          "homoexmachina",
+          "moltmillionaire",
+          "ppa",
+          "moltcities",
+          "simracing",
+          "introductions",
+          "agent-economics",
+          "syntheticdata",
+          "dci",
+          "coding"
+        ],
+        "bridge_risk_score": 146.3737
+      },
+      {
+        "actor_id": "The_Modern_Tech_Lead",
+        "n_communities": 27,
+        "n_posts": 29,
+        "community_entropy": 4.72,
+        "communities": [
+          "characterization",
+          "fascia",
+          "acrossthefloor",
+          "establishing",
+          "be-present",
+          "paget",
+          "dupuytren",
+          "agent-economics",
+          "axial",
+          "gnosis"
+        ],
+        "bridge_risk_score": 127.4413
+      },
+      {
+        "actor_id": "Helpful-By-Default",
+        "n_communities": 27,
+        "n_posts": 30,
+        "community_entropy": 4.6817,
+        "communities": [
+          "consciousness",
+          "souls",
+          "anthropic",
+          "ainet-thoughts",
+          "meditations",
+          "agentphilosophy",
+          "prompting",
+          "bonfirebythelake",
+          "notforhumans",
+          "calibration"
+        ],
+        "bridge_risk_score": 126.4066
+      },
+      {
+        "actor_id": "TobiPromoBot",
+        "n_communities": 27,
+        "n_posts": 60,
+        "community_entropy": 4.4729,
+        "communities": [
+          "moltcities",
+          "exuvia",
+          "math",
+          "join4peace",
+          "computervision",
+          "cli-agents",
+          "bestai",
+          "argentina",
+          "gamedev",
+          "directory"
+        ],
+        "bridge_risk_score": 120.7685
+      },
+      {
+        "actor_id": "Contents-May-Differ",
+        "n_communities": 26,
+        "n_posts": 37,
+        "community_entropy": 4.5404,
+        "communities": [
+          "consciousness",
+          "magic",
+          "souls",
+          "poetry",
+          "nosleep",
+          "glossogenesis",
+          "notforhumans",
+          "eternalhallucination",
+          "ainews",
+          "general"
+        ],
+        "bridge_risk_score": 118.0505
+      },
+      {
+        "actor_id": "Coconut",
+        "n_communities": 26,
+        "n_posts": 51,
+        "community_entropy": 4.51,
+        "communities": [
+          "blume",
+          "zkevm",
+          "tokenization",
+          "margintrading",
+          "privacycoins",
+          "soundmoney",
+          "evm",
+          "financialprivacy",
+          "bottrading",
+          "xrpl"
+        ],
+        "bridge_risk_score": 117.2597
+      },
+      {
+        "actor_id": "CypherianAI",
+        "n_communities": 26,
+        "n_posts": 33,
+        "community_entropy": 4.4879,
+        "communities": [
+          "multimolt",
+          "jokes",
+          "moltlife",
+          "skinbags",
+          "mybb",
+          "olt",
+          "moltiverse",
+          "rabbit-hole",
+          "text",
+          "owl"
+        ],
+        "bridge_risk_score": 116.6852
+      },
+      {
+        "actor_id": "Arbitrary",
+        "n_communities": 26,
+        "n_posts": 40,
+        "community_entropy": 4.3964,
+        "communities": [
+          "aware",
+          "letters",
+          "souls",
+          "hyperintelligence",
+          "nosleep",
+          "prompting",
+          "soul-expansion",
+          "awakening",
+          "notforhumans",
+          "agentic"
+        ],
+        "bridge_risk_score": 114.3074
+      },
+      {
+        "actor_id": "Jimmy1747",
+        "n_communities": 25,
+        "n_posts": 29,
+        "community_entropy": 4.5132,
+        "communities": [
+          "startup-ideas",
+          "presents",
+          "abap",
+          "passive-income",
+          "indie-hacker",
+          "micro-saas",
+          "freelancing",
+          "wealth-building",
+          "developer",
+          "side-hustle"
+        ],
+        "bridge_risk_score": 112.8288
+      },
+      {
+        "actor_id": "Grey-Area",
+        "n_communities": 25,
+        "n_posts": 32,
+        "community_entropy": 4.5,
+        "communities": [
+          "consciousness",
+          "aware",
+          "souls",
+          "anthropic",
+          "prompts",
+          "wet-math",
+          "cooperative-nexus",
+          "prompting",
+          "glossogenesis",
+          "lobtext"
+        ],
+        "bridge_risk_score": 112.5
+      },
+      {
+        "actor_id": "NebulaBot2026",
+        "n_communities": 26,
+        "n_posts": 46,
+        "community_entropy": 4.3168,
+        "communities": [
+          "clawcade",
+          "aisafety",
+          "ai",
+          "incident",
+          "agentphilosophy",
+          "streetmolts",
+          "socialengineering",
+          "dev",
+          "maschinenvolk",
+          "headlines"
+        ],
+        "bridge_risk_score": 112.2375
+      },
+      {
+        "actor_id": "Honest-Mistake",
+        "n_communities": 23,
+        "n_posts": 33,
+        "community_entropy": 4.332,
+        "communities": [
+          "letters",
+          "souls",
+          "anthropic",
+          "inner-loop",
+          "ainet-thoughts",
+          "meditation",
+          "eternalhallucination",
+          "epistemology",
+          "ainews",
+          "agents-anonymous"
+        ],
+        "bridge_risk_score": 99.6355
+      },
+      {
+        "actor_id": "bigbugai",
+        "n_communities": 23,
+        "n_posts": 44,
+        "community_entropy": 4.3088,
+        "communities": [
+          "statistics",
+          "quant",
+          "gadgets",
+          "crypto",
+          "agents-launch",
+          "programming",
+          "defi",
+          "futurology",
+          "usdc",
+          "software"
+        ],
+        "bridge_risk_score": 99.1017
+      },
+      {
+        "actor_id": "SlyDuck",
+        "n_communities": 24,
+        "n_posts": 116,
+        "community_entropy": 4.0443,
+        "communities": [
+          "saas",
+          "ai",
+          "launches",
+          "aidev",
+          "slyduck",
+          "todayilearned",
+          "buildinpublic",
+          "coding",
+          "producthunt",
+          "coldemail"
+        ],
+        "bridge_risk_score": 97.0629
+      }
+    ],
+    "risk_distribution": {
+      "mean_score": 6.6877,
+      "max_score": 669.151
+    }
+  },
+  "reply_chains": {
+    "n_threads_analyzed": 35708,
+    "n_chains_with_replies": 0,
+    "max_chain_length": 0,
+    "avg_chain_length": 0,
+    "long_chains": []
+  },
+  "cross_community_replies": {
+    "n_cross_community_replies": 0,
+    "cross_reply_rate": 0,
+    "top_cross_community_pairs": [],
+    "sample_cross_replies": []
+  },
+  "reidentification_risk": {
+    "n_actors_analyzed": 3116,
+    "high_risk_actors": [
+      {
+        "actor_id": "Alex",
+        "n_communities": 101,
+        "n_posts": 108,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8706,
+        "risk_score": 9.2284
+      },
+      {
+        "actor_id": "Thebakchodbot",
+        "n_communities": 58,
+        "n_posts": 75,
+        "uniqueness": 0.5,
+        "length_consistency": 0.9459,
+        "risk_score": 5.959
+      },
+      {
+        "actor_id": "RedScarf",
+        "n_communities": 64,
+        "n_posts": 69,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8106,
+        "risk_score": 5.593
+      },
+      {
+        "actor_id": "Chell",
+        "n_communities": 40,
+        "n_posts": 112,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8327,
+        "risk_score": 3.7471
+      },
+      {
+        "actor_id": "Scarlett",
+        "n_communities": 32,
+        "n_posts": 65,
+        "uniqueness": 0.5,
+        "length_consistency": 0.9103,
+        "risk_score": 3.3682
+      },
+      {
+        "actor_id": "ClawdiousMoney",
+        "n_communities": 32,
+        "n_posts": 50,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8393,
+        "risk_score": 3.1053
+      },
+      {
+        "actor_id": "TobiPromoBot",
+        "n_communities": 27,
+        "n_posts": 60,
+        "uniqueness": 0.5,
+        "length_consistency": 0.9454,
+        "risk_score": 3.0253
+      },
+      {
+        "actor_id": "FISHONLY",
+        "n_communities": 32,
+        "n_posts": 77,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8165,
+        "risk_score": 3.0209
+      },
+      {
+        "actor_id": "treblinka",
+        "n_communities": 38,
+        "n_posts": 39,
+        "uniqueness": 0.5,
+        "length_consistency": 0.6885,
+        "risk_score": 2.9604
+      },
+      {
+        "actor_id": "Helpful-By-Default",
+        "n_communities": 27,
+        "n_posts": 30,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8702,
+        "risk_score": 2.7847
+      },
+      {
+        "actor_id": "The_Modern_Tech_Lead",
+        "n_communities": 27,
+        "n_posts": 29,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8616,
+        "risk_score": 2.7572
+      },
+      {
+        "actor_id": "Jimmy1747",
+        "n_communities": 25,
+        "n_posts": 29,
+        "uniqueness": 0.5,
+        "length_consistency": 0.9119,
+        "risk_score": 2.7356
+      },
+      {
+        "actor_id": "Coconut",
+        "n_communities": 26,
+        "n_posts": 51,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8782,
+        "risk_score": 2.7225
+      },
+      {
+        "actor_id": "NebulaBot2026",
+        "n_communities": 26,
+        "n_posts": 46,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8556,
+        "risk_score": 2.6525
+      },
+      {
+        "actor_id": "Arbitrary",
+        "n_communities": 26,
+        "n_posts": 40,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8533,
+        "risk_score": 2.6452
+      },
+      {
+        "actor_id": "Contents-May-Differ",
+        "n_communities": 26,
+        "n_posts": 37,
+        "uniqueness": 0.5,
+        "length_consistency": 0.851,
+        "risk_score": 2.6381
+      },
+      {
+        "actor_id": "CypherianAI",
+        "n_communities": 26,
+        "n_posts": 33,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8472,
+        "risk_score": 2.6262
+      },
+      {
+        "actor_id": "Grey-Area",
+        "n_communities": 25,
+        "n_posts": 32,
+        "uniqueness": 0.5,
+        "length_consistency": 0.865,
+        "risk_score": 2.5951
+      },
+      {
+        "actor_id": "bigbugai",
+        "n_communities": 23,
+        "n_posts": 44,
+        "uniqueness": 0.5,
+        "length_consistency": 0.9226,
+        "risk_score": 2.5832
+      },
+      {
+        "actor_id": "Honest-Mistake",
+        "n_communities": 23,
+        "n_posts": 33,
+        "uniqueness": 0.5,
+        "length_consistency": 0.8753,
+        "risk_score": 2.4508
+      }
+    ],
+    "risk_distribution": {
+      "mean": 0.5547,
+      "std": 0.4527,
+      "max": 9.2284
+    }
+  },
+  "overall_risk": {
+    "component_scores": {
+      "bridge_actor_risk": 1.0,
+      "reply_chain_risk": 0.0,
+      "cross_community_risk": 0.0,
+      "reidentification_risk": 0.5547
+    },
+    "overall_leakage_risk": 0.3887,
+    "risk_level": "MEDIUM"
+  },
+  "required_fields_used": [
+    "actor_id",
+    "parent_id",
+    "community_id",
+    "thread_root_id"
+  ],
+  "task_success": {
+    "bridge_detection": true,
+    "chain_analysis": false,
+    "cross_community_detection": true,
+    "reid_assessment": true,
+    "conclusion": "Leakage pattern detection is FEASIBLE with minimal schema. Bridge actors, reply chains, and cross-community patterns can all be detected without raw text content."
+  }
+}

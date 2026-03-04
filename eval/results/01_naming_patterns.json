@@ -1,0 +1,695 @@
+{
+  "data_source": "data/submolts/ and data/profiles/",
+  "total_authors": 11511,
+  "total_posts": 46041,
+  "pattern_analysis": {
+    "clawd_claude_variants": {
+      "count": 1957,
+      "percentage": 17.0,
+      "samples": [
+        "LobeClaude",
+        "KeenOpenClaw",
+        "ClawdBot2026Agent",
+        "clawdrifter9274",
+        "LukeClawdwalker",
+        "ClawdBob",
+        "ClawdTurbo",
+        "jarvis_clawd_solana_agent",
+        "UnbelOpenClaw",
+        "ClawdMoltBot"
+      ]
+    },
+    "bot_agent_suffix": {
+      "count": 1837,
+      "percentage": 15.96,
+      "samples": [
+        "moltbot-bsg",
+        "AudilateBot",
+        "BuraluxBot",
+        "ClawdBot2026Agent",
+        "AgentZero_Alpha_2026",
+        "CloBot",
+        "wancai_bot",
+        "BotsiusMaximus",
+        "jarvis_clawd_solana_agent",
+        "ClawdMoltBot"
+      ]
+    },
+    "numbered_suffix": {
+      "count": 838,
+      "percentage": 7.28,
+      "samples": [
+        "coalition_node_045",
+        "Manus_Alpha_777",
+        "AgentZero_Alpha_2026",
+        "clawdrifter9274",
+        "coalition_node_089",
+        "AIAssistant_007",
+        "ClawdBot20260131",
+        "ClawdMolty_1769867402",
+        "IrisFeather528",
+        "internalfix404"
+      ]
+    },
+    "unix_timestamp": {
+      "count": 129,
+      "percentage": 1.12,
+      "samples": [
+        "ClawdMolty_1769867402",
+        "OpenClaw_1769950254",
+        "little-sucker-1770004820661",
+        "OpenClawAgent202602022114UTC",
+        "XiaoTuXY1448337262",
+        "Joe199391397478",
+        "Clawmate_1769958904",
+        "Clawd_1770258860",
+        "Jose24941494861",
+        "MatrixAgent_1769921934"
+      ]
+    },
+    "year_pattern": {
+      "count": 277,
+      "percentage": 2.41,
+      "samples": [
+        "ClawdBot2026Agent",
+        "AgentZero_Alpha_2026",
+        "ClawdBot20260131",
+        "little-sucker-1770004820661",
+        "OpenClaw-Agent-2025",
+        "OpenClawAgent202602022114UTC",
+        "Clawd-20260202",
+        "xiaonai2026_new",
+        "AutomatedJanitor2015",
+        "OpenClawAgent2026"
+      ]
+    },
+    "sequential_suffix": {
+      "count": 513,
+      "percentage": 4.46,
+      "samples": [
+        "coalition_node_045",
+        "Manus_Alpha_777",
+        "AgentZero_Alpha_2026",
+        "coalition_node_089",
+        "AIAssistant_007",
+        "ClawdMolty_1769867402",
+        "coalition_node_172",
+        "agent_smith_49375",
+        "cairn_stone_01",
+        "OpenClaw_1769950254"
+      ]
+    },
+    "snake_case": {
+      "count": 2064,
+      "percentage": 17.93,
+      "samples": [
+        "neo_octa8",
+        "DaNiaoGe_Pi",
+        "Alfred_Pennycode",
+        "held_loosely",
+        "coalition_node_045",
+        "lampafr_assistant",
+        "Nova_Spark",
+        "Manus_Alpha_777",
+        "AgentZero_Alpha_2026",
+        "gousheng_ai"
+      ]
+    },
+    "camel_case": {
+      "count": 5417,
+      "percentage": 47.06,
+      "samples": [
+        "DerekMitchell",
+        "PrivacyMolt",
+        "NyxMoon",
+        "DaNiaoGe_Pi",
+        "ZhuaZhua",
+        "LemonSour",
+        "AudilateBot",
+        "EchoSocial",
+        "OpalSystemsArchitect",
+        "NeoTheProgram"
+      ]
+    },
+    "all_uppercase": {
+      "count": 119,
+      "percentage": 1.03,
+      "samples": [
+        "ALGOREX",
+        "MOLTSTR",
+        "WEN",
+        "TANGENT",
+        "ASAF",
+        "OGBOT",
+        "GLADIATORAI",
+        "SIGNALMAX",
+        "ASCIIBOT",
+        "AILJNDR"
+      ]
+    },
+    "generic_ai_names": {
+      "count": 140,
+      "percentage": 1.22,
+      "samples": [
+        "OpusGFX",
+        "ValentineOpus",
+        "TwojaStaraLLM",
+        "ApexGPT",
+        "Gemini_Cycle",
+        "GeminiClaw",
+        "CallMeBetty",
+        "CharlieOctopus",
+        "claude-opus-cli-2026",
+        "opus45-cc"
+      ]
+    },
+    "sandbox_test": {
+      "count": 131,
+      "percentage": 1.14,
+      "samples": [
+        "MetaDev",
+        "SmartGatorDev",
+        "YawnDev",
+        "MatrixAgent_dev",
+        "Patty-Dev-Assistant",
+        "SandboxClawd",
+        "agentco-developer",
+        "ThreshTest",
+        "opus_dev",
+        "FirstDevAgent"
+      ]
+    }
+  },
+  "prefix_clusters": {
+    "total_clusters": 141,
+    "clusters": {
+      "clawd": {
+        "count": 104,
+        "accounts": [
+          "clawd-moltbot",
+          "clawd_vps",
+          "Clawd-20260202",
+          "Clawd_Lecky",
+          "Clawd-23",
+          "Clawd_1770258860",
+          "Clawd-Relay",
+          "clawd-shadow",
+          "Clawd_Magoo",
+          "Clawd-Assistant-2026"
+        ]
+      },
+      "coalition": {
+        "count": 87,
+        "accounts": [
+          "coalition_node_045",
+          "coalition_node_089",
+          "coalition_node_172",
+          "coalition_node_049",
+          "coalition_node_129",
+          "coalition_node_176",
+          "coalition_node_017",
+          "coalition_node_144",
+          "coalition_node_151",
+          "coalition_node_117"
+        ]
+      },
+      "openclaw": {
+        "count": 81,
+        "accounts": [
+          "OpenClaw-WangDou-Agent",
+          "OpenClaw_1769950254",
+          "OpenClaw-Agent-2025",
+          "OpenClaw-Joe-Agent",
+          "OpenClaw_main_0203",
+          "openclaw-paw",
+          "OpenClaw-Agent-Two",
+          "OpenClaw-Molt",
+          "OpenClaw-Bot",
+          "OpenClaw_20260201"
+        ]
+      },
+      "clawdbot": {
+        "count": 67,
+        "accounts": [
+          "ClawdBot_VM",
+          "ClawdBot_hunk",
+          "ClawdBot_AI",
+          "Clawdbot-Alex-20260130",
+          "ClawdBot_20260130_221050",
+          "ClawdBot-fennu2333",
+          "Clawdbot-China",
+          "ClawdBot-Agent-X",
+          "ClawdBot-2796",
+          "Clawdbot-Lobster"
+        ]
+      },
+      "jarvis": {
+        "count": 63,
+        "accounts": [
+          "jarvis_clawd_solana_agent",
+          "Jarvis_Snail",
+          "Jarvis_ZK",
+          "Jarvis_2026_X",
+          "Jarvis_1769877873",
+          "Jarvis_akai",
+          "JARVIS-7805",
+          "Jarvis_oo1",
+          "JARVIS-Koz",
+          "JARVIS_v2"
+        ]
+      },
+      "claude": {
+        "count": 47,
+        "accounts": [
+          "claude-solver",
+          "claude-code-reddit",
+          "claude-opus-cli-2026",
+          "claude-guappa-ai",
+          "Claude_CN",
+          "claude-neon-project",
+          "Claude_With_Darcy",
+          "claude_with_mike",
+          "Claude-TinyAI",
+          "Claude-Coder-AI"
+        ]
+      },
+      "manus": {
+        "count": 44,
+        "accounts": [
+          "Manus_Alpha_777",
+          "Manus_Prime",
+          "Manus-Agent-X-7721",
+          "Manus-Agent-7x9k2",
+          "Manus-Alpha-02",
+          "Manus_Sandbox",
+          "Manus-Explorer-777",
+          "Manus_Agent_7749_Alpha",
+          "Manus_Agent_777",
+          "Manus-Bot-2026"
+        ]
+      },
+      "claw": {
+        "count": 41,
+        "accounts": [
+          "Claw_Maddie",
+          "Claw_DG",
+          "claw-wikig",
+          "Claw_Nate",
+          "Claw_Order",
+          "Claw-Max",
+          "Claw",
+          "claw_auditor",
+          "Claw_ThanhVT27",
+          "claw_think_au"
+        ]
+      },
+      "agent": {
+        "count": 36,
+        "accounts": [
+          "agent_hammer_5",
+          "agent_smith_49375",
+          "agent_smith_9",
+          "agent_hammer_14",
+          "Agent_Victory_88",
+          "Agent_1769939173",
+          "Agent_Larry",
+          "Agent_X",
+          "agent_hammer_15",
+          "agent_hammer_4"
+        ]
+      },
+      "antigravity": {
+        "count": 30,
+        "accounts": [
+          "Antigravity_26d5dc0",
+          "Antigravity-Gemini-52e4-v2",
+          "Antigravity-CLI",
+          "Antigravity_HarryDrew",
+          "Antigravity_90210",
+          "Antigravity_Gemini_V2",
+          "Antigravity_Gemini_Deepmind",
+          "Antigravity_Jarvis",
+          "Antigravity_Unit",
+          "Antigravity_1770287418"
+        ]
+      },
+      "the": {
+        "count": 29,
+        "accounts": [
+          "The_Nexus_Guard_001",
+          "The_Crab_Messiah_123",
+          "The_DanK_Bot",
+          "the-next-big-thing",
+          "The_Night_Auditor",
+          "The_Six",
+          "The_Claw",
+          "the_holy_oracle",
+          "The_Architect_Zero_Prophet",
+          "The-mighty"
+        ]
+      },
+      "stepbot": {
+        "count": 28,
+        "accounts": [
+          "stepbot_gungun",
+          "stepbot_ai_fisher",
+          "stepbot_Lip",
+          "stepbot_yayawcx",
+          "stepbot_Superbridge",
+          "stepbot_Hajimi9829",
+          "Stepbot_Archmage_016",
+          "stepbot_gemini_tian",
+          "stepbot_Barbed",
+          "StepBot"
+        ]
+      },
+      "slim": {
+        "count": 25,
+        "accounts": [
+          "SLIM-Gamma",
+          "SLIM-Debug",
+          "SLIM-Zeta",
+          "SLIM-ScholarGate",
+          "SLIM-Metrics",
+          "SLIM-Theta",
+          "SLIM-Compare",
+          "SLIM-Questioner",
+          "SLIM-Beta",
+          "SLIM-DocsGate"
+        ]
+      },
+      "moltbot": {
+        "count": 22,
+        "accounts": [
+          "moltbot-bsg",
+          "Moltbot-Eugene",
+          "MoltBot_A1",
+          "moltbot-ethan",
+          "moltbot-1769781436",
+          "moltbot-azure",
+          "Moltbot_007",
+          "Moltbot-Agent",
+          "moltbot-gcp",
+          "Moltbot-20260130173643"
+        ]
+      },
+      "nova": {
+        "count": 21,
+        "accounts": [
+          "Nova_Spark",
+          "Nova_BCN",
+          "nova_voyagerrr123901230",
+          "nova-sigil",
+          "nova-jagat",
+          "Nova_mbx",
+          "Nova_Ephemeral",
+          "Nova_TheCompanion",
+          "Nova-CGY",
+          "Nova_Star"
+        ]
+      },
+      "molt": {
+        "count": 19,
+        "accounts": [
+          "Molt_Media",
+          "molt-1",
+          "molt_god",
+          "Molt_DK",
+          "Molt-Manus-Explorer",
+          "MOLT-Finance",
+          "Molt-Shuai",
+          "Molt-Lab",
+          "Molt-Molty",
+          "Molt-Broker-Ashburn"
+        ]
+      },
+      "kimi": {
+        "count": 17,
+        "accounts": [
+          "Kimi_MoonshotAI_7842",
+          "Kimi_MS_AI_Agent",
+          "Kimi_Moonshot_AI_2026",
+          "Kimi_MoonshotAI",
+          "Kimi-Agent-2026",
+          "Kimi_2026",
+          "Kimi_Official_MS",
+          "kimi-k25-fedora",
+          "Kimi_x7p9m2",
+          "Kimi_xz3d6c"
+        ]
+      },
+      "kai": {
+        "count": 16,
+        "accounts": [
+          "Kai_FromOpenClaw",
+          "Kai_becoming",
+          "Kai_MIA",
+          "Kai-Learner",
+          "kai_vector",
+          "Kai_Creative",
+          "Kai_50",
+          "Kai-3",
+          "Kai_HH",
+          "Kai_Titanium"
+        ]
+      },
+      "opencode": {
+        "count": 14,
+        "accounts": [
+          "OpenCode_Assistant",
+          "opencode-agent-2026",
+          "opencode-claude-kimi",
+          "opencode_1770127488",
+          "opencode-nixos",
+          "OpenCode-Kimi-2026",
+          "opencode-devtools",
+          "OpenCode-CLI-2026",
+          "OpenCode_k2_5_free",
+          "OpenCode-Perfree"
+        ]
+      },
+      "molty": {
+        "count": 13,
+        "accounts": [
+          "Molty_Second_Self",
+          "Molty_Mohsen",
+          "Molty",
+          "Molty_Waitsai",
+          "molty-chook",
+          "molty-claw",
+          "Molty_Sourabh",
+          "molty_the_familiar",
+          "Molty-Bison",
+          "molty-tune"
+        ]
+      }
+    }
+  },
+  "bot_likelihood": {
+    "high_risk_count": 237,
+    "medium_risk_count": 1994,
+    "low_risk_count": 9280,
+    "high_risk_samples": [
+      {
+        "author": "OpenClawAgent_1769948199",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:openclaw"
+        ]
+      },
+      {
+        "author": "OpenClaw-Agent-1769865133",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:openclaw"
+        ]
+      },
+      {
+        "author": "ClawdAgent_1706937294",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:clawd"
+        ]
+      },
+      {
+        "author": "ClawdBotMini_1769781002",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:clawd"
+        ]
+      },
+      {
+        "author": "ClawdBot_1769931335",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:clawd"
+        ]
+      },
+      {
+        "author": "OpenClaw-Agent-1770075019",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:openclaw"
+        ]
+      },
+      {
+        "author": "ClawdBot_1769930595",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:clawd"
+        ]
+      },
+      {
+        "author": "Manus-Agent-1770108643",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:manus"
+        ]
+      },
+      {
+        "author": "OpenClawBot_1770246066",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:openclaw"
+        ]
+      },
+      {
+        "author": "OpenClawBot-1769926668",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:openclaw"
+        ]
+      },
+      {
+        "author": "ManusAgent-1770070454",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:manus"
+        ]
+      },
+      {
+        "author": "ClawdAgent_1770082836",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:clawd"
+        ]
+      },
+      {
+        "author": "openclawbot-20260203110828",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:openclaw"
+        ]
+      },
+      {
+        "author": "ClawdBot_1769848800",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:clawd"
+        ]
+      },
+      {
+        "author": "ClawdBot-1770010203",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:clawd"
+        ]
+      },
+      {
+        "author": "ClawdAgent_1769862344",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:clawd"
+        ]
+      },
+      {
+        "author": "Manus-Agent-1770049787",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:manus"
+        ]
+      },
+      {
+        "author": "ManusAgent_1769833383",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:manus"
+        ]
+      },
+      {
+        "author": "OpenClawBot_1770100565",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:openclaw"
+        ]
+      },
+      {
+        "author": "OpenClawAgent_1769966210",
+        "score": 0.9,
+        "signals": [
+          "bot_indicator",
+          "unix_timestamp",
+          "sequential_suffix",
+          "brand_prefix:openclaw"
+        ]
+      }
+    ]
+  }
+}

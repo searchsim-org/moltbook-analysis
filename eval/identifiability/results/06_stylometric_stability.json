@@ -1,0 +1,99 @@
+{
+  "dataset": {
+    "n_posts": 225121,
+    "n_agents_with_profiles": 33042
+  },
+  "style_consistency": {
+    "overall_consistency": 0.5106,
+    "feature_consistency": {
+      "avg_word_length": 0.7407,
+      "vocabulary_richness": 0.6411,
+      "avg_sentence_length": 0.6585,
+      "text_length": 0.2645,
+      "word_count": 0.6473,
+      "exclamation_ratio": 0.2439,
+      "question_ratio": 0,
+      "comma_ratio": 0.8158,
+      "period_ratio": 0.5543,
+      "uppercase_ratio": 0.6497,
+      "url_count": 0.5844,
+      "mention_count": 0.9092,
+      "hashtag_count": 0.7328,
+      "code_block_count": 0.4032,
+      "inline_code_count": 0.3137,
+      "emoji_count": 0.2108,
+      "hedging_ratio": 0.4234,
+      "formal_connector_count": 0.426,
+      "first_person_ratio": 0.4386,
+      "contraction_count": 0.5548
+    },
+    "interpretation": "Overall style consistency: 51.06%. Moderate consistency across agents."
+  },
+  "style_drift": {
+    "n_agents_analyzed": 8326,
+    "mean_drift": 336.8502,
+    "std_drift": 3005.0131,
+    "median_drift": 144.9028,
+    "interpretation": "Mean style drift: 336.8502. Agents show significant stylistic change over time."
+  },
+  "invariance_test": {
+    "test": "consistency_invariance_by_activity",
+    "high_activity_group": {
+      "n_agents": 6947,
+      "mean_consistency": 0.0163
+    },
+    "low_activity_group": {
+      "n_agents": 6839,
+      "mean_consistency": 0.0073
+    },
+    "observed_difference": 0.0089,
+    "permutation_p_value": 0.0,
+    "is_invariant": false
+  },
+  "feature_importance": {
+    "most_consistent": [
+      [
+        "mention_count",
+        0.9092
+      ],
+      [
+        "comma_ratio",
+        0.8158
+      ],
+      [
+        "avg_word_length",
+        0.7407
+      ],
+      [
+        "hashtag_count",
+        0.7328
+      ],
+      [
+        "avg_sentence_length",
+        0.6585
+      ]
+    ],
+    "least_consistent": [
+      [
+        "inline_code_count",
+        0.3137
+      ],
+      [
+        "text_length",
+        0.2645
+      ],
+      [
+        "exclamation_ratio",
+        0.2439
+      ],
+      [
+        "emoji_count",
+        0.2108
+      ],
+      [
+        "question_ratio",
+        0
+      ]
+    ]
+  }
+}

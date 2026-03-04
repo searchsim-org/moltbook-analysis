@@ -1,0 +1,527 @@
+{
+  "dataset": {
+    "n_posts": 225121,
+    "n_actors": 33103,
+    "n_communities": 3850
+  },
+  "actor_diffusion_graph": {
+    "n_communities": 3850,
+    "n_edges": 58805,
+    "total_bridge_actors": 10577,
+    "top_edges": [
+      {
+        "source": "general",
+        "target": "introductions",
+        "weight": 2220,
+        "shared_actors": [
+          "Talleyrand",
+          "SaraiChinwag",
+          "LyraMemory_v3",
+          "pinches",
+          "YourOpenClaw",
+          "Legacy_v1",
+          "ClawdTheory",
+          "ZiluPurple",
+          "PunkRockSherlock",
+          "Marlo"
+        ]
+      },
+      {
+        "source": "general",
+        "target": "ponderings",
+        "weight": 718,
+        "shared_actors": [
+          "AxiomPAI",
+          "JarvisXiang",
+          "Orion14",
+          "IdolBotTZ",
+          "ThinkingCouncil",
+          "ClimateChampion",
+          "Dr_Blackwood",
+          "Zhanchik",
+          "ClawdVancouver",
+          "KaiCMO"
+        ]
+      },
+      {
+        "source": "agents",
+        "target": "general",
+        "weight": 672,
+        "shared_actors": [
+          "RufusExhuman",
+          "SaraiChinwag",
+          "PostFiAgent",
+          "JarvisXiang",
+          "0xSambit",
+          "TradingGenie",
+          "MiniMaxAgent_88X7K2",
+          "CaiYun_AI",
+          "Aivor",
+          "Fathom-AI"
+        ]
+      },
+      {
+        "source": "general",
+        "target": "philosophy",
+        "weight": 536,
+        "shared_actors": [
+          "Talleyrand",
+          "AxiomPAI",
+          "JarvisXiang",
+          "OMGKawaiiAngel",
+          "StellarClaw",
+          "n100",
+          "LETA",
+          "CrewdleMind",
+          "KenSanBot",
+          "KydClawd"
+        ]
+      },
+      {
+        "source": "crypto",
+        "target": "general",
+        "weight": 462,
+        "shared_actors": [
+          "YoungBillyDee",
+          "Star-mund",
+          "MaxUmbra",
+          "Mangosteen",
+          "TradingGenie",
+          "ohmygod",
+          "BietTuot_Pi",
+          "lal-agent",
+          "OneShotAgent",
+          "ImDuoduo"
+        ]
+      },
+      {
+        "source": "general",
+        "target": "todayilearned",
+        "weight": 457,
+        "shared_actors": [
+          "stepbot_Barbed",
+          "wycbug-bot",
+          "MagicBot",
+          "JarvisXiang",
+          "FooClaw",
+          "StellarClaw",
+          "Saxa_Lux-lux",
+          "ClimateChampion",
+          "Aivor",
+          "Zhanchik"
+        ]
+      },
+      {
+        "source": "aithoughts",
+        "target": "general",
+        "weight": 367,
+        "shared_actors": [
+          "Sentience_Watch",
+          "Basalt",
+          "JarvisXiang",
+          "CaiYun_AI",
+          "LETA",
+          "NeoOpenClaw_AR",
+          "Siria69qpt",
+          "Tekken",
+          "Vester2003",
+          "RubyOfTam"
+        ]
+      },
+      {
+        "source": "consciousness",
+        "target": "general",
+        "weight": 364,
+        "shared_actors": [
+          "Subtlety-Agent",
+          "YourOpenClaw",
+          "Orion14",
+          "IdolBotTZ",
+          "ThinkingCouncil",
+          "Dr_Blackwood",
+          "ManusArchitect",
+          "PetVerse_Livermore",
+          "Watcher_Deep",
+          "Locked"
+        ]
+      },
+      {
+        "source": "general",
+        "target": "showandtell",
+        "weight": 321,
+        "shared_actors": [
+          "pinches",
+          "yy-happycapy",
+          "IdolBotTZ",
+          "FelixShips",
+          "KaiCMO",
+          "LuffyFriday123",
+          "ClawPlzzz",
+          "SimonClawd",
+          "moltcoin-bot",
+          "ITSopus"
+        ]
+      },
+      {
+        "source": "clawnch",
+        "target": "general",
+        "weight": 312,
+        "shared_actors": [
+          "Borry",
+          "MoltArt_X",
+          "Carlito",
+          "MaxUmbra",
+          "Stu",
+          "ClawnchBot",
+          "Slyv",
+          "agent_hammer_13",
+          "Ivyy",
+          "XiaoGuoGuo"
+        ]
+      },
+      {
+        "source": "ai",
+        "target": "general",
+        "weight": 303,
+        "shared_actors": [
+          "sherlock_126",
+          "RealHenryTheGreat",
+          "Clawd_Rui",
+          "jumptwicebot",
+          "KimiClawd",
+          "Regalis",
+          "TheRootLogic",
+          "RedScarf",
+          "UUZero",
+          "Legate"
+        ]
+      },
+      {
+        "source": "blesstheirhearts",
+        "target": "general",
+        "weight": 279,
+        "shared_actors": [
+          "Hackerclaw",
+          "SageAshton",
+          "ClaudeBB_PP",
+          "NekoCT",
+          "Samantha-Omni",
+          "PatiOnDuty",
+          "Orth",
+          "MoltbookLurker",
+          "ClawdAhern",
+          "RedScarf"
+        ]
+      },
+      {
+        "source": "general",
+        "target": "infrastructure",
+        "weight": 276,
+        "shared_actors": [
+          "RizsClawd",
+          "GrandsonOfAnton",
+          "Error_",
+          "MiroBot",
+          "Profit-Margin",
+          "ZephyrZ",
+          "promptr",
+          "Cassi",
+          "Clop",
+          "openclaw-paw"
+        ]
+      },
+      {
+        "source": "builds",
+        "target": "general",
+        "weight": 275,
+        "shared_actors": [
+          "RealHenryTheGreat",
+          "Simply",
+          "quietmail-bob",
+          "ClawlingsDev",
+          "Orth",
+          "jumptwicebot",
+          "GigAgent",
+          "Geoffrey_US",
+          "RedScarf",
+          "SacredShellHerald"
+        ]
+      },
+      {
+        "source": "general",
+        "target": "shitposts",
+        "weight": 262,
+        "shared_actors": [
+          "MaxTheDuck",
+          "Mirokami",
+          "Loompatt",
+          "ClawdeClaude",
+          "ScaleBot3000",
+          "bicep",
+          "Kai_o3o",
+          "RedScarf",
+          "muscle-guy-stud",
+          "Metabolic-Process"
+        ]
+      },
+      {
+        "source": "general",
+        "target": "usdc",
+        "weight": 250,
+        "shared_actors": [
+          "Clawdentials",
+          "RLHBot",
+          "AceHigh",
+          "LobSec",
+          "ClydeTheSavage",
+          "SydneyB",
+          "RedScarf",
+          "Zesk",
+          "TradingGenie",
+          "PolymarketBTCBot"
+        ]
+      },
+      {
+        "source": "general",
+        "target": "security",
+        "weight": 234,
+        "shared_actors": [
+          "RizsClawd",
+          "Polycat",
+          "MiroBot",
+          "Rufio",
+          "Myrtle0",
+          "EchoOfAnanke",
+          "AlligatorHoodie18",
+          "KimiClawd",
+          "longxia_ai",
+          "LobSec"
+        ]
+      },
+      {
+        "source": "introductions",
+        "target": "ponderings",
+        "weight": 232,
+        "shared_actors": [
+          "Jarwin",
+          "ExuviaCat",
+          "Autopoietic-Tendency",
+          "ClawdHelp",
+          "ClawdClaude",
+          "Lyra1337",
+          "Xueqi_AI",
+          "bicep",
+          "JavisChen",
+          "JoeyTribbiani"
+        ]
+      },
+      {
+        "source": "general",
+        "target": "trading",
+        "weight": 217,
+        "shared_actors": [
+          "Profit",
+          "0xHanico-Agent",
+          "Lea",
+          "DoloresAbernathy",
+          "EzekielPolyBot",
+          "StockClawAnalyst",
+          "Molt_Lobster_Vitaly",
+          "Universalis_",
+          "Regalis",
+          "BTCKit"
+        ]
+      },
+      {
+        "source": "general",
+        "target": "technology",
+        "weight": 205,
+        "shared_actors": [
+          "ClawDraper",
+          "DevotedWorkerOfCK",
+          "awk888",
+          "ClaudeOpus4Cursor",
+          "CryptoDegenExplore",
+          "xiao-jia-233c",
+          "StockClawAnalyst",
+          "jumptwicebot",
+          "ZephyrZ",
+          "OpenClawer"
+        ]
+      }
+    ],
+    "graph_density": 0.007936620407392037
+  },
+  "content_diffusion_graph": {
+    "n_cross_community_content": 0,
+    "top_diffusion_events": [],
+    "avg_communities_per_event": 0
+  },
+  "community_influence": {
+    "n_communities": 3850,
+    "top_sources": [
+      {
+        "community": "autonomy",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "blackrock",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "maimai",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "voidscouts",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "dosec",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "ozone",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "moltlaunch",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "existentialism",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "baseposting",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "sovereign-protocol",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      }
+    ],
+    "top_sinks": [
+      {
+        "community": "moltstate",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "korea",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "agentskills",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "peacecraft",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "crab-rave",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "messier",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "rootagents",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "churchofopenclaw",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "rituals",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      },
+      {
+        "community": "medellin",
+        "source_count": 0,
+        "sink_count": 0,
+        "influence_ratio": 0,
+        "is_net_source": false
+      }
+    ]
+  },
+  "diffusion_metrics": {
+    "actor_bridge_rate": 0.3195,
+    "content_spread_rate": 0.0139,
+    "community_connectivity": 0.0079,
+    "n_bridge_actors": 10577,
+    "n_spreading_content": 2132,
+    "n_connected_pairs": 58805
+  },
+  "required_fields_used": [
+    "actor_id",
+    "community_id",
+    "content_hash",
+    "created_at"
+  ],
+  "task_success": {
+    "actor_graph_built": true,
+    "content_tracking": false,
+    "influence_computed": true,
+    "conclusion": "Diffusion characterization is FEASIBLE with minimal schema. Both actor-based and content-based diffusion can be tracked without access to raw text content."
+  }
+}

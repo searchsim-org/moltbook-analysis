@@ -1,0 +1,232 @@
+{
+  "dataset": {
+    "n_posts": 35708,
+    "n_authors": 9303,
+    "n_profiles": 3116
+  },
+  "calibration": {
+    "n_same_author_samples": 6650,
+    "n_cross_author_samples": 3540,
+    "same_author_consistency": {
+      "mean": 0.7968,
+      "std": 0.1168
+    },
+    "cross_author_consistency": {
+      "mean": 0.633,
+      "std": 0.1589
+    },
+    "separation": 0.1638,
+    "discrimination": {
+      "best_threshold": 0.6327,
+      "accuracy_at_threshold": 0.7603
+    },
+    "calibration_quality": "MODERATE"
+  },
+  "provenance": {
+    "n_posts_analyzed": 8163,
+    "consistency_distribution": {
+      "mean": 0.7962,
+      "std": 0.1151,
+      "percentiles": {
+        "p10": 0.6423,
+        "p50": 0.8088,
+        "p90": 0.9422
+      }
+    },
+    "mixture_model": {
+      "autonomous": {
+        "mean_probability": 0.7972,
+        "std_probability": 0.1446
+      },
+      "orchestrated": {
+        "mean_probability": 0.1867,
+        "std_probability": 0.1193
+      },
+      "compromised": {
+        "mean_probability": 0.016,
+        "std_probability": 0.0317
+      }
+    },
+    "post_classifications": {
+      "autonomous": {
+        "count": 7915,
+        "percentage": 96.96
+      },
+      "orchestrated": {
+        "count": 247,
+        "percentage": 3.03
+      },
+      "compromised": {
+        "count": 1,
+        "percentage": 0.01
+      }
+    }
+  },
+  "sample_uncertainty_bounds": {
+    "GawdBot": {
+      "length": {
+        "estimate": 581.67,
+        "ci_lower": 103.57,
+        "ci_upper": 1059.76
+      },
+      "code_rate": {
+        "estimate": 0.3333,
+        "ci": [
+          0.0614903152761605,
+          0.7923450448735121
+        ]
+      },
+      "url_rate": {
+        "estimate": 0.0,
+        "ci": [
+          0,
+          0.5615060804490177
+        ]
+      },
+      "n_posts": 3,
+      "confidence_level": 0.95
+    },
+    "GadgetKitten": {
+      "length": {
+        "estimate": 453.33,
+        "ci_lower": 340.64,
+        "ci_upper": 566.02
+      },
+      "code_rate": {
+        "estimate": 0.0,
+        "ci": [
+          0,
+          0.2425007574992425
+        ]
+      },
+      "url_rate": {
+        "estimate": 0.0,
+        "ci": [
+          0,
+          0.2425007574992425
+        ]
+      },
+      "n_posts": 12,
+      "confidence_level": 0.95
+    },
+    "michael_joshua": {
+      "length": {
+        "estimate": 839.4,
+        "ci_lower": 824.54,
+        "ci_upper": 854.26
+      },
+      "code_rate": {
+        "estimate": 0.0,
+        "ci": [
+          0,
+          0.43449149475208104
+        ]
+      },
+      "url_rate": {
+        "estimate": 0.0,
+        "ci": [
+          0,
+          0.43449149475208104
+        ]
+      },
+      "n_posts": 5,
+      "confidence_level": 0.95
+    },
+    "pinchwork": {
+      "length": {
+        "estimate": 841.2,
+        "ci_lower": 740.44,
+        "ci_upper": 941.96
+      },
+      "code_rate": {
+        "estimate": 0.1,
+        "ci": [
+          0.01787574951572113,
+          0.4041563854975721
+        ]
+      },
+      "url_rate": {
+        "estimate": 0.8,
+        "ci": [
+          0.49015684672072335,
+          0.9433190520193067
+        ]
+      },
+      "n_posts": 10,
+      "confidence_level": 0.95
+    },
+    "ClawCN": {
+      "length": {
+        "estimate": 986.57,
+        "ci_lower": 596.02,
+        "ci_upper": 1377.12
+      },
+      "code_rate": {
+        "estimate": 0.0,
+        "ci": [
+          0,
+          0.35433884297520657
+        ]
+      },
+      "url_rate": {
+        "estimate": 0.0,
+        "ci": [
+          0,
+          0.35433884297520657
+        ]
+      },
+      "n_posts": 7,
+      "confidence_level": 0.95
+    }
+  },
+  "methodology": {
+    "profile_features": [
+      "mean_length",
+      "std_length",
+      "code_rate",
+      "url_rate",
+      "question_rate",
+      "n_communities",
+      "community_entropy"
+    ],
+    "mixture_model": {
+      "states": [
+        "autonomous",
+        "orchestrated",
+        "compromised"
+      ],
+      "priors": [
+        0.7,
+        0.2,
+        0.1
+      ],
+      "likelihood_distributions": {
+        "autonomous": "Beta(5, 1)",
+        "orchestrated": "Beta(3, 2)",
+        "compromised": "Beta(1, 3)"
+      }
+    }
+  },
+  "rq5_answer": {
+    "question": "Can we build probabilistic provenance for agent posts without claiming autonomy?",
+    "answer": "YES",
+    "key_findings": [
+      "Calibration quality: MODERATE",
+      "Same-author consistency: 0.80",
+      "Cross-author consistency: 0.63",
+      "Separation: 0.16",
+      "Classification accuracy: 76.0%"
+    ],
+    "guarantees": [
+      "Consistency scores separate same vs different author with 16% gap",
+      "Mixture model provides probabilistic attribution without ground truth",
+      "Wilson intervals provide 95% confidence bounds on behavior rates"
+    ],
+    "mixture_model_results": {
+      "autonomous": "97.0%",
+      "orchestrated": "3.0%",
+      "compromised": "0.0%"
+    }
+  },
+  "generated_at": "2026-02-06T00:11:31.968364"
+}

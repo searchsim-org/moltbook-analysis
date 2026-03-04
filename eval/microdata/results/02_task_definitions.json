@@ -1,0 +1,239 @@
+{
+  "tasks": {
+    "Coordinated Activity Detection": {
+      "description": "Identify groups of actors exhibiting temporally and topically synchronized posting patterns that suggest non-organic coordination.",
+      "input_type": "Set of microdata records with timestamps and actor IDs",
+      "output_type": "Set of (actor_group, coordination_score, evidence) tuples",
+      "required_fields": [
+        "actor_id",
+        "created_at",
+        "community_id"
+      ],
+      "useful_fields": [
+        "content_hash",
+        "content_length"
+      ],
+      "formal_definition": "Given dataset D = {(a_i, t_i, c_i, h_i)}, find groups G \u2286 Actors such that:\n1. Temporal clustering: \u03c3(t_i | a_i \u2208 G) < \u03c4_time\n2. Topical similarity: sim(h_i, h_j) > \u03c4_sim for i,j \u2208 G\n3. Group size: |G| \u2265 k_min",
+      "success_metric": "Precision/recall against known coordinated campaigns"
+    },
+    "Cross-Community Diffusion Characterization": {
+      "description": "Track how information, topics, or behavioral patterns spread from one community to others through shared actors or content similarity.",
+      "input_type": "Set of microdata records with community and actor IDs",
+      "output_type": "Diffusion graph with edge weights and propagation times",
+      "required_fields": [
+        "actor_id",
+        "community_id",
+        "content_hash"
+      ],
+      "useful_fields": [
+        "created_at",
+        "parent_id"
+      ],
+      "formal_definition": "Given dataset D, construct diffusion graph G = (V, E) where:\n- V = Communities\n- E = {(c_i, c_j, w)} where w = |Actors posting in both c_i and c_j|\n- Or content-based: w = |{h : h appears in both c_i and c_j}|",
+      "success_metric": "Correlation with ground-truth propagation events"
+    },
+    "Engagement Dynamics Estimation": {
+      "description": "Estimate exposure, interaction rates, and engagement dynamics without access to platform analytics.",
+      "input_type": "Set of microdata records with scores and reply counts",
+      "output_type": "Engagement metrics per actor, community, and time period",
+      "required_fields": [
+        "score",
+        "reply_count"
+      ],
+      "useful_fields": [
+        "content_length",
+        "created_at",
+        "community_id"
+      ],
+      "formal_definition": "Given dataset D with metrics {score_i, reply_i}, compute:\n1. Actor engagement: E_a = \u03a3(score_i + \u03b1\u00b7reply_i) for posts by actor a\n2. Community engagement: E_c = mean(E_a | a posts in c)\n3. Temporal dynamics: E(t) = engagement over time windows",
+      "success_metric": "Correlation with actual view/impression counts (if available)"
+    },
+    "Leakage-Prone Pattern Detection": {
+      "description": "Identify interaction patterns that structurally increase risk of privacy leaks, such as cross-community reply chains or dense mention networks.",
+      "input_type": "Set of microdata records with reply structure and mentions",
+      "output_type": "Risk scores per actor and flagged interaction patterns",
+      "required_fields": [
+        "actor_id",
+        "parent_id",
+        "community_id"
+      ],
+      "useful_fields": [
+        "thread_root_id",
+        "is_reply",
+        "is_mention"
+      ],
+      "formal_definition": "Given reply graph G = (Actors, Replies), identify:\n1. Bridge actors: actors connecting otherwise separate communities\n2. Information chains: paths where info could leak across boundaries\n3. Re-identification risk: actors with unique cross-community fingerprints",
+      "success_metric": "Overlap with known privacy incidents or data breach patterns"
+    }
+  },
+  "n_tasks": 4,
+  "feasibility_analysis": {
+    "field_availability": {
+      "actor_id": 100.0,
+      "created_at": 0.0,
+      "community_id": 100.0,
+      "content_hash": 100.0,
+      "content_length": 100.0,
+      "parent_id": 0.0,
+      "thread_root_id": 0.0,
+      "score": 0.0,
+      "reply_count": 0.0,
+      "is_reply": 0.0,
+      "is_mention": 0.0
+    },
+    "task_assessments": {
+      "Coordinated Activity Detection": {
+        "required_fields": {
+          "actor_id": 100.0,
+          "created_at": 0.0,
+          "community_id": 100.0
+        },
+        "useful_fields": {
+          "content_hash": 100.0,
+          "content_length": 100.0
+        },
+        "min_required_availability": 0.0,
+        "avg_required_availability": 66.7,
+        "is_feasible": false,
+        "feasibility_score": 0.0
+      },
+      "Cross-Community Diffusion Characterization": {
+        "required_fields": {
+          "actor_id": 100.0,
+          "community_id": 100.0,
+          "content_hash": 100.0
+        },
+        "useful_fields": {
+          "created_at": 0.0,
+          "parent_id": 0.0
+        },
+        "min_required_availability": 100.0,
+        "avg_required_availability": 100.0,
+        "is_feasible": true,
+        "feasibility_score": 1.0
+      },
+      "Engagement Dynamics Estimation": {
+        "required_fields": {
+          "score": 0.0,
+          "reply_count": 0.0
+        },
+        "useful_fields": {
+          "content_length": 100.0,
+          "created_at": 0.0,
+          "community_id": 100.0
+        },
+        "min_required_availability": 0.0,
+        "avg_required_availability": 0.0,
+        "is_feasible": false,
+        "feasibility_score": 0.0
+      },
+      "Leakage-Prone Pattern Detection": {
+        "required_fields": {
+          "actor_id": 100.0,
+          "parent_id": 0.0,
+          "community_id": 100.0
+        },
+        "useful_fields": {
+          "thread_root_id": 0.0,
+          "is_reply": 0.0,
+          "is_mention": 0.0
+        },
+        "min_required_availability": 0.0,
+        "avg_required_availability": 66.7,
+        "is_feasible": false,
+        "feasibility_score": 0.0
+      }
+    }
+  },
+  "field_task_matrix": {
+    "actor_id": {
+      "Coordinated Activity Detection": "required",
+      "Cross-Community Diffusion Characterization": "required",
+      "Engagement Dynamics Estimation": "-",
+      "Leakage-Prone Pattern Detection": "required"
+    },
+    "community_id": {
+      "Coordinated Activity Detection": "required",
+      "Cross-Community Diffusion Characterization": "required",
+      "Engagement Dynamics Estimation": "useful",
+      "Leakage-Prone Pattern Detection": "required"
+    },
+    "content_hash": {
+      "Coordinated Activity Detection": "useful",
+      "Cross-Community Diffusion Characterization": "required",
+      "Engagement Dynamics Estimation": "-",
+      "Leakage-Prone Pattern Detection": "-"
+    },
+    "content_length": {
+      "Coordinated Activity Detection": "useful",
+      "Cross-Community Diffusion Characterization": "-",
+      "Engagement Dynamics Estimation": "useful",
+      "Leakage-Prone Pattern Detection": "-"
+    },
+    "created_at": {
+      "Coordinated Activity Detection": "required",
+      "Cross-Community Diffusion Characterization": "useful",
+      "Engagement Dynamics Estimation": "useful",
+      "Leakage-Prone Pattern Detection": "-"
+    },
+    "is_mention": {
+      "Coordinated Activity Detection": "-",
+      "Cross-Community Diffusion Characterization": "-",
+      "Engagement Dynamics Estimation": "-",
+      "Leakage-Prone Pattern Detection": "useful"
+    },
+    "is_reply": {
+      "Coordinated Activity Detection": "-",
+      "Cross-Community Diffusion Characterization": "-",
+      "Engagement Dynamics Estimation": "-",
+      "Leakage-Prone Pattern Detection": "useful"
+    },
+    "parent_id": {
+      "Coordinated Activity Detection": "-",
+      "Cross-Community Diffusion Characterization": "useful",
+      "Engagement Dynamics Estimation": "-",
+      "Leakage-Prone Pattern Detection": "required"
+    },
+    "reply_count": {
+      "Coordinated Activity Detection": "-",
+      "Cross-Community Diffusion Characterization": "-",
+      "Engagement Dynamics Estimation": "required",
+      "Leakage-Prone Pattern Detection": "-"
+    },
+    "score": {
+      "Coordinated Activity Detection": "-",
+      "Cross-Community Diffusion Characterization": "-",
+      "Engagement Dynamics Estimation": "required",
+      "Leakage-Prone Pattern Detection": "-"
+    },
+    "thread_root_id": {
+      "Coordinated Activity Detection": "-",
+      "Cross-Community Diffusion Characterization": "-",
+      "Engagement Dynamics Estimation": "-",
+      "Leakage-Prone Pattern Detection": "useful"
+    }
+  },
+  "summary": {
+    "total_tasks": 4,
+    "feasible_tasks": 1,
+    "all_required_fields": [
+      "actor_id",
+      "community_id",
+      "content_hash",
+      "created_at",
+      "parent_id",
+      "reply_count",
+      "score"
+    ],
+    "all_useful_fields": [
+      "community_id",
+      "content_hash",
+      "content_length",
+      "created_at",
+      "is_mention",
+      "is_reply",
+      "parent_id",
+      "thread_root_id"
+    ]
+  }
+}

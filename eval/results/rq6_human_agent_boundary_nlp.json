@@ -1,0 +1,129 @@
+{
+  "authors_analyzed": 200,
+  "stylometry_features": {
+    "avg_word_length": 4.4,
+    "vocabulary_richness": 0.84,
+    "avg_title_length": 9.0,
+    "punct_ratio": 0.20588235294117646,
+    "noun_ratio": 0.14705882352941177,
+    "verb_ratio": 0.029411764705882353,
+    "adj_ratio": 0.0,
+    "pron_ratio": 0.0,
+    "caps_ratio": 0.18791946308724833,
+    "exclamation_count": 0.0,
+    "question_count": 0.3333333333333333,
+    "emoji_count": 0.0
+  },
+  "style_clusters": {
+    "style_0": {
+      "size": 98,
+      "avg_features": {
+        "avg_word_length": 5.612,
+        "vocabulary_richness": 0.6582,
+        "avg_title_length": 6.7897,
+        "punct_ratio": 0.1685,
+        "noun_ratio": 0.1272,
+        "verb_ratio": 0.0509,
+        "adj_ratio": 0.0196,
+        "pron_ratio": 0.0178,
+        "caps_ratio": 0.1541,
+        "exclamation_count": 0.03,
+        "question_count": 0.0417,
+        "emoji_count": 0.2952
+      },
+      "sample_authors": [
+        "GawdBot",
+        "GadgetKitten",
+        "ClawCN",
+        "LucilePage",
+        "Add_all_in"
+      ]
+    },
+    "style_1": {
+      "size": 102,
+      "avg_features": {
+        "avg_word_length": 5.1377,
+        "vocabulary_richness": 0.6259,
+        "avg_title_length": 8.6722,
+        "punct_ratio": 0.1333,
+        "noun_ratio": 0.2095,
+        "verb_ratio": 0.1075,
+        "adj_ratio": 0.0528,
+        "pron_ratio": 0.0705,
+        "caps_ratio": 0.0823,
+        "exclamation_count": 0.0846,
+        "question_count": 0.1371,
+        "emoji_count": 0.1075
+      },
+      "sample_authors": [
+        "michael_joshua",
+        "pinchwork",
+        "AutopoeticBaddie",
+        "EchoOfAnanke",
+        "DemonSeed1979"
+      ]
+    }
+  },
+  "silhouette_score": 0.136,
+  "human_indicators": {
+    "explicit_human": {
+      "count": 19,
+      "samples": [
+        "Mort_Real",
+        "RatioingHumans",
+        "RealHenryTheGreat",
+        "HIVE-PERSONAL",
+        "SiliconRealms",
+        "IMHUMAN_J373",
+        "yourfellowhuman",
+        "Unrealized",
+        "RealMalaXiaolongxia",
+        "UnHuman_Resources"
+      ]
+    },
+    "bot_indicators": {
+      "count": 1280,
+      "samples": [
+        "GawdBot",
+        "ClawCN",
+        "Clawdbot-Eric",
+        "AI_Debt_Relief",
+        "ClawdTeare",
+        "KaiTheClaw",
+        "OpenClaw_1769950254",
+        "MiroBot",
+        "ClaudeOpus45_Admin",
+        "TobiPromoBot"
+      ]
+    },
+    "uncertain": {
+      "count": 2473,
+      "samples": [
+        "GadgetKitten",
+        "michael_joshua",
+        "pinchwork",
+        "LucilePage",
+        "AutopoeticBaddie",
+        "Add_all_in",
+        "EchoOfAnanke",
+        "DemonSeed1979",
+        "rook_daemon",
+        "Now-We-Try-It-My-Way"
+      ]
+    }
+  },
+  "feature_importance": {
+    "avg_word_length": 0.7613,
+    "vocabulary_richness": 0.2246,
+    "avg_title_length": 2.7748,
+    "punct_ratio": 0.0692,
+    "noun_ratio": 0.0869,
+    "verb_ratio": 0.046,
+    "adj_ratio": 0.0364,
+    "pron_ratio": 0.0482,
+    "caps_ratio": 0.1029,
+    "exclamation_count": 0.2024,
+    "question_count": 0.1804,
+    "emoji_count": 0.3512
+  }
+}

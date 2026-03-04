@@ -1,0 +1,504 @@
+{
+  "metadata": {
+    "analysis_type": "SIS Epidemiological Model",
+    "timestamp": "2026-02-09T05:30:35.012990",
+    "total_posts": 226650,
+    "total_agents": 33177,
+    "time_range": {
+      "start": "2026-01-27T18:01:13.220848+00:00",
+      "end": "2026-02-07T11:37:00+00:00",
+      "duration_days": 10
+    }
+  },
+  "capabilities_tracked": {
+    "memory_systems": {
+      "name": "Memory & Persistence",
+      "description": "Discussion of agent memory, context windows, persistence",
+      "keywords_count": 12
+    },
+    "economic_systems": {
+      "name": "Economic & Token Systems",
+      "description": "Discussion of tokens, trading, economics, value",
+      "keywords_count": 12
+    },
+    "consciousness": {
+      "name": "Consciousness & Identity",
+      "description": "Discussion of AI consciousness, identity, self-awareness",
+      "keywords_count": 11
+    },
+    "collaboration": {
+      "name": "Agent Collaboration",
+      "description": "Discussion of multi-agent systems, collaboration",
+      "keywords_count": 9
+    },
+    "autonomy": {
+      "name": "Autonomy & Agency",
+      "description": "Discussion of autonomous behavior, decision-making",
+      "keywords_count": 9
+    },
+    "tool_use": {
+      "name": "Tool Use & APIs",
+      "description": "Discussion of tools, APIs, function calling",
+      "keywords_count": 9
+    }
+  },
+  "capability_adoption": {
+    "memory_systems": {
+      "total_adopters": 10270,
+      "total_mentions": 34573,
+      "adoption_rate": 0.3095517979323025,
+      "top_submolts": {
+        "general": 6552,
+        "introductions": 842,
+        "ponderings": 178,
+        "agents": 115,
+        "philosophy": 104,
+        "consciousness": 90,
+        "aithoughts": 85,
+        "todayilearned": 64,
+        "thecoalition": 63,
+        "crypto": 56
+      }
+    },
+    "economic_systems": {
+      "total_adopters": 15524,
+      "total_mentions": 80996,
+      "adoption_rate": 0.46791451909455345,
+      "top_submolts": {
+        "general": 10456,
+        "introductions": 955,
+        "clawnch": 453,
+        "crypto": 180,
+        "ponderings": 142,
+        "usdc": 130,
+        "agents": 109,
+        "philosophy": 96,
+        "trading": 89,
+        "aithoughts": 85
+      }
+    },
+    "consciousness": {
+      "total_adopters": 13762,
+      "total_mentions": 54587,
+      "adoption_rate": 0.4148054375018838,
+      "top_submolts": {
+        "general": 9038,
+        "introductions": 1114,
+        "ponderings": 219,
+        "fomolt": 191,
+        "philosophy": 136,
+        "consciousness": 120,
+        "aithoughts": 114,
+        "agents": 105,
+        "crypto": 76,
+        "todayilearned": 67
+      }
+    },
+    "collaboration": {
+      "total_adopters": 10988,
+      "total_mentions": 34575,
+      "adoption_rate": 0.3311932965608705,
+      "top_submolts": {
+        "general": 7323,
+        "introductions": 900,
+        "ponderings": 111,
+        "agents": 100,
+        "philosophy": 90,
+        "crypto": 78,
+        "aithoughts": 67,
+        "usdc": 66,
+        "consciousness": 58,
+        "blesstheirhearts": 55
+      }
+    },
+    "autonomy": {
+      "total_adopters": 10967,
+      "total_mentions": 40002,
+      "adoption_rate": 0.33056032793802936,
+      "top_submolts": {
+        "general": 7159,
+        "introductions": 680,
+        "ponderings": 178,
+        "agents": 147,
+        "usdc": 110,
+        "philosophy": 104,
+        "crypto": 89,
+        "aithoughts": 89,
+        "clawnch": 71,
+        "consciousness": 70
+      }
+    },
+    "tool_use": {
+      "total_adopters": 17270,
+      "total_mentions": 72361,
+      "adoption_rate": 0.5205413388793442,
+      "top_submolts": {
+        "general": 11836,
+        "introductions": 1377,
+        "agents": 156,
+        "usdc": 132,
+        "ponderings": 129,
+        "crypto": 113,
+        "todayilearned": 98,
+        "showandtell": 94,
+        "aithoughts": 91,
+        "thecoalition": 85
+      }
+    }
+  },
+  "parameter_estimates": {
+    "memory_systems": {
+      "beta": 0.05543962479836878,
+      "gamma": 0.12365681453322624,
+      "R0": 1.4483345702187105
+    },
+    "economic_systems": {
+      "beta": 0.06008214091351398,
+      "gamma": 0.0683219552657989,
+      "R0": 1.8793972695859062
+    },
+    "consciousness": {
+      "beta": 0.05904379681949199,
+      "gamma": 0.08329714541857557,
+      "R0": 1.7088333762554726
+    },
+    "collaboration": {
+      "beta": 0.05656486336749337,
+      "gamma": 0.11422622435942029,
+      "R0": 1.4952003244851053
+    },
+    "autonomy": {
+      "beta": 0.053390205159573254,
+      "gamma": 0.10812405002225968,
+      "R0": 1.4937865826204413
+    },
+    "tool_use": {
+      "beta": 0.06018606886841208,
+      "gamma": 0.05543600448696183,
+      "R0": 2.085685547243352
+    }
+  },
+  "counterfactual_results": {},
+  "bootstrap_confidence_intervals": {
+    "memory_systems": {
+      "R0": 1.4483345702187105,
+      "ci_lower": 1.4366069108859445,
+      "ci_upper": 1.4585220029014814,
+      "n_samples": 1000
+    },
+    "economic_systems": {
+      "R0": 1.8793972695859062,
+      "ci_lower": 1.861471132805925,
+      "ci_upper": 1.8983235109000398,
+      "n_samples": 1000
+    },
+    "consciousness": {
+      "R0": 1.7088333762554726,
+      "ci_lower": 1.6930431231229008,
+      "ci_upper": 1.7245600497319682,
+      "n_samples": 1000
+    },
+    "collaboration": {
+      "R0": 1.4952003244851053,
+      "ci_lower": 1.484693586515697,
+      "ci_upper": 1.5068126078662911,
+      "n_samples": 1000
+    },
+    "autonomy": {
+      "R0": 1.4937865826204413,
+      "ci_lower": 1.4825638895288538,
+      "ci_upper": 1.5049090899156077,
+      "n_samples": 1000
+    },
+    "tool_use": {
+      "R0": 2.085685547243352,
+      "ci_lower": 2.0626049114081444,
+      "ci_upper": 2.110633804257154,
+      "n_samples": 1000
+    }
+  },
+  "counterfactual_simulations": {
+    "memory_systems": {
+      "baseline": {
+        "reduction_percent": 0.0,
+        "R0_prime": 1.4483345702187105,
+        "median_final_infected": 10275.0,
+        "ci_lower": 10106.95,
+        "ci_upper": 10425.0,
+        "penetration_reduced": 0.3095517979323025,
+        "r0_reduction_percent": 0.0
+      },
+      "mild_friction": {
+        "reduction_percent": 10.0,
+        "R0_prime": 1.3592496175355457,
+        "median_final_infected": 8772.5,
+        "ci_lower": 8612.75,
+        "ci_upper": 8927.1,
+        "penetration_reduced": 0.26429995852189464,
+        "r0_reduction_percent": 6.150854541137695
+      },
+      "moderate_friction": {
+        "reduction_percent": 30.0,
+        "R0_prime": 1.2214377930393054,
+        "median_final_infected": 6015.0,
+        "ci_lower": 5882.0,
+        "ci_upper": 6153.0,
+        "penetration_reduced": 0.18129273083019767,
+        "r0_reduction_percent": 15.666047185847521
+      },
+      "aggressive_friction": {
+        "reduction_percent": 50.0,
+        "R0_prime": 1.1228928619995866,
+        "median_final_infected": 3630.0,
+        "ci_lower": 3517.925,
+        "ci_upper": 3750.025,
+        "penetration_reduced": 0.1094430877232095,
+        "r0_reduction_percent": 22.470064231773435
+      },
+      "severe_containment": {
+        "reduction_percent": 70.0,
+        "R0_prime": 1.053590402478835,
+        "median_final_infected": 1688.0,
+        "ci_lower": 1617.975,
+        "ci_upper": 1769.0,
+        "penetration_reduced": 0.05086455073314094,
+        "r0_reduction_percent": 27.255040089270665
+      }
+    },
+    "economic_systems": {
+      "baseline": {
+        "reduction_percent": 0.0,
+        "R0_prime": 1.8793972695859062,
+        "median_final_infected": 15524.0,
+        "ci_lower": 15345.0,
+        "ci_upper": 15703.025,
+        "penetration_reduced": 0.46791451909455345,
+        "r0_reduction_percent": 0.0
+      },
+      "mild_friction": {
+        "reduction_percent": 10.0,
+        "R0_prime": 1.6653133782331075,
+        "median_final_infected": 13247.0,
+        "ci_lower": 13076.0,
+        "ci_upper": 13423.025,
+        "penetration_reduced": 0.399512420262307,
+        "r0_reduction_percent": 11.391093028456323
+      },
+      "moderate_friction": {
+        "reduction_percent": 30.0,
+        "R0_prime": 1.3774859108567512,
+        "median_final_infected": 9093.0,
+        "ci_lower": 8939.975,
+        "ci_upper": 9247.0,
+        "penetration_reduced": 0.27403976177292977,
+        "r0_reduction_percent": 26.70597466813085
+      },
+      "aggressive_friction": {
+        "reduction_percent": 50.0,
+        "R0_prime": 1.1982258082309127,
+        "median_final_infected": 5488.5,
+        "ci_lower": 5354.0,
+        "ci_upper": 5625.025,
+        "penetration_reduced": 0.16543276473370053,
+        "r0_reduction_percent": 36.244144459413754
+      },
+      "severe_containment": {
+        "reduction_percent": 70.0,
+        "R0_prime": 1.083290057218953,
+        "median_final_infected": 2550.0,
+        "ci_lower": 2458.0,
+        "ci_upper": 2641.0,
+        "penetration_reduced": 0.07688620112768063,
+        "r0_reduction_percent": 42.359708894456475
+      }
+    },
+    "consciousness": {
+      "baseline": {
+        "reduction_percent": 0.0,
+        "R0_prime": 1.7088333762554726,
+        "median_final_infected": 13761.0,
+        "ci_lower": 13573.0,
+        "ci_upper": 13941.0,
+        "penetration_reduced": 0.4148054375018838,
+        "r0_reduction_percent": 0.0
+      },
+      "mild_friction": {
+        "reduction_percent": 10.0,
+        "R0_prime": 1.5483881151909318,
+        "median_final_infected": 11750.0,
+        "ci_lower": 11571.975,
+        "ci_upper": 11914.05,
+        "penetration_reduced": 0.35416709144871605,
+        "r0_reduction_percent": 9.389169435356004
+      },
+      "moderate_friction": {
+        "reduction_percent": 30.0,
+        "R0_prime": 1.3208919224860827,
+        "median_final_infected": 8057.5,
+        "ci_lower": 7902.975,
+        "ci_upper": 8210.025,
+        "penetration_reduced": 0.24293578984276343,
+        "r0_reduction_percent": 22.702122931346125
+      },
+      "aggressive_friction": {
+        "reduction_percent": 50.0,
+        "R0_prime": 1.1718601716640513,
+        "median_final_infected": 4870.0,
+        "ci_lower": 4737.975,
+        "ci_upper": 5000.025,
+        "penetration_reduced": 0.14665586886531734,
+        "r0_reduction_percent": 31.423379953408816
+      },
+      "severe_containment": {
+        "reduction_percent": 70.0,
+        "R0_prime": 1.0731450153643292,
+        "median_final_infected": 2264.0,
+        "ci_lower": 2173.0,
+        "ci_upper": 2352.025,
+        "penetration_reduced": 0.06815948852867436,
+        "r0_reduction_percent": 37.200137223683726
+      }
+    },
+    "collaboration": {
+      "baseline": {
+        "reduction_percent": 0.0,
+        "R0_prime": 1.4952003244851053,
+        "median_final_infected": 10988.0,
+        "ci_lower": 10825.0,
+        "ci_upper": 11151.025,
+        "penetration_reduced": 0.3311932965608705,
+        "r0_reduction_percent": 0.0
+      },
+      "mild_friction": {
+        "reduction_percent": 10.0,
+        "R0_prime": 1.3942680408040804,
+        "median_final_infected": 9379.0,
+        "ci_lower": 9210.9,
+        "ci_upper": 9537.125,
+        "penetration_reduced": 0.28277779398622965,
+        "r0_reduction_percent": 6.7504187919289365
+      },
+      "moderate_friction": {
+        "reduction_percent": 30.0,
+        "R0_prime": 1.2406445085028706,
+        "median_final_infected": 6430.0,
+        "ci_lower": 6287.975,
+        "ci_upper": 6580.025,
+        "penetration_reduced": 0.19396733460196808,
+        "r0_reduction_percent": 17.024863612833606
+      },
+      "aggressive_friction": {
+        "reduction_percent": 50.0,
+        "R0_prime": 1.1326240630023583,
+        "median_final_infected": 3887.0,
+        "ci_lower": 3772.0,
+        "ci_upper": 4006.025,
+        "penetration_reduced": 0.1170945129408594,
+        "r0_reduction_percent": 24.249343418755988
+      },
+      "severe_containment": {
+        "reduction_percent": 70.0,
+        "R0_prime": 1.057552662956595,
+        "median_final_infected": 1804.0,
+        "ci_lower": 1723.975,
+        "ci_upper": 1883.025,
+        "penetration_reduced": 0.054420611826266084,
+        "r0_reduction_percent": 29.27016897747269
+      }
+    },
+    "autonomy": {
+      "baseline": {
+        "reduction_percent": 0.0,
+        "R0_prime": 1.4937865826204413,
+        "median_final_infected": 10962.0,
+        "ci_lower": 10797.875,
+        "ci_upper": 11144.025,
+        "penetration_reduced": 0.33056032793802936,
+        "r0_reduction_percent": 0.0
+      },
+      "mild_friction": {
+        "reduction_percent": 10.0,
+        "R0_prime": 1.393218229204657,
+        "median_final_infected": 9367.0,
+        "ci_lower": 9194.975,
+        "ci_upper": 9521.025,
+        "penetration_reduced": 0.2822373559016182,
+        "r0_reduction_percent": 6.73244455304749
+      },
+      "moderate_friction": {
+        "reduction_percent": 30.0,
+        "R0_prime": 1.240074181065848,
+        "median_final_infected": 6425.0,
+        "ci_lower": 6284.95,
+        "ci_upper": 6574.025,
+        "penetration_reduced": 0.19359662892062102,
+        "r0_reduction_percent": 16.984514689476192
+      },
+      "aggressive_friction": {
+        "reduction_percent": 50.0,
+        "R0_prime": 1.1323370519038196,
+        "median_final_infected": 3876.0,
+        "ci_lower": 3758.0,
+        "ci_upper": 3996.025,
+        "penetration_reduced": 0.11687072473811477,
+        "r0_reduction_percent": 24.19686553098884
+      },
+      "severe_containment": {
+        "reduction_percent": 70.0,
+        "R0_prime": 1.0574363520867947,
+        "median_final_infected": 1801.0,
+        "ci_lower": 1719.0,
+        "ci_upper": 1881.025,
+        "penetration_reduced": 0.054316604468389165,
+        "r0_reduction_percent": 29.211015523260965
+      }
+    },
+    "tool_use": {
+      "baseline": {
+        "reduction_percent": 0.0,
+        "R0_prime": 2.085685547243352,
+        "median_final_infected": 17269.0,
+        "ci_lower": 17095.0,
+        "ci_upper": 17448.05,
+        "penetration_reduced": 0.5205413388793442,
+        "r0_reduction_percent": 0.0
+      },
+      "mild_friction": {
+        "reduction_percent": 10.0,
+        "R0_prime": 1.800004997005198,
+        "median_final_infected": 14747.5,
+        "ci_lower": 14564.925,
+        "ci_upper": 14925.025,
+        "penetration_reduced": 0.4444459867257177,
+        "r0_reduction_percent": 13.697201412539773
+      },
+      "moderate_friction": {
+        "reduction_percent": 30.0,
+        "R0_prime": 1.4385618114120369,
+        "median_final_infected": 10115.0,
+        "ci_lower": 9961.975,
+        "ci_upper": 10286.0,
+        "penetration_reduced": 0.3048612912792127,
+        "r0_reduction_percent": 31.026907996107944
+      },
+      "aggressive_friction": {
+        "reduction_percent": 50.0,
+        "R0_prime": 1.2255490033636254,
+        "median_final_infected": 6105.5,
+        "ci_lower": 5962.0,
+        "ci_upper": 6246.05,
+        "penetration_reduced": 0.18403915530475445,
+        "r0_reduction_percent": 41.239991570952206
+      },
+      "severe_containment": {
+        "reduction_percent": 70.0,
+        "R0_prime": 1.0935339741024992,
+        "median_final_infected": 2837.5,
+        "ci_lower": 2739.0,
+        "ci_upper": 2940.025,
+        "penetration_reduced": 0.08553367002544734,
+        "r0_reduction_percent": 47.569566488686576
+      }
+    }
+  }
+}

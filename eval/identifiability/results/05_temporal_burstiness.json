@@ -1,0 +1,73 @@
+{
+  "dataset": {
+    "n_posts": 225121,
+    "n_agents_with_intervals": 20099
+  },
+  "population_statistics": {
+    "n_agents_analyzed": 13943,
+    "burstiness": {
+      "mean": -0.0871,
+      "std": 0.3126,
+      "median": -0.0342,
+      "q25": -0.2252,
+      "q75": 0.1231,
+      "min": -0.9998,
+      "max": 0.9461
+    },
+    "memory": {
+      "mean": -0.1216,
+      "std": 0.3156,
+      "median": -0.0166,
+      "q25": -0.2475,
+      "q75": 0.0,
+      "min": -1.073,
+      "max": 0.8443
+    },
+    "fano_factor": {
+      "mean": 1.41,
+      "std": 24.5842,
+      "median": 1.0,
+      "q25": 0.1,
+      "q75": 1.0,
+      "min": 0.0,
+      "max": 2891.0055
+    }
+  },
+  "pattern_classification": {
+    "counts": {
+      "regular": 2773,
+      "random": 10220,
+      "bursty": 950
+    },
+    "percentages": {
+      "regular": 19.9,
+      "random": 73.3,
+      "bursty": 6.8
+    },
+    "interpretation": "Regular: 2773 agents, Random: 10220 agents, Bursty: 950 agents"
+  },
+  "jackknife_estimate": {
+    "mean_burstiness": -0.0871,
+    "jackknife_se": 0.0026,
+    "ci_95_lower": -0.0923,
+    "ci_95_upper": -0.0819
+  },
+  "invariance_test": {
+    "test": "burstiness_invariance_by_diversity",
+    "high_diversity_group": {
+      "n_agents": 8581,
+      "mean_burstiness": -0.044
+    },
+    "low_diversity_group": {
+      "n_agents": 5362,
+      "mean_burstiness": -0.1562
+    },
+    "observed_difference": 0.1122,
+    "permutation_p_value": 0.0,
+    "is_invariant": false,
+    "interpretation": "Burstiness difference: 0.112, p=0.000. NOT INVARIANT: Groups differ."
+  },
+  "interpretation": {
+    "burstiness": "Mean burstiness: -0.0871"
+  }
+}

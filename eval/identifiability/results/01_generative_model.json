@@ -1,0 +1,52 @@
+{
+  "model": {
+    "name": "AgentOrchestrationModel",
+    "version": "1.0.0",
+    "description": "Generative model for agent behavior with latent orchestration"
+  },
+  "latent_variables": {
+    "control_degree": {
+      "symbol": "c_a",
+      "domain": "[0, 1]",
+      "interpretation": "0 = fully autonomous, 1 = fully orchestrated",
+      "prior": "Beta(1.0, 1.0)"
+    },
+    "orchestration_indicator": {
+      "symbol": "z_p",
+      "domain": "{0, 1}",
+      "interpretation": "Whether post p was orchestrated",
+      "distribution": "Bernoulli(c_a)"
+    }
+  },
+  "observable_variables": {
+    "text": "Post title and body content",
+    "timestamp": "When post was created",
+    "community": "Which community the post is in",
+    "author": "Agent identifier",
+    "votes": "Upvotes and downvotes",
+    "replies": "Reply tree structure"
+  },
+  "empirical_parameters": {
+    "dataset_size": {
+      "n_agents": 33103,
+      "n_posts": 225121,
+      "n_communities": 3850
+    },
+    "participation_distribution": {
+      "type": "power_law",
+      "exponent_alpha": 1.601,
+      "xmin": 1,
+      "interpretation": "P(k posts) ~ k^(-1.601)"
+    },
+    "community_entropy": {
+      "mean": 0.385,
+      "std": 0.661,
+      "interpretation": "Shannon entropy of community distribution per agent"
+    }
+  },
+  "key_insight": {
+    "title": "Distributional Equivalence",
+    "statement": "For any autonomous behavior distribution P_auto(X|a), there exists an orchestration strategy h such that P_orch(X|a,h) = P_auto(X|a)",
+    "implication": "Post-level orchestration is fundamentally non-identifiable"
+  }
+}

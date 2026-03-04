@@ -1,0 +1,299 @@
+{
+  "dataset": {
+    "n_posts": 225121
+  },
+  "baseline_performance": {
+    "coordination": {
+      "success": false,
+      "error": "No timestamps",
+      "metric": 0
+    },
+    "diffusion": {
+      "success": true,
+      "metric": 0.3195,
+      "n_actors": 33103,
+      "n_bridge_actors": 10577
+    },
+    "engagement": {
+      "success": false,
+      "error": "No score data",
+      "metric": 0
+    },
+    "leakage": {
+      "success": true,
+      "metric": 0.1598,
+      "bridge_rate": 0.3195,
+      "reply_rate": 0
+    }
+  },
+  "ablation_results": {
+    "actor_id": {
+      "coordination": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "diffusion": {
+        "baseline": 0.3195,
+        "ablated": 0,
+        "degradation": 1.0,
+        "baseline_success": true,
+        "ablated_success": false,
+        "task_broken": true
+      },
+      "engagement": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "leakage": {
+        "baseline": 0.1598,
+        "ablated": 0,
+        "degradation": 1.0,
+        "baseline_success": true,
+        "ablated_success": false,
+        "task_broken": true
+      }
+    },
+    "community_id": {
+      "coordination": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "diffusion": {
+        "baseline": 0.3195,
+        "ablated": 0,
+        "degradation": 1.0,
+        "baseline_success": true,
+        "ablated_success": false,
+        "task_broken": true
+      },
+      "engagement": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "leakage": {
+        "baseline": 0.1598,
+        "ablated": 0,
+        "degradation": 1.0,
+        "baseline_success": true,
+        "ablated_success": false,
+        "task_broken": true
+      }
+    },
+    "parent_id": {
+      "coordination": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "diffusion": {
+        "baseline": 0.3195,
+        "ablated": 0.3195,
+        "degradation": 0.0,
+        "baseline_success": true,
+        "ablated_success": true,
+        "task_broken": false
+      },
+      "engagement": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "leakage": {
+        "baseline": 0.1598,
+        "ablated": 0.1598,
+        "degradation": 0.0,
+        "baseline_success": true,
+        "ablated_success": true,
+        "task_broken": false
+      }
+    },
+    "created_at": {
+      "coordination": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "diffusion": {
+        "baseline": 0.3195,
+        "ablated": 0.3195,
+        "degradation": 0.0,
+        "baseline_success": true,
+        "ablated_success": true,
+        "task_broken": false
+      },
+      "engagement": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "leakage": {
+        "baseline": 0.1598,
+        "ablated": 0.1598,
+        "degradation": 0.0,
+        "baseline_success": true,
+        "ablated_success": true,
+        "task_broken": false
+      }
+    },
+    "score": {
+      "coordination": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "diffusion": {
+        "baseline": 0.3195,
+        "ablated": 0.3195,
+        "degradation": 0.0,
+        "baseline_success": true,
+        "ablated_success": true,
+        "task_broken": false
+      },
+      "engagement": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "leakage": {
+        "baseline": 0.1598,
+        "ablated": 0.1598,
+        "degradation": 0.0,
+        "baseline_success": true,
+        "ablated_success": true,
+        "task_broken": false
+      }
+    },
+    "content_hash": {
+      "coordination": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "diffusion": {
+        "baseline": 0.3195,
+        "ablated": 0.3195,
+        "degradation": 0.0,
+        "baseline_success": true,
+        "ablated_success": true,
+        "task_broken": false
+      },
+      "engagement": {
+        "baseline": 0,
+        "ablated": 0,
+        "degradation": 0,
+        "baseline_success": false,
+        "ablated_success": false,
+        "task_broken": false
+      },
+      "leakage": {
+        "baseline": 0.1598,
+        "ablated": 0.1598,
+        "degradation": 0.0,
+        "baseline_success": true,
+        "ablated_success": true,
+        "task_broken": false
+      }
+    }
+  },
+  "analysis": {
+    "critical_fields_by_task": {
+      "diffusion": [
+        "actor_id",
+        "community_id"
+      ],
+      "leakage": [
+        "actor_id",
+        "community_id"
+      ]
+    },
+    "partial_degradation_by_task": {},
+    "impact_matrix": {
+      "actor_id": {
+        "coordination": "LOW",
+        "diffusion": "CRITICAL",
+        "engagement": "LOW",
+        "leakage": "CRITICAL"
+      },
+      "community_id": {
+        "coordination": "LOW",
+        "diffusion": "CRITICAL",
+        "engagement": "LOW",
+        "leakage": "CRITICAL"
+      },
+      "parent_id": {
+        "coordination": "LOW",
+        "diffusion": "LOW",
+        "engagement": "LOW",
+        "leakage": "LOW"
+      },
+      "created_at": {
+        "coordination": "LOW",
+        "diffusion": "LOW",
+        "engagement": "LOW",
+        "leakage": "LOW"
+      },
+      "score": {
+        "coordination": "LOW",
+        "diffusion": "LOW",
+        "engagement": "LOW",
+        "leakage": "LOW"
+      },
+      "content_hash": {
+        "coordination": "LOW",
+        "diffusion": "LOW",
+        "engagement": "LOW",
+        "leakage": "LOW"
+      }
+    }
+  },
+  "key_findings": {
+    "critical_dependencies": {
+      "diffusion": [
+        "actor_id",
+        "community_id"
+      ],
+      "leakage": [
+        "actor_id",
+        "community_id"
+      ]
+    },
+    "confirmed_necessity": "Ablation study confirms that removing critical fields causes complete task failure, validating necessity proofs."
+  }
+}

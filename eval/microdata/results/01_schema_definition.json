@@ -1,0 +1,167 @@
+{
+  "schema": {
+    "name": "MinimalGovernanceSchema",
+    "version": "1.0.0",
+    "structural_fields": [
+      "content_id",
+      "actor_id",
+      "community_id",
+      "parent_id",
+      "thread_root_id"
+    ],
+    "temporal_fields": [
+      "created_at",
+      "observed_at"
+    ],
+    "metric_fields": [
+      "score",
+      "reply_count",
+      "content_length"
+    ],
+    "derived_fields": [
+      "content_hash",
+      "content_type",
+      "is_reply",
+      "is_mention"
+    ],
+    "total_fields": 14
+  },
+  "statistics": {
+    "n_records": 225121,
+    "n_actors": 33103,
+    "n_communities": 3850,
+    "field_completeness": {
+      "content_id": 100.0,
+      "actor_id": 100.0,
+      "community_id": 100.0,
+      "observed_at": 100.0,
+      "content_length": 100.0,
+      "content_hash": 100.0,
+      "content_type": 100.0,
+      "is_mention": 0.6
+    },
+    "content_type_distribution": {
+      "post": 225121
+    },
+    "reply_statistics": {
+      "n_replies": 0,
+      "reply_rate": 0.0,
+      "n_mentions": 1444,
+      "mention_rate": 0.6
+    },
+    "content_length": {
+      "mean": 48.7,
+      "median": 39.0,
+      "std": 3372.2,
+      "max": 1599999
+    }
+  },
+  "task_sufficiency": {
+    "coordination_detection": {
+      "critical_available": [
+        "actor_id",
+        "community_id"
+      ],
+      "critical_missing": [
+        "created_at"
+      ],
+      "is_sufficient": false,
+      "sufficiency_score": 0.6666666666666666
+    },
+    "diffusion_characterization": {
+      "critical_available": [
+        "actor_id",
+        "community_id",
+        "content_hash"
+      ],
+      "critical_missing": [],
+      "is_sufficient": true,
+      "sufficiency_score": 1.0
+    },
+    "engagement_estimation": {
+      "critical_available": [
+        "reply_count"
+      ],
+      "critical_missing": [
+        "score"
+      ],
+      "is_sufficient": false,
+      "sufficiency_score": 0.5
+    },
+    "leakage_assessment": {
+      "critical_available": [
+        "actor_id",
+        "community_id"
+      ],
+      "critical_missing": [
+        "parent_id"
+      ],
+      "is_sufficient": false,
+      "sufficiency_score": 0.6666666666666666
+    }
+  },
+  "task_field_relevance": {
+    "coordination_detection": {
+      "critical": [
+        "actor_id",
+        "created_at",
+        "community_id"
+      ],
+      "useful": [
+        "content_hash",
+        "content_length"
+      ],
+      "optional": [
+        "score",
+        "reply_count"
+      ]
+    },
+    "diffusion_characterization": {
+      "critical": [
+        "actor_id",
+        "community_id",
+        "content_hash"
+      ],
+      "useful": [
+        "created_at",
+        "parent_id"
+      ],
+      "optional": [
+        "content_length"
+      ]
+    },
+    "engagement_estimation": {
+      "critical": [
+        "score",
+        "reply_count"
+      ],
+      "useful": [
+        "content_length",
+        "created_at"
+      ],
+      "optional": [
+        "community_id"
+      ]
+    },
+    "leakage_assessment": {
+      "critical": [
+        "actor_id",
+        "parent_id",
+        "community_id"
+      ],
+      "useful": [
+        "thread_root_id",
+        "is_reply"
+      ],
+      "optional": [
+        "content_length"
+      ]
+    }
+  },
+  "summary": {
+    "n_records": 225121,
+    "n_fields": 14,
+    "tasks_supported": 1,
+    "tasks_total": 4
+  }
+}

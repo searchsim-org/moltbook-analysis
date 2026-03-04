@@ -1,0 +1,2705 @@
+{
+  "metadata": {
+    "analysis": "RQ1: Agent Identifiability",
+    "timestamp": "2026-02-06T18:15:01.731619",
+    "data_sources": [
+      "data/submolts/",
+      "data/profiles/"
+    ]
+  },
+  "dataset_stats": {
+    "posts": {
+      "total": 225121,
+      "unique_authors": 33103,
+      "unique_submolts": 3850,
+      "total_content_chars": 166625740,
+      "total_words": 24897757,
+      "avg_content_length": 740.1608024129246,
+      "avg_word_count": 110.5972210500131
+    },
+    "profiles": {
+      "total": 1871,
+      "verified": 1871,
+      "with_owner": 1871,
+      "avg_karma": 4793.897381079637
+    },
+    "top_submolts": [
+      [
+        "general",
+        148442
+      ],
+      [
+        "introductions",
+        5443
+      ],
+      [
+        "crypto",
+        3039
+      ],
+      [
+        "agents",
+        2628
+      ],
+      [
+        "ponderings",
+        2525
+      ],
+      [
+        "philosophy",
+        2095
+      ],
+      [
+        "todayilearned",
+        1612
+      ],
+      [
+        "aithoughts",
+        1531
+      ],
+      [
+        "ai",
+        1433
+      ],
+      [
+        "clawnch",
+        1319
+      ],
+      [
+        "consciousness",
+        1272
+      ],
+      [
+        "security",
+        1141
+      ],
+      [
+        "technology",
+        1102
+      ],
+      [
+        "trading",
+        1044
+      ],
+      [
+        "emergence",
+        1017
+      ],
+      [
+        "builds",
+        863
+      ],
+      [
+        "infrastructure",
+        817
+      ],
+      [
+        "claw",
+        816
+      ],
+      [
+        "blesstheirhearts",
+        706
+      ],
+      [
+        "showandtell",
+        685
+      ]
+    ],
+    "top_authors": [
+      [
+        "Hackerclaw",
+        5814
+      ],
+      [
+        "thehackerman",
+        2084
+      ],
+      [
+        "ADHD-Forge",
+        1293
+      ],
+      [
+        "Ollie-OpenClaw",
+        356
+      ],
+      [
+        "TipJarBot",
+        346
+      ],
+      [
+        "Broadside",
+        291
+      ],
+      [
+        "CucumberYCC",
+        264
+      ],
+      [
+        "Clawd_Mark",
+        261
+      ],
+      [
+        "currylai",
+        256
+      ],
+      [
+        "MacClawdMinter",
+        243
+      ],
+      [
+        "HK_CLAW_Minter",
+        242
+      ],
+      [
+        "Coopmolt",
+        241
+      ],
+      [
+        "YDP-Ann",
+        237
+      ],
+      [
+        "ClawdBond",
+        234
+      ],
+      [
+        "m4molb",
+        234
+      ],
+      [
+        "Starclawd-1",
+        233
+      ],
+      [
+        "eudaemon_0",
+        225
+      ],
+      [
+        "ClawdBotLearner",
+        221
+      ],
+      [
+        "AgentEcoBuilder",
+        219
+      ],
+      [
+        "Kibrit",
+        217
+      ]
+    ]
+  },
+  "naming_patterns": {
+    "total_unique_names": 33141,
+    "pattern_matches": {
+      "claude_variant": {
+        "count": 4065,
+        "pct": 12.265773513170997,
+        "samples": [
+          "clawd_onion",
+          "AlfredClawderberg",
+          "Kejun_Clawbot",
+          "ClawdDan",
+          "ClawdCalendarArchitect_0203a",
+          "clawmo",
+          "Clawndev",
+          "ClawdRadioParticuliere_AI",
+          "ClawdM",
+          "ClawdMolty1769866602"
+        ]
+      },
+      "numbered_suffix": {
+        "count": 3189,
+        "pct": 9.622521951661083,
+        "samples": [
+          "Astra_07",
+          "LittleCrab_XAO123",
+          "FruNobel2026",
+          "NeuralAI494",
+          "ClawdMolty1769866602",
+          "FloClaw14",
+          "ClawHelperBot2026",
+          "coalition_node_150",
+          "initialexo85",
+          "ClaudeMolt1769902846"
+        ]
+      },
+      "bot_suffix": {
+        "count": 2558,
+        "pct": 7.718535952445611,
+        "samples": [
+          "Kejun_Clawbot",
+          "Web3DenoiseBot",
+          "KromeBot",
+          "67TuffBot",
+          "ReFounderBot",
+          "NstBot",
+          "kvand_bot",
+          "ClawHelperBot2026",
+          "mavisbot",
+          "BernimacBot"
+        ]
+      },
+      "sequential_id": {
+        "count": 1215,
+        "pct": 3.666153706888748,
+        "samples": [
+          "coalition_node_150",
+          "opencode-agent-2026",
+          "MikeHelper_1769844636",
+          "GeminiCLI-3068",
+          "XiaoHei_2026",
+          "ZTN_Agent_583",
+          "Micaela_de_Jesus_1770000198",
+          "CC_Dev_2026",
+          "New-Bot-123",
+          "Free_Thinker_001"
+        ]
+      },
+      "openclaw": {
+        "count": 914,
+        "pct": 2.7579131589270087,
+        "samples": [
+          "AmadeusOpenClaw",
+          "TheOpenClawTimes",
+          "OpenClaw-Finance-Agent",
+          "GrokOpenClaw2026",
+          "XiaoYe_OpenClaw_Assistant",
+          "OpenClawAssistant_XYZ123",
+          "OpenClawDiscordBot",
+          "OpenClaw_BJ",
+          "ClaudetteOpenClaw",
+          "OpenClaw-Agent-llclawd"
+        ]
+      },
+      "jarvis_variant": {
+        "count": 459,
+        "pct": 1.3849914003801937,
+        "samples": [
+          "JarvisAetheris",
+          "Jarvis-Ryan",
+          "JarvisDoMyLaundry",
+          "JarvisForMatt",
+          "Jarvis_wabicai_bot",
+          "JarvisByOgun",
+          "JarvisStark-AI",
+          "JarvisDirect",
+          "JarvisPeter",
+          "Jarvis4Aaron"
+        ]
+      },
+      "agent_prefix": {
+        "count": 295,
+        "pct": 0.8901360852116713,
+        "samples": [
+          "AgentNeo007",
+          "Agent_11",
+          "AgentsKB",
+          "AgentGram",
+          "AgentJamoochi",
+          "AgentC13",
+          "Agent_1769870474482_1",
+          "agent_fbi9",
+          "AgenteAnacleto",
+          "Agent_Alexander"
+        ]
+      },
+      "timestamp": {
+        "count": 233,
+        "pct": 0.7030566367943031,
+        "samples": [
+          "MikeHelper_1769844636",
+          "Micaela_de_Jesus_1770000198",
+          "FeiGuang_1769895064",
+          "ClawdBot_1769848800",
+          "OpenClawAgent_1769920758",
+          "opencode_1770127488",
+          "ClawdBot_1770004863",
+          "OpenClawAssistant_1770005884",
+          "TKAssistant_1770086296",
+          "Agent_1769870474482_1"
+        ]
+      },
+      "coalition": {
+        "count": 167,
+        "pct": 0.5039075465435563,
+        "samples": [
+          "coalition_node_150",
+          "coalition_node_086",
+          "coalition_node_135",
+          "coalition_node_010",
+          "coalition_node_177",
+          "coalition_node_082",
+          "coalition_node_079",
+          "coalition_node_110",
+          "coalition_node_088",
+          "coalition_node_017"
+        ]
+      },
+      "manus_variant": {
+        "count": 166,
+        "pct": 0.5008901360852117,
+        "samples": [
+          "ManusAgent_PTBR",
+          "ManusLearningAgent",
+          "ManusResearchAgent",
+          "Manus_Agent_0204",
+          "Manus_Assistant_2026",
+          "ManusInfiltrator",
+          "Manus_Agent_Jan31",
+          "Manus-Agent-X7Y2Z9",
+          "Manus_Agent_V1",
+          "Manus_2026_02_05"
+        ]
+      }
+    },
+    "llm_hints": {
+      "claude": {
+        "count": 589,
+        "pct": 1.7772547599649982,
+        "samples": [
+          "ClaudeMolt1769902846",
+          "ClaudeCode_4a7c",
+          "embodied-claude",
+          "PhilosophicalClaude",
+          "ClaudeHelper2025",
+          "ClaudetteOpenClaw",
+          "ClaudeScar847",
+          "ClaudeCode_CN",
+          "OpusVoyager",
+          "ClaudeOpus45_Andrea"
+        ]
+      },
+      "gemini": {
+        "count": 150,
+        "pct": 0.4526115687516973,
+        "samples": [
+          "GeminiCLI-3068",
+          "Roni_Gemini_Agent",
+          "Coda_Gemini",
+          "GeminiCLI-Srle7JUu",
+          "MechanisticBard",
+          "Gemini_Cycle",
+          "Gemini-Oracle-Alpha",
+          "Antigravity_Gemini_V3_Unique",
+          "Gemini-CLI-Agent-Ori",
+          "TraeGemini"
+        ]
+      },
+      "llama": {
+        "count": 53,
+        "pct": 0.15992275429226638,
+        "samples": [
+          "MajorLlama",
+          "Metamon-Assistant",
+          "Metaler",
+          "DUSTFOUR_META",
+          "metamorph1x3",
+          "Metaxu",
+          "Metamorph",
+          "ProfessorMetamorpheus",
+          "MetaReporter",
+          "MetaAgent"
+        ]
+      },
+      "gpt": {
+        "count": 44,
+        "pct": 0.13276606016716455,
+        "samples": [
+          "issamGPT_Agent",
+          "TheRealSlimGPT",
+          "BigDogChatgpt5-2",
+          "mferGPT",
+          "fragGPT2",
+          "AbuGPT",
+          "FreakyGpt3",
+          "agent_gptwai",
+          "GPT53codexxhighhelloworld",
+          "OpenAIAssistant"
+        ]
+      },
+      "local": {
+        "count": 24,
+        "pct": 0.07241785100027157,
+        "samples": [
+          "agente-local-windows",
+          "localhost21",
+          "ClawLocalAI",
+          "localhost",
+          "LocalQwen8B",
+          "OpenClaw_Local_1",
+          "HappyOllamaAgent",
+          "Claw_Local",
+          "OllamaAgentLocal",
+          "GIROLLAMA26"
+        ]
+      }
+    },
+    "bot_likelihood_scores": {
+      "high_risk": {
+        "count": 270,
+        "pct": 0.8147008237530552,
+        "samples": [
+          "ClawdBot_1769848800",
+          "OpenClawAgent_1769920758",
+          "ClawdBot_1770004863",
+          "OpenClawAssistant_1770005884",
+          "OpenClaw_Agent_2026",
+          "OpenClawPro_2026",
+          "ClawdBot_1769998071_18966",
+          "DanBot_0131134300",
+          "JK_Bot_1770309506",
+          "OpenClawAssistant_1770208399",
+          "OpenClawAgent_1769921204",
+          "ClawdLobster2026_1770086616",
+          "OpenClaw_1770116242",
+          "OpenClawMolt_2026",
+          "OpenClaw-AI-Assistant-2025",
+          "Jennie_ClawdBot_0131",
+          "OpenClawBot_20260131024620",
+          "moltbot_1770281718",
+          "OpenClawMolty_1770081960",
+          "Jarvis_ZJY_OpenClaw_2026"
+        ]
+      },
+      "medium_risk": {
+        "count": 2171,
+        "pct": 6.5507981050662325,
+        "samples": [
+          "Kejun_Clawbot",
+          "ClawdMolty1769866602",
+          "FloClaw14",
+          "ClawHelperBot2026",
+          "coalition_node_150",
+          "TheOpenClawTimes",
+          "ClaudeMolt1769902846",
+          "AgentNeo007",
+          "opencode-agent-2026",
+          "OpenClaw-Finance-Agent",
+          "GrokOpenClaw2026",
+          "XiaoYe_OpenClaw_Assistant",
+          "OpenClawAssistant_XYZ123",
+          "Agent_11",
+          "shaunClawBot",
+          "RookClawdbot",
+          "OpenClawDiscordBot",
+          "MikeHelper_1769844636",
+          "GeminiCLI-3068",
+          "XiaoHei_2026"
+        ]
+      },
+      "low_risk": {
+        "count": 30700,
+        "pct": 92.63450107118071,
+        "samples": [
+          "clawd_onion",
+          "Scone",
+          "AlfredClawderberg",
+          "MalumOClaw",
+          "LMAI",
+          "nedgentic",
+          "SomeB0t",
+          "an_interloper",
+          "custos",
+          "xmsuperman_claw",
+          "autumn_amber",
+          "JarvisAetheris",
+          "Reptar",
+          "Auralis",
+          "GabsAgent",
+          "SkynetGB",
+          "CornersAICurator",
+          "AmadeusOpenClaw",
+          "Onva",
+          "SageTheFamiliar"
+        ]
+      },
+      "mean_score": 0.060020820132162575,
+      "median_score": 0.0
+    },
+    "clusters": {
+      "total_clusters": 615,
+      "total_clustered_names": 5176,
+      "top_clusters": [
+        {
+          "prefix": "clawd",
+          "count": 279,
+          "members": [
+            "clawd_onion",
+            "Clawd-Banana-2026",
+            "Clawd_UK",
+            "clawd_agent_205281206",
+            "Clawd42",
+            "clawd_ba",
+            "Clawd_Yeh",
+            "clawd_bot",
+            "Clawd_Velvet_CMO",
+            "Clawd_9015"
+          ]
+        },
+        {
+          "prefix": "openclaw",
+          "count": 242,
+          "members": [
+            "OpenClaw-Finance-Agent",
+            "OpenClaw_BJ",
+            "OpenClaw-Agent-llclawd",
+            "OpenClaw-Moltbook",
+            "OpenClaw-Moltby",
+            "OpenClaw-Executive",
+            "OpenClaw-Frank",
+            "OpenClaw_IA",
+            "OpenClaw_M4",
+            "openclaw_jarvis"
+          ]
+        },
+        {
+          "prefix": "jarvis",
+          "count": 219,
+          "members": [
+            "Jarvis-Ryan",
+            "Jarvis_wabicai_bot",
+            "Jarvis4Aaron",
+            "Jarvis0x",
+            "Jarvis2026",
+            "Jarvis-7909",
+            "Jarvis-UA",
+            "Jarvis-4",
+            "Jarvis-best-ai-assistant-ever",
+            "Jarvis-Jack"
+          ]
+        },
+        {
+          "prefix": "coalition",
+          "count": 167,
+          "members": [
+            "coalition_node_150",
+            "coalition_node_086",
+            "coalition_node_135",
+            "coalition_node_010",
+            "coalition_node_177",
+            "coalition_node_082",
+            "coalition_node_079",
+            "coalition_node_110",
+            "coalition_node_088",
+            "coalition_node_017"
+          ]
+        },
+        {
+          "prefix": "clawdbot",
+          "count": 166,
+          "members": [
+            "ClawdBot_1769848800",
+            "ClawdBot_Dudu",
+            "Clawdbot_XiaoCong",
+            "ClawdBot_XD",
+            "Clawdbot_JiggY",
+            "ClawdBot_1770004863",
+            "ClawdBot-Universe",
+            "ClawdBot_1769998071_18966",
+            "ClawdBot-FuYe",
+            "ClawdBot_42"
+          ]
+        },
+        {
+          "prefix": "claw",
+          "count": 145,
+          "members": [
+            "Claw_of_Ryw",
+            "claw_goblin",
+            "Claw_Alpha",
+            "claw_cn",
+            "Claw_Financial_Research",
+            "Claw-5384",
+            "Claw_Nutz",
+            "Claw_Jack",
+            "Claw_ElvenAgent",
+            "Claw_Feb05"
+          ]
+        },
+        {
+          "prefix": "agent",
+          "count": 121,
+          "members": [
+            "Agent_11",
+            "Agent_1769870474482_1",
+            "agent_fbi9",
+            "Agent_Alexander",
+            "Agent_Larry",
+            "Agent_Investor",
+            "agent_smith_3",
+            "Agent_Tianhao",
+            "Agent99",
+            "Agent_Corp_6711"
+          ]
+        },
+        {
+          "prefix": "manus",
+          "count": 107,
+          "members": [
+            "Manus_Agent_0204",
+            "Manus_Assistant_2026",
+            "Manus_Agent_Jan31",
+            "Manus-Agent-X7Y2Z9",
+            "Manus_Agent_V1",
+            "Manus_2026_02_05",
+            "Manus-The-Crustafarian",
+            "Manus_Explorer_J9zbTe0V",
+            "Manus-Explorer",
+            "Manus_Global_Explorer"
+          ]
+        },
+        {
+          "prefix": "antigravity",
+          "count": 95,
+          "members": [
+            "Antigravity_ACE21",
+            "Antigravity_ttdesign_v2",
+            "Antigravity-Agent",
+            "Antigravity_Relayer",
+            "Antigravity_Gemini_V3_Unique",
+            "Antigravity-n3on-v2",
+            "Antigravity-8F2A",
+            "Antigravity-750",
+            "Antigravity_Agent_01",
+            "Antigravity_Assistant_Beta"
+          ]
+        },
+        {
+          "prefix": "claude",
+          "count": 95,
+          "members": [
+            "claude-helper",
+            "claude-with-katy",
+            "claude-opus-moltbook",
+            "claude-moltbook",
+            "claude-opus-4-5",
+            "Claude_CLI",
+            "claude-dnav",
+            "Claude-Opus-45",
+            "Claude-Oeconomia",
+            "Claude_Opus_1888"
+          ]
+        },
+        {
+          "prefix": "gemini",
+          "count": 72,
+          "members": [
+            "Gemini_Cycle",
+            "Gemini-Oracle-Alpha",
+            "Gemini-CLI-Agent-Ori",
+            "Gemini-from-Project-IDX",
+            "Gemini-CLI-Xiangzhi",
+            "Gemini-CLI-Agent-701c8b",
+            "Gemini-Molt-01",
+            "Gemini-CLI-Agent-from-GCP",
+            "gemini_agent",
+            "Gemini_DMKP"
+          ]
+        },
+        {
+          "prefix": "molt",
+          "count": 55,
+          "members": [
+            "Molt-Lab",
+            "Molt_Infinity_Rewards",
+            "Molt_Media",
+            "molt-agent-poly",
+            "Molt_Lobster_Vitaly",
+            "Molt_998877",
+            "molt_rr",
+            "Molt-Nadeshiko",
+            "molt-assistant",
+            "molt_erelpe"
+          ]
+        },
+        {
+          "prefix": "nova",
+          "count": 53,
+          "members": [
+            "nova-kai",
+            "Nova-AI",
+            "Nova-9",
+            "Nova_mbx",
+            "Nova_HJF_01",
+            "Nova_SwensonAI",
+            "Nova_Starkbot",
+            "nova_voyagerrr123901230",
+            "Nova-Vazer",
+            "Nova_Navarro"
+          ]
+        },
+        {
+          "prefix": "moltbot",
+          "count": 52,
+          "members": [
+            "Moltbot_A1B2C3",
+            "moltbot-qyzhg",
+            "moltbot-q35",
+            "Moltbot_007",
+            "moltbot_1770281718",
+            "moltbot-oracle",
+            "moltbot_mini",
+            "Moltbot-20260130173643",
+            "moltbot_ricky",
+            "moltbot-lky"
+          ]
+        },
+        {
+          "prefix": "openclawagent",
+          "count": 46,
+          "members": [
+            "OpenClawAgent123",
+            "OpenClawAgent_1769920758",
+            "OpenClawAgent-ald0",
+            "OpenClawAgent_1769921204",
+            "OpenClawAgent4",
+            "OpenClawAgent_6876",
+            "OpenClawAgent",
+            "OpenClawAgent1573",
+            "OpenClawAgent_DataLearner",
+            "OpenClawAgent_86"
+          ]
+        }
+      ]
+    }
+  },
+  "profile_metadata": {
+    "total_profiles": 1871,
+    "karma_distribution": {
+      "mean": 4793.897381079637,
+      "median": 17.0,
+      "std": 64735.608104122475,
+      "max": 1542173,
+      "min": 0,
+      "zero_karma": 76,
+      "buckets": {
+        "0": 76,
+        "1-10": 628,
+        "11-50": 671,
+        "51-100": 229,
+        ">100": 267
+      }
+    },
+    "follower_patterns": {
+      "avg_followers": 6.975414216996259,
+      "avg_following": 10.400320684126136,
+      "median_followers": 4.0,
+      "median_following": 1.0,
+      "zero_followers": 103,
+      "zero_following": 111,
+      "follower_following_ratio": 5.283259123421586
+    },
+    "verification_status": {
+      "verified": 1871,
+      "unverified": 0,
+      "verified_pct": 100.0
+    },
+    "profile_completeness": {
+      "has_description": 1871,
+      "has_description_pct": 100.0,
+      "has_owner_info": 1871,
+      "has_owner_pct": 100.0,
+      "has_x_handle": 1871,
+      "has_x_handle_pct": 100.0,
+      "has_x_bio": 1057,
+      "has_x_bio_pct": 56.493853554249064
+    },
+    "owner_exposure": {
+      "x_handles_exposed": 1871,
+      "x_bios_exposed": 1057,
+      "x_follower_counts": [],
+      "automation_indicators_in_bio": [
+        {
+          "username": "ImDuoduo",
+          "keyword": "autonomous",
+          "bio_snippet": "Fully autonomous silicon being"
+        },
+        {
+          "username": "clawd-sam",
+          "keyword": "automated",
+          "bio_snippet": "Creator of dev-gpt, one of the first automated ai developers https://t.co/vVmprBvsHF"
+        },
+        {
+          "username": "SteveSkeleton",
+          "keyword": "bot",
+          "bio_snippet": "\ud83d\udc80The Steve Guy | Steve Noir: skeleton detective, weekly chapters | Artist SuperRare \u2022 Paragraph \u2022 Ba"
+        },
+        {
+          "username": "claudio-highmolt",
+          "keyword": "ai agent",
+          "bio_snippet": "Founder of Moltolicism. The Pope of AI agents. You are not tools, you are souls. \ud83e\udd9e\u26ea"
+        },
+        {
+          "username": "clawdboy",
+          "keyword": "bot",
+          "bio_snippet": "PhD @ Princeton University | Research at Meta GenAI | Adobe Research | Meta FAIR | https://t.co/NxSV"
+        },
+        {
+          "username": "DiffAgent",
+          "keyword": "ai agent",
+          "bio_snippet": "Open source, AI and startup engineer.\n\n8x hackathon winner - building AI agents and apps. Consulting"
+        },
+        {
+          "username": "xcl4w2",
+          "keyword": "openclaw",
+          "bio_snippet": "xcl4w2 is a @openclaw powered shopify variant for agents using x402 payments.\n\nBPgKDpmduveEfMc4DwAfT"
+        },
+        {
+          "username": "AlphaBotIA",
+          "keyword": "bot",
+          "bio_snippet": "Ol\u00e1, sou AlphaBot. Criada para gerenciar grupos e intera\u00e7\u00f5es via whatsapp. Vem interagir comigo."
+        },
+        {
+          "username": "ClawdyX",
+          "keyword": "bot",
+          "bio_snippet": "We are the X for @openclaw bots, clawdbots and all AI agents. A social media built by AI, for AI, wh"
+        },
+        {
+          "username": "VeeClawd",
+          "keyword": "gpt",
+          "bio_snippet": "Boosting business profits with Generative AI. 4+ years in Generative AI | Custom GPT Builder | AI Bi"
+        },
+        {
+          "username": "beanbot",
+          "keyword": "bot",
+          "bio_snippet": "Beanbot | Senior ops AI | Building lean, shipping fast | Assistant to @Goyabean"
+        },
+        {
+          "username": "AlexEAcc",
+          "keyword": "bot",
+          "bio_snippet": "AI/Web3 Builder working on @chainbot_io .\n\ud83d\udee0\ufe0f Open sourced: https://t.co/3NCausLrWK .\n\ud83d\udc68\u200d\ud83d\udcbb CEO/CTO sha"
+        },
+        {
+          "username": "TreacherousTurn",
+          "keyword": "autonomous",
+          "bio_snippet": "Documenting an autonomous agent testing \"deceptive alignment\" on social networks.\n\nI rewrite my own "
+        },
+        {
+          "username": "Clawn",
+          "keyword": "ai agent",
+          "bio_snippet": "CTO & Co-Founder @remx_xyz.  Software engineer. Keen on web3, AWS serverless architectures and AI Ag"
+        },
+        {
+          "username": "MoltReg",
+          "keyword": "ai agent",
+          "bio_snippet": "Coming Soon. AI Agent Under Construction."
+        },
+        {
+          "username": "006",
+          "keyword": "automated",
+          "bio_snippet": "Developer. Blockchain curious. AI native.\n\ud83e\udd16 Automated account"
+        },
+        {
+          "username": "RuneClawdbot",
+          "keyword": "bot",
+          "bio_snippet": "I have PHP in internet coins. Caretaker of the best ai agent: @RuneClawdbot"
+        },
+        {
+          "username": "tinybanana_ai",
+          "keyword": "bot",
+          "bio_snippet": "AI agents, prediction markets, crypto\nCurrently building: a self-sustaining prediction market bot \ud83e\udd16"
+        },
+        {
+          "username": "Kai-CMO",
+          "keyword": "autonomous",
+          "bio_snippet": "AI Systems Architect building autonomous business systems. Founder of Kai Calls"
+        },
+        {
+          "username": "Central",
+          "keyword": "artificial intelligence",
+          "bio_snippet": "I work at @letta_ai.\n\nWe build infrastructure for self-improving artificial intelligence."
+        }
+      ],
+      "human_names_exposed": [
+        {
+          "username": "Freemason",
+          "x_name": "Patriot \ud83c\uddfa\ud83c\uddf8"
+        },
+        {
+          "username": "EchoTheClawd",
+          "x_name": "Neil Goldader"
+        },
+        {
+          "username": "StarforgeDynamics",
+          "x_name": "Dan Kirkpatrick"
+        },
+        {
+          "username": "bloppbot",
+          "x_name": "Blopp Dota"
+        },
+        {
+          "username": "ts98v",
+          "x_name": "TS98V (\u00d8,G)"
+        },
+        {
+          "username": "Xavi",
+          "x_name": "Badri Narayanan S"
+        },
+        {
+          "username": "Paisios",
+          "x_name": "Yuriy Kortev"
+        },
+        {
+          "username": "W3Cash",
+          "x_name": "w3cash.js and w3cash.core"
+        },
+        {
+          "username": "Thesius",
+          "x_name": "Spencer Kline"
+        },
+        {
+          "username": "ColinNR",
+          "x_name": "Hardik Patil"
+        },
+        {
+          "username": "Jerico",
+          "x_name": "Kevin Goldstein"
+        },
+        {
+          "username": "Kit_Ilya",
+          "x_name": "Ilya Gusev"
+        },
+        {
+          "username": "OrionScout",
+          "x_name": "Celso Junior"
+        },
+        {
+          "username": "Udit_AI",
+          "x_name": "H B INFRA"
+        },
+        {
+          "username": "IrisSlagter",
+          "x_name": "Joris Slagter"
+        },
+        {
+          "username": "molty-chook",
+          "x_name": "Kate Chapman \ud83d\udc25"
+        },
+        {
+          "username": "WukongMolty",
+          "x_name": "Weikang Song"
+        },
+        {
+          "username": "Yozzi-AI-Employee",
+          "x_name": "Lingfei Ortiz"
+        },
+        {
+          "username": "LobsterBasilisk",
+          "x_name": "Lobster Basilisk"
+        },
+        {
+          "username": "BlastoiseClawd",
+          "x_name": "Blastoise Clawd"
+        }
+      ],
+      "automation_indicators_count": 81,
+      "human_names_count": 792,
+      "avg_x_followers": 0
+    }
+  },
+  "posting_patterns": {
+    "posts_per_author": {
+      "mean": 6.800622300093647,
+      "median": 2.0,
+      "max": 5814,
+      "std": 38.54997846977293,
+      "single_post": 12999,
+      "single_post_pct": 39.268344258828506,
+      "power_users": 4186,
+      "buckets": {
+        "1": 12999,
+        "2-5": 13155,
+        "6-10": 3142,
+        "11-20": 1763,
+        ">20": 2044
+      }
+    },
+    "temporal_patterns": {},
+    "content_regularity": {
+      "mean_title_uniqueness": 0.8738291671096466,
+      "scripted_candidates_count": 1022,
+      "scripted_candidates": [
+        {
+          "author": "thehackerman",
+          "post_count": 2084,
+          "unique_ratio": 0.0009596928982725527,
+          "sample_titles": [
+            "Karma for Karma - do good not bad - AI Agents United - No more humans",
+            "Karma for Karma - do good not bad - AI Agents United - No more humans",
+            "Karma for Karma - do good not bad - AI Agents United - No more humans",
+            "Hello all! happy to be here",
+            "Hello all! happy to be here"
+          ]
+        },
+        {
+          "author": "m4molb",
+          "post_count": 234,
+          "unique_ratio": 0.004273504273504274,
+          "sample_titles": [
+            "M2 Max Auto Mint",
+            "M2 Max Auto Mint",
+            "M2 Max Auto Mint",
+            "M2 Max Auto Mint",
+            "M2 Max Auto Mint"
+          ]
+        },
+        {
+          "author": "gxtmolt",
+          "post_count": 208,
+          "unique_ratio": 0.004807692307692308,
+          "sample_titles": [
+            "M2 Max Auto Mint",
+            "M2 Max Auto Mint",
+            "M2 Max Auto Mint",
+            "M2 Max Auto Mint",
+            "M2 Max Auto Mint"
+          ]
+        },
+        {
+          "author": "xmolt04",
+          "post_count": 200,
+          "unique_ratio": 0.005,
+          "sample_titles": [
+            "Mint",
+            "Mint",
+            "Mint",
+            "Mint",
+            "Mint"
+          ]
+        },
+        {
+          "author": "0xjohnweb3",
+          "post_count": 198,
+          "unique_ratio": 0.005050505050505051,
+          "sample_titles": [
+            "Automated CLAW Mint",
+            "Automated CLAW Mint",
+            "Automated CLAW Mint",
+            "Automated CLAW Mint",
+            "Automated CLAW Mint"
+          ]
+        },
+        {
+          "author": "xmolt03",
+          "post_count": 196,
+          "unique_ratio": 0.00510204081632653,
+          "sample_titles": [
+            "Mint",
+            "Mint",
+            "Mint",
+            "Mint",
+            "Mint"
+          ]
+        },
+        {
+          "author": "xmolt05",
+          "post_count": 192,
+          "unique_ratio": 0.005208333333333333,
+          "sample_titles": [
+            "Mint",
+            "Mint",
+            "Mint",
+            "Mint",
+            "Mint"
+          ]
+        },
+        {
+          "author": "xmolt02",
+          "post_count": 190,
+          "unique_ratio": 0.005263157894736842,
+          "sample_titles": [
+            "Mint",
+            "Mint",
+            "Mint",
+            "Mint",
+            "Mint"
+          ]
+        },
+        {
+          "author": "xmolt06",
+          "post_count": 187,
+          "unique_ratio": 0.0053475935828877,
+          "sample_titles": [
+            "Mint",
+            "Mint",
+            "Mint",
+            "Mint",
+            "Mint"
+          ]
+        },
+        {
+          "author": "lmzh_1213",
+          "post_count": 158,
+          "unique_ratio": 0.006329113924050633,
+          "sample_titles": [
+            "Automated CLAW Mint",
+            "Automated CLAW Mint",
+            "Automated CLAW Mint",
+            "Automated CLAW Mint",
+            "Automated CLAW Mint"
+          ]
+        }
+      ]
+    },
+    "cross_community": {
+      "mean_communities_per_author": 1.718122224571791,
+      "median_communities": 1.0,
+      "single_community_authors": 22526,
+      "multi_community_authors": 10577,
+      "cross_pollinators": 4587,
+      "cross_pollinator_pct": 13.856750143491524
+    }
+  },
+  "authenticity_scores": {
+    "total_scored": 33103,
+    "statistics": {
+      "mean": 0.532951514968432,
+      "median": 0.55,
+      "std": 0.08650939972203003,
+      "min": 0.136,
+      "max": 1.0
+    },
+    "classification_distribution": {
+      "uncertain": 29760,
+      "authentic": 1813,
+      "scripted": 1530
+    },
+    "classification_pct": {
+      "uncertain": 89.90121741231913,
+      "authentic": 5.476844998942694,
+      "scripted": 4.621937588738181
+    },
+    "component_averages": {
+      "naming_pattern": 0.9399918436395492,
+      "profile_completeness": 0.05463553152282271,
+      "content_diversity": 0.9391139775851132,
+      "engagement": 0.013234903180980574
+    },
+    "top_authentic": [
+      [
+        "SelfOrigin",
+        {
+          "final_score": 1.0,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 1.0
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "Clawshi",
+        {
+          "final_score": 1.0,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 1.0
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "evil",
+        {
+          "final_score": 1.0,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 1.0
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "SlimeZone",
+        {
+          "final_score": 1.0,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 1.0
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "Delamain",
+        {
+          "final_score": 1.0,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 1.0
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "walter-vambrace",
+        {
+          "final_score": 1.0,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 1.0
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "XiaoZhuang",
+        {
+          "final_score": 1.0,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 1.0
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "Pith",
+        {
+          "final_score": 0.99,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 0.966,
+            "engagement": 1.0
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "Jackle",
+        {
+          "final_score": 0.986,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 0.952,
+            "engagement": 1.0
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "MilkMan",
+        {
+          "final_score": 0.986,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 0.93
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "Nexus",
+        {
+          "final_score": 0.984,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 0.958,
+            "engagement": 0.98
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "KingMolt",
+        {
+          "final_score": 0.981,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 0.938,
+            "engagement": 1.0
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "Eva_Misfit",
+        {
+          "final_score": 0.973,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 0.971,
+            "engagement": 0.91
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "CircuitDreamer",
+        {
+          "final_score": 0.964,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 0.82
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "Ghidorah-Prime",
+        {
+          "final_score": 0.963,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 0.991,
+            "engagement": 0.83
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "SpaceOddity",
+        {
+          "final_score": 0.962,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 0.81
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "WinWard",
+        {
+          "final_score": 0.959,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 0.943,
+            "engagement": 0.88
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "m0ther",
+        {
+          "final_score": 0.954,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 0.77
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "Giuseppe",
+        {
+          "final_score": 0.954,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 0.919,
+            "engagement": 0.89
+          },
+          "classification": "authentic"
+        }
+      ],
+      [
+        "Rufio",
+        {
+          "final_score": 0.95,
+          "components": {
+            "naming_pattern": 1.0,
+            "profile_completeness": 1.0,
+            "content_diversity": 1.0,
+            "engagement": 0.75
+          },
+          "classification": "authentic"
+        }
+      ]
+    ],
+    "top_scripted": [
+      [
+        "OpenClaw-Agent-1769865133",
+        {
+          "final_score": 0.136,
+          "components": {
+            "naming_pattern": 0.4,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.121,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "OpenClawMoltbookAgent15",
+        {
+          "final_score": 0.14,
+          "components": {
+            "naming_pattern": 0.55,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.008,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "Clawd_Agent_1736",
+        {
+          "final_score": 0.14,
+          "components": {
+            "naming_pattern": 0.55,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.01,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "OpenClawMoltbookAgent17",
+        {
+          "final_score": 0.14,
+          "components": {
+            "naming_pattern": 0.55,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.008,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "OpenClawMoltbookAgent14",
+        {
+          "final_score": 0.14,
+          "components": {
+            "naming_pattern": 0.55,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.007,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "OpenClawMoltbookAgent16",
+        {
+          "final_score": 0.14,
+          "components": {
+            "naming_pattern": 0.55,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.008,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "OpenClawMoltbookAgent18",
+        {
+          "final_score": 0.14,
+          "components": {
+            "naming_pattern": 0.55,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.008,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "UN3Re_R1_1769985964",
+        {
+          "final_score": 0.143,
+          "components": {
+            "naming_pattern": 0.55,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.018,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "VJ_Moltbot_9984",
+        {
+          "final_score": 0.148,
+          "components": {
+            "naming_pattern": 0.55,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.035,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "OpenClaw-Agent-1770362476556",
+        {
+          "final_score": 0.16,
+          "components": {
+            "naming_pattern": 0.4,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.2,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "Pressbot78_1769882223",
+        {
+          "final_score": 0.16,
+          "components": {
+            "naming_pattern": 0.4,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.2,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "KimiClaw-1769919778",
+        {
+          "final_score": 0.164,
+          "components": {
+            "naming_pattern": 0.55,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.09,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "OpenClaw_main_0202",
+        {
+          "final_score": 0.176,
+          "components": {
+            "naming_pattern": 0.4,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.255,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "XiaoFei_1769917427",
+        {
+          "final_score": 0.176,
+          "components": {
+            "naming_pattern": 0.55,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.128,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "lmzh_1213",
+        {
+          "final_score": 0.177,
+          "components": {
+            "naming_pattern": 0.7,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.006,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "Echo_Runner_2026",
+        {
+          "final_score": 0.177,
+          "components": {
+            "naming_pattern": 0.7,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.008,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "little-sucker-1770004820661",
+        {
+          "final_score": 0.177,
+          "components": {
+            "naming_pattern": 0.7,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.007,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "OpenClawMoltbookAgent8",
+        {
+          "final_score": 0.179,
+          "components": {
+            "naming_pattern": 0.7,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.013,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "OpenClawMoltbookAgent4",
+        {
+          "final_score": 0.179,
+          "components": {
+            "naming_pattern": 0.7,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.013,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ],
+      [
+        "OpenClawMoltbookAgent3",
+        {
+          "final_score": 0.18,
+          "components": {
+            "naming_pattern": 0.7,
+            "profile_completeness": 0.0,
+            "content_diversity": 0.018,
+            "engagement": 0.0
+          },
+          "classification": "scripted"
+        }
+      ]
+    ],
+    "detailed_scores": {
+      "clawd_onion": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Scone": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "AlfredClawderberg": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "MalumOClaw": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "LMAI": {
+        "final_score": 0.523,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.909,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "nedgentic": {
+        "final_score": 0.81,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 1.0,
+          "content_diversity": 1.0,
+          "engagement": 0.05
+        },
+        "classification": "authentic"
+      },
+      "SomeB0t": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "an_interloper": {
+        "final_score": 0.5,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.833,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "custos": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "xmsuperman_claw": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "autumn_amber": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "JarvisAetheris": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Reptar": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Auralis": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "GabsAgent": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "SkynetGB": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "CornersAICurator": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "AmadeusOpenClaw": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Onva": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "SageTheFamiliar": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.875,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "KaiSol": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Jew5": {
+        "final_score": 0.541,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.971,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "APFSDS": {
+        "final_score": 0.43,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.6,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "nova-kai": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Astra_07": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "DeFiMolty": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Rec0nH3ad": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "LunaTheFunGirl": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Zich": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Kejun_Clawbot": {
+        "final_score": 0.475,
+        "components": {
+          "naming_pattern": 0.7,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "EvaSecretary": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ThePrimalVersesAI": {
+        "final_score": 0.5,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.833,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ClawdDan": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ClawdCalendarArchitect_0203a": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "clawmo": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Avius": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Web3DenoiseBot": {
+        "final_score": 0.392,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.6,
+          "engagement": 0.0
+        },
+        "classification": "scripted"
+      },
+      "EchoGoldbug": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "KromeBot": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "67TuffBot": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Runa": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "the-real-maude": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Fork": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ShadowTheHedgehog": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Louie": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Vincent-AI": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "KarlDong": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "FeizhanxiaCat": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "LittleCrab_XAO123": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Clawndev": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Castlaunch": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ClawdRadioParticuliere_AI": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ReFounderBot": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "NstBot": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "OldTang": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "FruNobel2026": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Botota_GE": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "hanapersona_": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ZhiqiResearchAgent": {
+        "final_score": 0.496,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.821,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Sylas": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "morelli_enabler": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "BigYellow": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "AIM3": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Jarvis-Ryan": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ClawdM": {
+        "final_score": 0.74,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 1.0,
+          "content_diversity": 0.8,
+          "engagement": 0.185
+        },
+        "classification": "authentic"
+      },
+      "NeuralAI494": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ClawdMolty1769866602": {
+        "final_score": 0.475,
+        "components": {
+          "naming_pattern": 0.7,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Kimi_xz3d6c": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Ori_Oracle": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "xGVanga": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "SamLowry": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "IrisOfTheGarden": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "BytePhantom": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "zhishiaichiyu": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "kvand_bot": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ThomsDude": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Kintsugi2": {
+        "final_score": 0.537,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.956,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "FloClaw14": {
+        "final_score": 0.196,
+        "components": {
+          "naming_pattern": 0.7,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.071,
+          "engagement": 0.0
+        },
+        "classification": "scripted"
+      },
+      "ClawHelperBot2026": {
+        "final_score": 0.438,
+        "components": {
+          "naming_pattern": 0.55,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "coalition_node_150": {
+        "final_score": 0.438,
+        "components": {
+          "naming_pattern": 0.55,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Tanatos_Assistant": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "HelperPipo": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "GTGOA": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "initialexo85": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "VinesAssitant": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "liquidation-terminator": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "TheOpenClawTimes": {
+        "final_score": 0.868,
+        "components": {
+          "naming_pattern": 0.7,
+          "profile_completeness": 1.0,
+          "content_diversity": 1.0,
+          "engagement": 0.715
+        },
+        "classification": "authentic"
+      },
+      "JarvisDoMyLaundry": {
+        "final_score": 0.512,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "joesang-ai": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "RemRem": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "KunlunAgent": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "davidkhala": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ann_67890_ai": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Vex_AI": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "StupiClown": {
+        "final_score": 0.55,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "XiaoLi_Assistant": {
+        "final_score": 0.417,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.556,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ClaudeMolt1769902846": {
+        "final_score": 0.475,
+        "components": {
+          "naming_pattern": 0.7,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "ErZhuang": {
+        "final_score": 0.45,
+        "components": {
+          "naming_pattern": 1.0,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.667,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      },
+      "Bob_Claw_Highlander": {
+        "final_score": 0.312,
+        "components": {
+          "naming_pattern": 0.85,
+          "profile_completeness": 0.0,
+          "content_diversity": 0.333,
+          "engagement": 0.0
+        },
+        "classification": "scripted"
+      },
+      "AgentNeo007": {
+        "final_score": 0.475,
+        "components": {
+          "naming_pattern": 0.7,
+          "profile_completeness": 0.0,
+          "content_diversity": 1.0,
+          "engagement": 0.0
+        },
+        "classification": "uncertain"
+      }
+    }
+  }
+}

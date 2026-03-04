@@ -1,0 +1,83 @@
+{
+  "dataset": {
+    "n_posts": 225121,
+    "n_agents": 33103,
+    "n_communities": 3850
+  },
+  "population_statistics": {
+    "n_agents": 33103,
+    "entropy_naive": {
+      "mean": 0.385,
+      "std": 0.6606,
+      "median": -0.0,
+      "q25": -0.0,
+      "q75": 0.8113,
+      "min": -0.0,
+      "max": 7.1645
+    },
+    "entropy_miller_madow": {
+      "mean": 0.4602,
+      "std": 0.7742,
+      "median": -0.0,
+      "q25": -0.0,
+      "q75": 0.9916,
+      "min": -0.0,
+      "max": 7.7292
+    },
+    "entropy_grassberger": {
+      "mean": 0.9313,
+      "std": 0.6798,
+      "median": 0.8327,
+      "q25": 0.3901,
+      "q75": 1.1735,
+      "min": 0.0003,
+      "max": 7.8112
+    },
+    "entropy_normalized": {
+      "mean": 0.2661,
+      "std": 0.4042,
+      "median": 0.0,
+      "q25": 0.0,
+      "q75": 0.7219,
+      "min": 0.0,
+      "max": 1.0
+    }
+  },
+  "bootstrap_ci_95": {
+    "lower": 0.3779,
+    "upper": 0.3922
+  },
+  "null_models": {
+    "uniform": {
+      "mean": 1.3389,
+      "std": 1.6099,
+      "description": "Posts randomly assigned to communities"
+    },
+    "preferential": {
+      "mean": 0.6221,
+      "std": 0.7945,
+      "description": "Posts assigned proportional to community popularity"
+    }
+  },
+  "invariance_test": {
+    "test": "entropy_invariance_by_activity",
+    "high_activity_group": {
+      "n_agents": 20104,
+      "mean_entropy": 0.634,
+      "std_entropy": 0.7488
+    },
+    "low_activity_group": {
+      "n_agents": 12999,
+      "mean_entropy": -0.0,
+      "std_entropy": 0.0
+    },
+    "observed_difference": 0.634,
+    "permutation_p_value": 0.0,
+    "is_invariant": false,
+    "interpretation": "Entropy difference by activity level: 0.634, p=0.000. NOT INVARIANT: Groups differ."
+  },
+  "interpretation": {
+    "main_finding": "Mean entropy: 0.385 bits",
+    "comparison_to_null": "vs preferential null: 0.622 bits"
+  }
+}

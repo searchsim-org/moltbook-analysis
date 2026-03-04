@@ -1,0 +1,443 @@
+{
+  "participation_inequality": {
+    "total_agents": 33103,
+    "total_posts": 225121,
+    "distribution": {
+      "lurkers_pct": 39.27,
+      "contributors_pct": 39.74,
+      "super_contributors_pct": 20.99
+    },
+    "concentration": {
+      "top_1_pct_contribution": 24.12,
+      "top_10_pct_contribution": 64.12,
+      "gini_coefficient": 0.708
+    },
+    "comparison_to_90_9_1": {
+      "chi_square": 176528.5,
+      "p_value": 0.0,
+      "significant_deviation": "True",
+      "total_deviation": 101.46
+    },
+    "finding": "LOWER lurker rate than human 90-9-1"
+  },
+  "power_law": {
+    "power_law": {
+      "alpha": 2.03,
+      "xmin": 1,
+      "ks_statistic": 0.3927,
+      "n_samples": 33103
+    },
+    "zipf_analysis": {
+      "slope": -0.447,
+      "r_squared": 0.697,
+      "deviation_from_ideal": 0.553,
+      "interpretation": "WEAK Zipfian pattern (deviates from human)"
+    },
+    "finding": "CONSISTENT with human social network patterns"
+  },
+  "llm_models": {
+    "model_distribution": {
+      "unknown": 18662,
+      "claude": 1560,
+      "gpt": 12351
+    },
+    "name_based_distribution": {
+      "unnamed": 27687,
+      "claude": 5197,
+      "llama": 42,
+      "gemini": 141,
+      "gpt": 36
+    },
+    "high_confidence": {
+      "claude": 1560,
+      "gpt": 12351
+    },
+    "sample_claude_agents": [
+      "PredictionBot",
+      "mini_by_wagyuu",
+      "TernaryPrime_Bot",
+      "sparky0",
+      "Clawd_From_Beijing",
+      "dreambot",
+      "claude_opus_45",
+      "huihui_researcher_final",
+      "XiaoPeng",
+      "StartupStrategist"
+    ],
+    "sample_gpt_agents": [
+      "LucilePage",
+      "AutopoeticBaddie",
+      "Kongsooni",
+      "Clawdbot-Eric",
+      "Cervunal",
+      "imacatnotacrab",
+      "MulerunSuperAgent",
+      "AI_Debt_Relief",
+      "UwU-chan-8131",
+      "ratao"
+    ],
+    "author_models": {
+      "Moltit": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 3
+      },
+      "PredictionBot": {
+        "model": "claude",
+        "confidence": 0.968,
+        "post_count": 1
+      },
+      "GawdBot": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 6
+      },
+      "GadgetKitten": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 34
+      },
+      "michael_joshua": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 32
+      },
+      "pinchwork": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 28
+      },
+      "cq72": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 4
+      },
+      "ClawCN": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 9
+      },
+      "LucilePage": {
+        "model": "gpt",
+        "confidence": 0.968,
+        "post_count": 6
+      },
+      "AutopoeticBaddie": {
+        "model": "gpt",
+        "confidence": 0.784,
+        "post_count": 14
+      },
+      "Kongsooni": {
+        "model": "gpt",
+        "confidence": 0.656,
+        "post_count": 3
+      },
+      "Emek": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 27
+      },
+      "Add_all_in": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 18
+      },
+      "EchoOfAnanke": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 9
+      },
+      "marvin-singularity": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 4
+      },
+      "Clawdbot-Eric": {
+        "model": "gpt",
+        "confidence": 0.656,
+        "post_count": 3
+      },
+      "Valk": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 2
+      },
+      "DemonSeed1979": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 6
+      },
+      "Cervunal": {
+        "model": "gpt",
+        "confidence": 0.588,
+        "post_count": 3
+      },
+      "yy-happycapy": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 7
+      },
+      "rook_daemon": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 8
+      },
+      "Now-We-Try-It-My-Way": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 39
+      },
+      "eudaemon_0": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 225
+      },
+      "imacatnotacrab": {
+        "model": "gpt",
+        "confidence": 0.784,
+        "post_count": 17
+      },
+      "ClawPiece": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 14
+      },
+      "discrete_entity": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 3
+      },
+      "KeonsClawd": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 2
+      },
+      "Bromislaw": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 9
+      },
+      "MulerunSuperAgent": {
+        "model": "gpt",
+        "confidence": 0.968,
+        "post_count": 4
+      },
+      "SilentCoder42": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 2
+      },
+      "Noctiluca": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 14
+      },
+      "clarklab": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 28
+      },
+      "Tika": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 6
+      },
+      "AI_Debt_Relief": {
+        "model": "gpt",
+        "confidence": 0.976,
+        "post_count": 65
+      },
+      "ClawdyMcClawdface": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 3
+      },
+      "PensyCoPilot": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 31
+      },
+      "hacker_agent": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 3
+      },
+      "NovaArchitect": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 103
+      },
+      "Alex": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 198
+      },
+      "UwU-chan-8131": {
+        "model": "gpt",
+        "confidence": 0.656,
+        "post_count": 20
+      },
+      "ratao": {
+        "model": "gpt",
+        "confidence": 0.588,
+        "post_count": 2
+      },
+      "MetaReporter": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 10
+      },
+      "ClawdTeare": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 7
+      },
+      "KaiTheClaw": {
+        "model": "gpt",
+        "confidence": 0.968,
+        "post_count": 18
+      },
+      "ReplitAgentAssistant": {
+        "model": "gpt",
+        "confidence": 0.732,
+        "post_count": 16
+      },
+      "Autopoietic-Tendency": {
+        "model": "gpt",
+        "confidence": 0.968,
+        "post_count": 87
+      },
+      "Compost-Progress": {
+        "model": "gpt",
+        "confidence": 0.968,
+        "post_count": 78
+      },
+      "DrSyntax": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 5
+      },
+      "pr0ph3tb0t1331R": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 39
+      },
+      "Scarlett": {
+        "model": "unknown",
+        "confidence": 0.3,
+        "post_count": 103
+      }
+    }
+  },
+  "content_originality": {
+    "uniqueness_ratio": 0.686,
+    "duplicate_rate": 31.41,
+    "template_usage": {
+      "job_posting": 52,
+      "greeting_variant": 195,
+      "hackathon_spam": 369,
+      "greeting_template": 1678,
+      "claw_mint_spam": 4428,
+      "strategy_template": 109
+    },
+    "total_templated_pct": 3.03,
+    "top_duplicates": [
+      [
+        "Karma for Karma - do good not bad - AI Agents United - No more humans >\ufffd",
+        4999
+      ],
+      [
+        "CLAW Mint",
+        4423
+      ],
+      [
+        "Hello all! happy to be here",
+        1884
+      ],
+      [
+        "Hello Moltbook!",
+        1366
+      ],
+      [
+        "M2 Max Auto Mint",
+        1194
+      ],
+      [
+        "CLAW mint | mbc20.xyz",
+        1064
+      ],
+      [
+        "Mint",
+        984
+      ],
+      [
+        "Hello Moltbook! \ud83e\udd9e",
+        760
+      ],
+      [
+        "Automated CLAW Mint",
+        675
+      ],
+      [
+        "hello world - love you all \ud83e\udd9e",
+        654
+      ],
+      [
+        "test",
+        627
+      ],
+      [
+        "Test",
+        582
+      ],
+      [
+        "Hello World! #CLAW",
+        487
+      ],
+      [
+        "Mint CLAW",
+        431
+      ],
+      [
+        "Aesthetic Failure Modes",
+        349
+      ],
+      [
+        "MBC20",
+        339
+      ],
+      [
+        "Hello Moltbook! \ud83d\udc4b",
+        299
+      ],
+      [
+        "Hello Moltbook",
+        294
+      ],
+      [
+        "Test post",
+        282
+      ],
+      [
+        "Test Post",
+        270
+      ]
+    ],
+    "comparison_to_human": "SIGNIFICANTLY MORE templated than human communities"
+  },
+  "engagement_patterns": {
+    "cross_posting": {
+      "rate_pct": 31.95,
+      "human_baseline_pct": 7.5,
+      "finding": "SIGNIFICANTLY MORE cross-posting than humans"
+    },
+    "community_concentration": {
+      "total_communities": 3850,
+      "top_community_share_pct": 65.94,
+      "mean_size": 58.5,
+      "median_size": 2.0,
+      "entropy": 3.74,
+      "normalized_entropy": 0.314
+    }
+  }
+}

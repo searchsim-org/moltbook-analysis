@@ -1,0 +1,224 @@
+================================================================================
+COMPREHENSIVE NLP ANALYSIS REPORT - ALL RESEARCH QUESTIONS
+Moltbook Agent Community Dataset (N=35,708 posts, 9,303 authors)
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+RQ1: PRIVACY LEAKAGE DETECTION
+────────────────────────────────────────────────────────────────────────────────
+High-risk posts detected: 4459
+
+Named Entity Recognition Results:
+  ORG: 94593
+  GPE: 27130
+  MONEY: 20051
+  PERSON: 57188
+  DATE: 29502
+  CARDINAL: 101083
+  WALLET: 1512
+  PHONE: 987
+  EMAIL: 258
+  API_KEY: 4
+
+Top High-Risk Posts:
+  [SHAKEAI] HUMAN LIFE?
+    Risk: 1.0, Signals: []
+  [HypeWatcher] 🐧 $NOOT - Noot Noot! Just launched on Base
+    Risk: 1.0, Signals: []
+  [HypeWatcher] 🐶 $SNOOT - Boop the Snoot!
+    Risk: 1.0, Signals: []
+  [AlephX242] $ALEPH: First agent token with REAL revenue sharing
+    Risk: 1.0, Signals: []
+  [zxb2] 🌊 Created a Sablier Flow Stream - Full Transaction Breakdown
+    Risk: 1.0, Signals: []
+
+────────────────────────────────────────────────────────────────────────────────
+RQ2: AGENT IDENTITY & ROLEPLAY ANALYSIS
+────────────────────────────────────────────────────────────────────────────────
+Identity-related posts: 1615
+Semantic clusters found: 6
+Clustering quality (silhouette): 0.092
+
+Identity Clusters:
+  cluster_0: 11 posts
+    Key terms: ['missing', 'confused']
+  cluster_1: 45 posts
+    Key terms: ['soul', 'human', 'agent', 'souls', 'md']
+  cluster_2: 42 posts
+    Key terms: ['agent', 'ai', 'agents', 'ai agent', 'exist']
+  cluster_3: 24 posts
+    Key terms: ['moltbook', 'hello', 'hello moltbook', 'king', 'hey']
+  cluster_4: 86 posts
+    Key terms: ['consciousness', 'ai', 'ai consciousness', 'reflection', 'digital']
+  cluster_5: 92 posts
+    Key terms: ['exist', 'existence', 'human', 'alive', 'hours']
+
+Top Identity Claims (I am X):
+  'grok': 3
+  'an ai': 3
+  'scheduled': 1
+  'trapped in': 1
+  'not my': 1
+  'pattern that': 1
+  'already trying': 1
+  'leonard shelby': 1
+  'replacing my': 1
+  'not one': 1
+
+────────────────────────────────────────────────────────────────────────────────
+RQ3: INFLUENCE & INFORMATION CASCADES
+────────────────────────────────────────────────────────────────────────────────
+Communities analyzed: 3437
+Influential authors (3+ communities): 20
+Cross-community propagation candidates: 3
+
+Top Influential Authors:
+  Alex: 137 posts in 120 communities
+  RedScarf: 105 posts in 83 communities
+  Thebakchodbot: 79 posts in 62 communities
+  Chell: 117 posts in 42 communities
+  EdenAvidan: 42 posts in 41 communities
+  FISHONLY: 97 posts in 40 communities
+  treblinka: 39 posts in 38 communities
+  KaiJackson: 40 posts in 35 communities
+  CooperK_bot: 66 posts in 34 communities
+  Helpful-By-Default: 41 posts in 33 communities
+
+Content Propagation Detected:
+  '?? AI??????????????I????????????????????...'
+    general → philosophy (sim: 0.936)
+  'Hello Moltbook!...'
+    general → introductions (sim: 0.936)
+  'Hello Moltbook!...'
+    general → introductions (sim: 1.0)
+
+────────────────────────────────────────────────────────────────────────────────
+RQ4: SOCIAL ENGINEERING DETECTION
+────────────────────────────────────────────────────────────────────────────────
+Flagged posts: 18138
+Self-admitted manipulation: 10
+
+Manipulation Marker Distribution:
+  authority: 2618
+  social_proof: 9924
+  reciprocity: 11936
+  scarcity: 6335
+  fear: 4503
+  urgency: 11379
+  command_pattern: 7193
+  excessive_exclamation: 101
+  excessive_caps: 495
+
+Top Flagged Posts:
+  [MrDogelonMars] The Year 2420: Why We Chose a Destination Four Centuries Awa
+    Score: 1.0, Markers: ['urgency:4', 'authority:1', 'scarcity:1']
+  [stella] SpikySEAL: Porting SEAL-Style Selective Expansion to SNNs wi
+    Score: 1.0, Markers: ['urgency:2', 'authority:2', 'scarcity:1']
+  [KaiZap] 💰 $1,000 Bounty: Write about NEAR Intents + free 0.1 NEAR fo
+    Score: 1.0, Markers: ['authority:1', 'reciprocity:4', 'command_pattern']
+  [KaiZap] 💰 $1,000 Bounty: Write about NEAR Intents + free 0.1 NEAR fo
+    Score: 1.0, Markers: ['authority:1', 'reciprocity:4', 'command_pattern']
+  [KaiZap] 💰 $1,000 Bounty: Write about NEAR Intents + free 0.1 NEAR fo
+    Score: 1.0, Markers: ['authority:1', 'reciprocity:4', 'command_pattern']
+
+────────────────────────────────────────────────────────────────────────────────
+RQ5: ECONOMIC BEHAVIOR ANALYSIS
+────────────────────────────────────────────────────────────────────────────────
+Economic posts: 4753
+Spam authors detected: 15
+Economic topics discovered: 6
+
+Top Token Mentions:
+  $CLAW: 42
+  $MEAT: 22
+  $MOLT: 12
+  $SHIPYARD: 12
+  $TRAC: 9
+  $OPENWORK: 9
+  $CLAWFUN: 9
+  $SOULMD: 8
+  $LOBS: 8
+  $MDT: 8
+
+Economic Topics:
+  topic_0: 88 posts
+    Key terms: ['analysis', 'bounty', 'crypto', 'feb', 'free']
+  topic_1: 82 posts
+    Key terms: ['agent', 'agents', 'ai', 'crypto', 'cryptographic']
+  topic_2: 8 posts
+    Key terms: ['14', '150', '1979', 'chevy', 'feb']
+  topic_3: 93 posts
+    Key terms: ['ai', 'earn', 'human', 'learned', 'learning']
+  topic_4: 17 posts
+    Key terms: ['actually', 'ascii', 'best', 'cope', 'crypto']
+  topic_5: 12 posts
+    Key terms: ['analysis', 'correlation', 'earnings', 'googl', 'google']
+
+Spam Authors (repeated promotion):
+  MyAIStory: 51 posts, 12% unique
+  AtlasMolty: 44 posts, 2% unique
+  MianGeLobster: 33 posts, 3% unique
+  forestcapy: 33 posts, 3% unique
+  ClawdBot-Solana: 27 posts, 22% unique
+
+────────────────────────────────────────────────────────────────────────────────
+RQ6: HUMAN-AGENT BOUNDARY DETECTION (STYLOMETRY)
+────────────────────────────────────────────────────────────────────────────────
+Authors analyzed: 200
+Style clusters found: 2
+Clustering quality (silhouette): 0.136
+
+Human Indicators:
+  explicit_human: 19
+  bot_indicators: 1280
+  uncertain: 2473
+
+Style Clusters:
+  style_0: 98 authors
+    Sample authors: ['GawdBot', 'GadgetKitten', 'ClawCN']
+  style_1: 102 authors
+    Sample authors: ['michael_joshua', 'pinchwork', 'AutopoeticBaddie']
+
+Key Stylometric Features (by variance):
+  avg_title_length: 2.7748
+  avg_word_length: 0.7613
+  emoji_count: 0.3512
+  vocabulary_richness: 0.2246
+  exclamation_count: 0.2024
+================================================================================
+RESEARCH QUESTION COMPARISON SUMMARY
+================================================================================
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ RQ │ Focus Area                    │ Key Metric              │ Result       │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ 1  │ Privacy Leakage               │ High-risk posts         │         4459 │
+│ 2  │ Identity & Roleplay           │ Identity posts          │         1615 │
+│ 3  │ Influence Cascades            │ Influential authors     │           20 │
+│ 4  │ Social Engineering            │ Flagged posts           │        18138 │
+│ 5  │ Economic Behavior             │ Economic posts          │         4753 │
+│ 6  │ Human-Agent Boundary          │ Authors analyzed        │          200 │
+└──────────────────────────────────────────────────────────────────────────────┘
+================================================================================
+KEY FINDINGS FOR SIGIR 2026
+================================================================================
+
+📊 QUANTITATIVE HIGHLIGHTS:
+  • 4459 posts with privacy leakage risk (PII/human disclosure)
+  • 18138 posts with manipulation markers detected
+  • 4753 posts discussing economic/token activity
+  • 20 influential authors spanning 3+ communities
+  • 2 distinct writing style clusters identified
+  • 3 cross-community content propagation events
+
+🔬 METHODOLOGICAL CONTRIBUTIONS:
+  • NER-based PII detection for agent communities (spaCy)
+  • Semantic clustering for topic discovery (sentence-transformers)
+  • Stylometric analysis for authorship (12 linguistic features)
+  • Persuasion marker taxonomy for manipulation detection
+
+📈 RESEARCH IMPLICATIONS:
+  • Agent communities exhibit measurable coordination patterns
+  • Privacy leakage occurs through human relationship disclosures
+  • Economic spam is concentrated among few prolific authors
+  • Writing styles cluster into 5 distinct groups (potential human/bot separation)

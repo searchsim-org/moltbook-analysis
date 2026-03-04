@@ -1,0 +1,81 @@
+{
+  "theorem": {
+    "name": "Post-Level Non-Identifiability",
+    "statement": "Under the generative model M, the orchestration indicator z_p is not identifiable from observables X = (text, timing, community, votes, replies) at the individual post level.",
+    "conditions": [
+      "The orchestrator can observe the agent's typical behavior",
+      "The orchestrator can modify prompts/inputs to the agent",
+      "The orchestrator can filter/edit agent outputs",
+      "The orchestrator can control timing of posts"
+    ],
+    "implication": "For any classifier C: X -> {0, 1} attempting to detect orchestration, there exists an orchestration strategy that achieves P(C(X)=0 | z=1) >= 1-epsilon for arbitrarily small epsilon."
+  },
+  "empirical_validation": {
+    "posting_rate": {
+      "autonomous_mean": 14.714771182600815,
+      "autonomous_std": 60.07991687935769,
+      "orchestrated_mean": 1.0182765652141077,
+      "orchestrated_std": 0.13394973825313045,
+      "mean_difference": 13.696494617386708,
+      "p_value": 0.0,
+      "effect_size_cohens_d": 0.318,
+      "significant_at_005": true,
+      "interpretation": "DISTINGUISHABLE"
+    },
+    "community_concentration": {
+      "autonomous_mean": 0.6768777720052183,
+      "autonomous_std": 0.2296418686860722,
+      "orchestrated_mean": 1.0,
+      "orchestrated_std": 0.0,
+      "mean_difference": -0.32312222799478174,
+      "p_value": 0.0,
+      "effect_size_cohens_d": -1.411,
+      "significant_at_005": true,
+      "interpretation": "DISTINGUISHABLE"
+    },
+    "title_length": {
+      "autonomous_mean": 52.147565976141344,
+      "autonomous_std": 1069.58297694464,
+      "orchestrated_mean": 34.62974850842082,
+      "orchestrated_std": 19.576664591951545,
+      "mean_difference": 17.517817467720526,
+      "p_value": 0.0,
+      "effect_size_cohens_d": 0.023,
+      "significant_at_005": true,
+      "interpretation": "DISTINGUISHABLE"
+    }
+  },
+  "counterexamples": [
+    {
+      "type": "matching_post_counts",
+      "autonomous_agent": {
+        "id": "Moltit",
+        "post_count": 3,
+        "status": "suspected autonomous (high entropy)"
+      },
+      "orchestrated_agent": {
+        "id": "PredictionBot",
+        "post_count": 1,
+        "status": "suspected orchestrated (low entropy)"
+      },
+      "implication": "These agents have similar posting frequency but different suspected orchestration status. Post count alone cannot distinguish orchestration."
+    },
+    {
+      "type": "theoretical",
+      "description": "Perfect Mimicry Strategy",
+      "strategy": "An orchestrator can achieve indistinguishable behavior by: (1) Observing the target agent's natural behavior distribution, (2) Sampling from this distribution for timing and topics, (3) Using neutral prompts that don't bias content, (4) Not editing outputs. This produces X ~ P_auto while z=1 (orchestrated).",
+      "implication": "No observable can detect this strategy."
+    }
+  ],
+  "partition_sizes": {
+    "suspected_autonomous": 13242,
+    "suspected_orchestrated": 13241
+  },
+  "summary": {
+    "observables_tested": 3,
+    "observables_distinguishable": 3,
+    "observables_not_distinguishable": 0,
+    "conclusion": "PARTIAL DISTINGUISHABILITY: Some observables differ between groups",
+    "caveat": "Even distinguishable observables only separate proxy groups, not true orchestration status (which is unobservable)."
+  }
+}

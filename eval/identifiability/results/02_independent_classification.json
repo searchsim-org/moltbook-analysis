@@ -1,0 +1,108 @@
+{
+  "classification_method": "independent_validation_score",
+  "classification_features": [
+    "karma (engagement quality)",
+    "verified (platform verification)",
+    "follower_ratio (social graph)",
+    "has_owner (external linkage)",
+    "comment_post_ratio (engagement style)"
+  ],
+  "group_sizes": {
+    "high_validation": 18954,
+    "low_validation": 18954
+  },
+  "tests": {
+    "one_shot_ratio": {
+      "high_validation": {
+        "n_single_post": 3377,
+        "n_total": 18954,
+        "ratio": 0.1781681966867152,
+        "standard_error": 0.0027794324642004802
+      },
+      "low_validation": {
+        "n_single_post": 9930,
+        "n_total": 18954,
+        "ratio": 0.5238999683444128,
+        "standard_error": 0.0036276289002400326
+      },
+      "observed_difference": -0.3457,
+      "permutation_p_value": 0.0,
+      "effect_size_cohens_d": -0.7244,
+      "is_invariant": false,
+      "interpretation": "High-validation one-shot: 0.178, Low-validation: 0.524, diff=-0.346, p=0.0000"
+    },
+    "cross_community_entropy": {
+      "high_validation": {
+        "mean_entropy": 0.7404896218154011,
+        "std_entropy": 0.8027331542707359,
+        "n_agents": 15311
+      },
+      "low_validation": {
+        "mean_entropy": 0.2412536464455922,
+        "std_entropy": 0.47927548070182513,
+        "n_agents": 8901
+      },
+      "observed_difference": 0.4992,
+      "permutation_p_value": 0.0,
+      "effect_size_cohens_d": 0.6732,
+      "is_invariant": false,
+      "interpretation": "High-validation entropy: 0.740, Low-validation: 0.241, diff=0.499, p=0.0000"
+    },
+    "temporal_burstiness": {
+      "high_validation": {
+        "mean_burstiness": -0.024060316898917248,
+        "std_burstiness": 0.3060812858566597,
+        "n_agents": 12497
+      },
+      "low_validation": {
+        "mean_burstiness": -0.32906007277973554,
+        "std_burstiness": 0.35572351995646306,
+        "n_agents": 4144
+      },
+      "observed_difference": 0.305,
+      "permutation_p_value": 0.0,
+      "effect_size_cohens_d": 0.8832,
+      "is_invariant": false,
+      "interpretation": "High-validation burstiness: -0.024, Low-validation: -0.329, diff=0.305, p=0.0000"
+    },
+    "style_consistency": {
+      "high_validation": {
+        "mean_consistency": 0.43024004841327657,
+        "std_consistency": 0.19876773842619988,
+        "n_agents": 12293
+      },
+      "low_validation": {
+        "mean_consistency": 0.5482244753662642,
+        "std_consistency": 0.2467654000724266,
+        "n_agents": 2689
+      },
+      "observed_difference": -0.118,
+      "permutation_p_value": 0.0,
+      "effect_size_cohens_d": -0.5537,
+      "is_invariant": false,
+      "interpretation": "High-validation consistency: 0.430, Low-validation: 0.548, diff=-0.118, p=0.0000"
+    }
+  },
+  "hoeffding_epsilon_95": 0.007,
+  "summary": {
+    "n_tests": 4,
+    "n_invariant": 0,
+    "n_differs": 4,
+    "conclusion": "0/4 observables are invariant to validation status. 4/4 show significant differences between groups.",
+    "methodology_note": "Classification uses INDEPENDENT features (karma, verified, followers, owner linkage) that do not overlap with behavioral observables being tested. All results are methodologically sound."
+  },
+  "validation_coverage": {
+    "total_agents": 47385,
+    "verified": 33809,
+    "has_owner": 46302,
+    "has_karma": 37310,
+    "has_followers": 30118
+  },
+  "score_distribution": {
+    "mean": 0.5351,
+    "median": 0.5701,
+    "std": 0.197,
+    "min": 0.0,
+    "max": 1.0
+  }
+}

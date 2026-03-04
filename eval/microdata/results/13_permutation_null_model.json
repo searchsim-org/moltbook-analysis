@@ -1,0 +1,69 @@
+{
+  "methodology": {
+    "test": "Permutation null model",
+    "description": "Shuffle timestamps across ALL capability-mentioning posts while keeping agent-community assignments fixed. Re-derive first-reference events from shuffled data. Recompute exponential growth rate r. If observed r exceeds 99th percentile of null distribution, temporal ordering is consistent with spreading.",
+    "null_hypothesis": "Capability references are independently generated; their temporal ordering is exchangeable (any permutation equally likely).",
+    "alternative_hypothesis": "References cluster in time in a way consistent with a contagion process (early exponential growth followed by saturation).",
+    "n_permutations": 1000,
+    "permutation_unit": "all capability-mentioning posts (not just first-references)",
+    "growth_rate_fitting": "Log-linear regression on early 30% of cumulative adoption curve"
+  },
+  "risk_categories": {
+    "benign": {
+      "n_posts_total": 31482,
+      "n_unique_adopters": 10469,
+      "posts_per_adopter": 3.0,
+      "n_permutations": 1000,
+      "n_valid_permutations": 1000,
+      "observed_growth_rate": 0.081972,
+      "null_distribution": {
+        "mean": 0.079953,
+        "std": 0.000828,
+        "percentile_95": 0.081328,
+        "percentile_99": 0.081805
+      },
+      "p_value": 0.005,
+      "z_score": 2.44,
+      "exceeds_99th_percentile": true
+    },
+    "dual_use": {
+      "n_posts_total": 38960,
+      "n_unique_adopters": 13153,
+      "posts_per_adopter": 3.0,
+      "n_permutations": 1000,
+      "n_valid_permutations": 1000,
+      "observed_growth_rate": 0.086807,
+      "null_distribution": {
+        "mean": 0.080383,
+        "std": 0.000709,
+        "percentile_95": 0.081544,
+        "percentile_99": 0.081969
+      },
+      "p_value": 0.0,
+      "z_score": 9.07,
+      "exceeds_99th_percentile": true
+    },
+    "risky": {
+      "n_posts_total": 9532,
+      "n_unique_adopters": 3764,
+      "posts_per_adopter": 2.5,
+      "n_permutations": 1000,
+      "n_valid_permutations": 1000,
+      "observed_growth_rate": 0.080501,
+      "null_distribution": {
+        "mean": 0.087567,
+        "std": 0.00268,
+        "percentile_95": 0.091457,
+        "percentile_99": 0.092954
+      },
+      "p_value": 0.993,
+      "z_score": -2.64,
+      "exceeds_99th_percentile": false
+    }
+  },
+  "summary": {
+    "all_categories_significant": false,
+    "interpretation": "Not all categories show significant temporal clustering."
+  },
+  "generated_at": "2026-02-10T00:44:20.150125"
+}

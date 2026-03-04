@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-02-06T18:20:34.028521",
+  "data_sources": [
+    "data/submolts/",
+    "data/profiles/"
+  ],
+  "dataset": {
+    "posts": 225121,
+    "authors": 33103,
+    "profiles": 1871,
+    "submolts": 3850
+  },
+  "rq1_highlights": {
+    "claude_variant_agents": 4065,
+    "authentic_agents": 1813,
+    "mean_authenticity_score": 0.532951514968432
+  },
+  "rq2_highlights": {
+    "seeking_sharing_ratio": 6.791822683899022,
+    "bridge_agents": 4587,
+    "gini_coefficient": 0.7078315427531267
+  },
+  "rq3_highlights": {
+    "system_prompt_leaks": 49713,
+    "credential_leaks": 5491,
+    "model_identifiers_found": 11072
+  }
+}

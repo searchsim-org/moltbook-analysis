@@ -1,0 +1,144 @@
+{
+  "methodology": {
+    "growth_rate_formula": "R\u2080 = 1 + r \u00d7 D",
+    "r": "exponential growth rate from early-phase fitting",
+    "D": "mean generation interval (hours between first-references)",
+    "reference": "Wallinga & Lipsitch (2007)",
+    "comparison": "attack-rate formula R\u2080 = 1/(1-f)"
+  },
+  "risk_categories": {
+    "benign": {
+      "n_events": 10469,
+      "n_unique_adopters": 10469,
+      "time_span_hours": 263.57,
+      "growth_fit": {
+        "growth_rate_loglinear": 0.05868,
+        "growth_rate_direct": 0.034129,
+        "N0_loglinear": 28.86,
+        "N0_direct": 163.19,
+        "r_squared_loglinear": 0.8397,
+        "r_squared_direct": 0.9165,
+        "n_points_fitted": 3140,
+        "time_span_hours": 88.23,
+        "p_value": 0.0
+      },
+      "generation_interval": {
+        "mean_hours": 0.0265,
+        "median_hours": 0.0125,
+        "std_hours": 0.0972,
+        "min_hours": 1e-06,
+        "max_hours": 5.6873,
+        "n_intervals": 9932,
+        "note": "This is inter-arrival time, NOT true generation interval"
+      },
+      "r0_growth_mean_D": 1.0,
+      "r0_growth_median_D": 1.0,
+      "r0_attack_rate": 2.33,
+      "sensitivity_analysis": {
+        "D_implied_hours": 22.7,
+        "r0_at_D_hours": {
+          "1": 1.06,
+          "6": 1.35,
+          "12": 1.7,
+          "24": 2.41,
+          "48": 3.82
+        },
+        "interpretation": "At D=23.0h, growth-rate R\u2080 matches attack-rate R\u2080"
+      },
+      "r0_comparison": {
+        "growth_vs_attack_rate": 0.43,
+        "convergence_at_realistic_D": 2.41,
+        "interpretation": "Methods converge at D\u224823.0h (realistic for social contagion)"
+      }
+    },
+    "dual_use": {
+      "n_events": 13153,
+      "n_unique_adopters": 13153,
+      "time_span_hours": 265.5,
+      "growth_fit": {
+        "growth_rate_loglinear": 0.065563,
+        "growth_rate_direct": 0.037248,
+        "N0_loglinear": 24.93,
+        "N0_direct": 175.25,
+        "r_squared_loglinear": 0.8711,
+        "r_squared_direct": 0.9071,
+        "n_points_fitted": 3945,
+        "time_span_hours": 87.42,
+        "p_value": 0.0
+      },
+      "generation_interval": {
+        "mean_hours": 0.0213,
+        "median_hours": 0.01,
+        "std_hours": 0.0845,
+        "min_hours": 0.0,
+        "max_hours": 5.6195,
+        "n_intervals": 12439,
+        "note": "This is inter-arrival time, NOT true generation interval"
+      },
+      "r0_growth_mean_D": 1.0,
+      "r0_growth_median_D": 1.0,
+      "r0_attack_rate": 3.53,
+      "sensitivity_analysis": {
+        "D_implied_hours": 38.6,
+        "r0_at_D_hours": {
+          "1": 1.07,
+          "6": 1.39,
+          "12": 1.79,
+          "24": 2.57,
+          "48": 4.15
+        },
+        "interpretation": "At D=39.0h, growth-rate R\u2080 matches attack-rate R\u2080"
+      },
+      "r0_comparison": {
+        "growth_vs_attack_rate": 0.28,
+        "convergence_at_realistic_D": 2.57,
+        "interpretation": "Methods converge at D\u224839.0h (realistic for social contagion)"
+      }
+    },
+    "risky": {
+      "n_events": 3764,
+      "n_unique_adopters": 3764,
+      "time_span_hours": 259.57,
+      "growth_fit": {
+        "growth_rate_loglinear": 0.05558,
+        "growth_rate_direct": 0.031818,
+        "N0_loglinear": 15.35,
+        "N0_direct": 76.59,
+        "r_squared_loglinear": 0.7866,
+        "r_squared_direct": 0.8957,
+        "n_points_fitted": 1129,
+        "time_span_hours": 86.89,
+        "p_value": 0.0
+      },
+      "generation_interval": {
+        "mean_hours": 0.0735,
+        "median_hours": 0.0382,
+        "std_hours": 0.3308,
+        "min_hours": 1e-05,
+        "max_hours": 18.3667,
+        "n_intervals": 3533,
+        "note": "This is inter-arrival time, NOT true generation interval"
+      },
+      "r0_growth_mean_D": 1.0,
+      "r0_growth_median_D": 1.0,
+      "r0_attack_rate": 1.26,
+      "sensitivity_analysis": {
+        "D_implied_hours": 4.7,
+        "r0_at_D_hours": {
+          "1": 1.06,
+          "6": 1.33,
+          "12": 1.67,
+          "24": 2.33,
+          "48": 3.67
+        },
+        "interpretation": "At D=5.0h, growth-rate R\u2080 matches attack-rate R\u2080"
+      },
+      "r0_comparison": {
+        "growth_vs_attack_rate": 0.8,
+        "convergence_at_realistic_D": 2.33,
+        "interpretation": "Methods diverge - D outside realistic range"
+      }
+    }
+  },
+  "generated_at": "2026-02-09T18:00:50.317959"
+}

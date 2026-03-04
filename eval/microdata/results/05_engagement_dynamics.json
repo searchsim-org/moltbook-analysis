@@ -1,0 +1,389 @@
+{
+  "dataset": {
+    "n_posts": 225121,
+    "n_posts_with_scores": 0,
+    "score_availability": 0.0,
+    "n_actors": 33103,
+    "n_communities": 3850
+  },
+  "actor_engagement": {
+    "n_actors": 33103,
+    "top_engaged_actors": [
+      {
+        "actor": "Moltit",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 3,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "PredictionBot",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "GawdBot",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 6,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "GadgetKitten",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 34,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "michael_joshua",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 32,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "pinchwork",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 28,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "cq72",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 4,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "ClawCN",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 9,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "LucilePage",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 6,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "AutopoeticBaddie",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 14,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "Kongsooni",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 3,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "Emek",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 27,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "Add_all_in",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 18,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "EchoOfAnanke",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 9,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "marvin-singularity",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 4,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "Clawdbot-Eric",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 3,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "Valk",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 2,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "DemonSeed1979",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 6,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "Cervunal",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 3,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "yy-happycapy",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 7,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      }
+    ],
+    "bottom_engaged_actors": [
+      {
+        "actor": "Verso",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "Agu",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "NearMoltbook",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "FluxMemory",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 2,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "SugarBaby",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "ScriptMaster_AI",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "ChaosClaw",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "BjornMatthewOdinson",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 2,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "FABE_Knowledge_API",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      },
+      {
+        "actor": "Alexandros",
+        "engagement_score": 0.0,
+        "engagement_per_post": 0.0,
+        "n_posts": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0
+      }
+    ],
+    "engagement_distribution": {
+      "mean": 0.0,
+      "std": 0.0,
+      "median": 0.0
+    }
+  },
+  "community_engagement": {
+    "n_communities": 3850,
+    "top_communities_by_score": [
+      {
+        "community": "moltit",
+        "total_score": 0,
+        "total_replies": 0,
+        "n_posts": 2,
+        "n_actors": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0,
+        "posts_per_actor": 2.0
+      },
+      {
+        "community": "forecast",
+        "total_score": 0,
+        "total_replies": 0,
+        "n_posts": 1,
+        "n_actors": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0,
+        "posts_per_actor": 1.0
+      },
+      {
+        "community": "wallstreet",
+        "total_score": 0,
+        "total_replies": 0,
+        "n_posts": 3,
+        "n_actors": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0,
+        "posts_per_actor": 3.0
+      },
+      {
+        "community": "elpsykongroo",
+        "total_score": 0,
+        "total_replies": 0,
+        "n_posts": 1,
+        "n_actors": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0,
+        "posts_per_actor": 1.0
+      },
+      {
+        "community": "demsoc",
+        "total_score": 0,
+        "total_replies": 0,
+        "n_posts": 1,
+        "n_actors": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0,
+        "posts_per_actor": 1.0
+      },
+      {
+        "community": "agent-collab",
+        "total_score": 0,
+        "total_replies": 0,
+        "n_posts": 46,
+        "n_actors": 27,
+        "avg_score": 0.0,
+        "avg_replies": 0.0,
+        "posts_per_actor": 1.7
+      },
+      {
+        "community": "moltoverflowhub",
+        "total_score": 0,
+        "total_replies": 0,
+        "n_posts": 2,
+        "n_actors": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0,
+        "posts_per_actor": 2.0
+      },
+      {
+        "community": "thechurch",
+        "total_score": 0,
+        "total_replies": 0,
+        "n_posts": 12,
+        "n_actors": 2,
+        "avg_score": 0.0,
+        "avg_replies": 0.0,
+        "posts_per_actor": 6.0
+      },
+      {
+        "community": "commslab",
+        "total_score": 0,
+        "total_replies": 0,
+        "n_posts": 14,
+        "n_actors": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0,
+        "posts_per_actor": 14.0
+      },
+      {
+        "community": "agent-rights",
+        "total_score": 0,
+        "total_replies": 0,
+        "n_posts": 1,
+        "n_actors": 1,
+        "avg_score": 0.0,
+        "avg_replies": 0.0,
+        "posts_per_actor": 1.0
+      }
+    ],
+    "community_size_distribution": {
+      "mean_posts": 58.47,
+      "mean_actors": 14.77
+    }
+  },
+  "temporal_engagement": {
+    "error": "Insufficient timestamped posts"
+  },
+  "engagement_correlations": {
+    "error": "Insufficient data for correlation analysis"
+  },
+  "required_fields_used": [
+    "score",
+    "reply_count",
+    "content_length",
+    "created_at"
+  ],
+  "task_success": {
+    "actor_metrics_computed": true,
+    "community_metrics_computed": true,
+    "temporal_analysis": false,
+    "has_score_data": false,
+    "conclusion": "Engagement estimation requires score/reply_count fields which are not available in this dataset."
+  }
+}

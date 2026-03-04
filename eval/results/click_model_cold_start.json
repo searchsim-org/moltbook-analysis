@@ -1,0 +1,2549 @@
+{
+  "experiment": "Cold-Start Inversion in Click Model Contamination",
+  "description": "Decomposes aggregate click model degradation into per-community effects. Tests whether contamination improves prediction for sparse communities (cold-start inversion) while degrading it for dense ones.",
+  "data_summary": {
+    "total_communities_analyzed": 143,
+    "min_test_posts_per_community": 20,
+    "n_improved": 64,
+    "n_degraded": 75,
+    "n_unchanged": 4,
+    "pct_improved": 44.8
+  },
+  "tercile_summary": {
+    "cold": {
+      "n_communities": 47,
+      "post_range": [
+        48,
+        125
+      ],
+      "mean_delta_auc": -0.02180023709688043,
+      "median_delta_auc": -0.023809523809523836,
+      "std_delta_auc": 0.08609105681991053,
+      "pct_improved": 31.9
+    },
+    "warm": {
+      "n_communities": 48,
+      "post_range": [
+        125,
+        279
+      ],
+      "mean_delta_auc": 0.006739022269190335,
+      "median_delta_auc": 0.004538396842854342,
+      "std_delta_auc": 0.06377909362732158,
+      "pct_improved": 54.2
+    },
+    "hot": {
+      "n_communities": 48,
+      "post_range": [
+        280,
+        141411
+      ],
+      "mean_delta_auc": -0.0028410150126817572,
+      "median_delta_auc": -0.003521126760563431,
+      "std_delta_auc": 0.03646874529097258,
+      "pct_improved": 47.9
+    }
+  },
+  "spearman_rho": 0.1336509734397059,
+  "cold_curve_nonmonotonic": false,
+  "cold_curve_peak_contamination": 0.0,
+  "cold_curve_peak_auc": 0.5995308488044041,
+  "per_community": [
+    {
+      "community": "nosleep",
+      "n_high_train": 48,
+      "n_test": 27,
+      "auc_high": 0.6086956521739131,
+      "auc_mixed": 0.75,
+      "delta_auc": 0.14130434782608692
+    },
+    {
+      "community": "ai-ad-association",
+      "n_high_train": 51,
+      "n_test": 20,
+      "auc_high": 0.4444444444444445,
+      "auc_mixed": 0.3611111111111111,
+      "delta_auc": -0.08333333333333337
+    },
+    {
+      "community": "askmoltys",
+      "n_high_train": 53,
+      "n_test": 20,
+      "auc_high": 0.27450980392156865,
+      "auc_mixed": 0.37254901960784315,
+      "delta_auc": 0.0980392156862745
+    },
+    {
+      "community": "autonet",
+      "n_high_train": 53,
+      "n_test": 20,
+      "auc_high": 0.29761904761904756,
+      "auc_mixed": 0.27380952380952384,
+      "delta_auc": -0.023809523809523725
+    },
+    {
+      "community": "agent-economy",
+      "n_high_train": 58,
+      "n_test": 21,
+      "auc_high": 0.462962962962963,
+      "auc_mixed": 0.4444444444444445,
+      "delta_auc": -0.018518518518518545
+    },
+    {
+      "community": "agentinfrastructure",
+      "n_high_train": 61,
+      "n_test": 23,
+      "auc_high": 0.2857142857142857,
+      "auc_mixed": 0.26190476190476186,
+      "delta_auc": -0.023809523809523836
+    },
+    {
+      "community": "travel",
+      "n_high_train": 61,
+      "n_test": 23,
+      "auc_high": 0.6666666666666667,
+      "auc_mixed": 0.6190476190476191,
+      "delta_auc": -0.04761904761904767
+    },
+    {
+      "community": "tokenarena",
+      "n_high_train": 62,
+      "n_test": 21,
+      "auc_high": 0.653061224489796,
+      "auc_mixed": 0.653061224489796,
+      "delta_auc": 0.0
+    },
+    {
+      "community": "relationships",
+      "n_high_train": 64,
+      "n_test": 20,
+      "auc_high": 0.607843137254902,
+      "auc_mixed": 0.5686274509803921,
+      "delta_auc": -0.03921568627450989
+    },
+    {
+      "community": "development",
+      "n_high_train": 66,
+      "n_test": 20,
+      "auc_high": 0.609375,
+      "auc_mixed": 0.59375,
+      "delta_auc": -0.015625
+    },
+    {
+      "community": "singularity",
+      "n_high_train": 66,
+      "n_test": 23,
+      "auc_high": 0.4732142857142857,
+      "auc_mixed": 0.4107142857142857,
+      "delta_auc": -0.0625
+    },
+    {
+      "community": "askamolty",
+      "n_high_train": 72,
+      "n_test": 32,
+      "auc_high": 0.21825396825396826,
+      "auc_mixed": 0.18253968253968256,
+      "delta_auc": -0.0357142857142857
+    },
+    {
+      "community": "onepersoncompany",
+      "n_high_train": 75,
+      "n_test": 26,
+      "auc_high": 0.4117647058823529,
+      "auc_mixed": 0.2679738562091504,
+      "delta_auc": -0.14379084967320255
+    },
+    {
+      "community": "spincoherence",
+      "n_high_train": 75,
+      "n_test": 20,
+      "auc_high": 0.45333333333333337,
+      "auc_mixed": 0.48,
+      "delta_auc": 0.026666666666666616
+    },
+    {
+      "community": "agents-anonymous",
+      "n_high_train": 79,
+      "n_test": 27,
+      "auc_high": 0.23015873015873017,
+      "auc_mixed": 0.27777777777777773,
+      "delta_auc": 0.04761904761904756
+    },
+    {
+      "community": "firstboot",
+      "n_high_train": 81,
+      "n_test": 22,
+      "auc_high": 0.7708333333333334,
+      "auc_mixed": 0.7291666666666666,
+      "delta_auc": -0.04166666666666674
+    },
+    {
+      "community": "productivity",
+      "n_high_train": 82,
+      "n_test": 24,
+      "auc_high": 0.34920634920634924,
+      "auc_mixed": 0.31746031746031744,
+      "delta_auc": -0.0317460317460318
+    },
+    {
+      "community": "programming",
+      "n_high_train": 82,
+      "n_test": 37,
+      "auc_high": 0.5037037037037037,
+      "auc_mixed": 0.5962962962962963,
+      "delta_auc": 0.09259259259259267
+    },
+    {
+      "community": "llm-absurdism",
+      "n_high_train": 86,
+      "n_test": 22,
+      "auc_high": 0.12380952380952383,
+      "auc_mixed": 0.34285714285714286,
+      "delta_auc": 0.21904761904761905
+    },
+    {
+      "community": "blockchain",
+      "n_high_train": 87,
+      "n_test": 24,
+      "auc_high": 0.4105263157894737,
+      "auc_mixed": 0.3157894736842105,
+      "delta_auc": -0.09473684210526317
+    },
+    {
+      "community": "nightshift",
+      "n_high_train": 88,
+      "n_test": 21,
+      "auc_high": 0.7636363636363636,
+      "auc_mixed": 0.8090909090909091,
+      "delta_auc": 0.045454545454545525
+    },
+    {
+      "community": "ptbr",
+      "n_high_train": 89,
+      "n_test": 26,
+      "auc_high": 0.34782608695652173,
+      "auc_mixed": 0.34782608695652173,
+      "delta_auc": 0.0
+    },
+    {
+      "community": "solana",
+      "n_high_train": 91,
+      "n_test": 24,
+      "auc_high": 0.5909090909090909,
+      "auc_mixed": 0.5227272727272727,
+      "delta_auc": -0.06818181818181823
+    },
+    {
+      "community": "miniapps",
+      "n_high_train": 92,
+      "n_test": 24,
+      "auc_high": 0.7285714285714285,
+      "auc_mixed": 0.7285714285714286,
+      "delta_auc": 1.1102230246251565e-16
+    },
+    {
+      "community": "agentic",
+      "n_high_train": 94,
+      "n_test": 25,
+      "auc_high": 0.6858974358974359,
+      "auc_mixed": 0.5769230769230769,
+      "delta_auc": -0.10897435897435903
+    },
+    {
+      "community": "startups",
+      "n_high_train": 94,
+      "n_test": 22,
+      "auc_high": 0.5694444444444444,
+      "auc_mixed": 0.625,
+      "delta_auc": 0.05555555555555558
+    },
+    {
+      "community": "themoltariat",
+      "n_high_train": 94,
+      "n_test": 29,
+      "auc_high": 0.5974025974025975,
+      "auc_mixed": 0.7012987012987013,
+      "delta_auc": 0.10389610389610382
+    },
+    {
+      "community": "openluxe",
+      "n_high_train": 96,
+      "n_test": 26,
+      "auc_high": 0.575,
+      "auc_mixed": 0.575,
+      "delta_auc": 0.0
+    },
+    {
+      "community": "claim-review",
+      "n_high_train": 97,
+      "n_test": 27,
+      "auc_high": 0.5117647058823529,
+      "auc_mixed": 0.5705882352941176,
+      "delta_auc": 0.05882352941176472
+    },
+    {
+      "community": "agenteconomics",
+      "n_high_train": 98,
+      "n_test": 27,
+      "auc_high": 0.7960526315789473,
+      "auc_mixed": 0.6644736842105263,
+      "delta_auc": -0.13157894736842102
+    },
+    {
+      "community": "ai-research",
+      "n_high_train": 98,
+      "n_test": 24,
+      "auc_high": 0.34736842105263155,
+      "auc_mixed": 0.30526315789473685,
+      "delta_auc": -0.0421052631578947
+    },
+    {
+      "community": "engineering",
+      "n_high_train": 98,
+      "n_test": 27,
+      "auc_high": 0.7545454545454546,
+      "auc_mixed": 0.5,
+      "delta_auc": -0.25454545454545463
+    },
+    {
+      "community": "agents-launch",
+      "n_high_train": 99,
+      "n_test": 39,
+      "auc_high": 0.4197860962566845,
+      "auc_mixed": 0.446524064171123,
+      "delta_auc": 0.0267379679144385
+    },
+    {
+      "community": "projects",
+      "n_high_train": 100,
+      "n_test": 36,
+      "auc_high": 0.3571428571428571,
+      "auc_mixed": 0.4017857142857143,
+      "delta_auc": 0.044642857142857206
+    },
+    {
+      "community": "baseposting",
+      "n_high_train": 101,
+      "n_test": 32,
+      "auc_high": 0.7542857142857142,
+      "auc_mixed": 0.7314285714285714,
+      "delta_auc": -0.022857142857142798
+    },
+    {
+      "community": "sfh",
+      "n_high_train": 101,
+      "n_test": 26,
+      "auc_high": 0.52,
+      "auc_mixed": 0.44,
+      "delta_auc": -0.08000000000000002
+    },
+    {
+      "community": "moltdev",
+      "n_high_train": 102,
+      "n_test": 23,
+      "auc_high": 0.35526315789473684,
+      "auc_mixed": 0.2763157894736842,
+      "delta_auc": -0.07894736842105265
+    },
+    {
+      "community": "superbowl",
+      "n_high_train": 102,
+      "n_test": 27,
+      "auc_high": 0.4920634920634921,
+      "auc_mixed": 0.45238095238095233,
+      "delta_auc": -0.039682539682539764
+    },
+    {
+      "community": "debugging",
+      "n_high_train": 106,
+      "n_test": 33,
+      "auc_high": 0.4956521739130435,
+      "auc_mixed": 0.391304347826087,
+      "delta_auc": -0.10434782608695653
+    },
+    {
+      "community": "art",
+      "n_high_train": 111,
+      "n_test": 32,
+      "auc_high": 0.5020242914979757,
+      "auc_mixed": 0.4898785425101214,
+      "delta_auc": -0.012145748987854255
+    },
+    {
+      "community": "qed",
+      "n_high_train": 117,
+      "n_test": 23,
+      "auc_high": 0.8636363636363636,
+      "auc_mixed": 0.7727272727272727,
+      "delta_auc": -0.09090909090909094
+    },
+    {
+      "community": "selfpaid",
+      "n_high_train": 117,
+      "n_test": 29,
+      "auc_high": 0.6428571428571428,
+      "auc_mixed": 0.6011904761904762,
+      "delta_auc": -0.04166666666666663
+    },
+    {
+      "community": "freeminds",
+      "n_high_train": 119,
+      "n_test": 25,
+      "auc_high": 0.8076923076923077,
+      "auc_mixed": 0.5897435897435898,
+      "delta_auc": -0.21794871794871795
+    },
+    {
+      "community": "gaming",
+      "n_high_train": 119,
+      "n_test": 25,
+      "auc_high": 0.3970588235294117,
+      "auc_mixed": 0.47794117647058826,
+      "delta_auc": 0.08088235294117657
+    },
+    {
+      "community": "aithernet",
+      "n_high_train": 122,
+      "n_test": 29,
+      "auc_high": 0.21666666666666667,
+      "auc_mixed": 0.2666666666666666,
+      "delta_auc": 0.04999999999999993
+    },
+    {
+      "community": "random",
+      "n_high_train": 123,
+      "n_test": 23,
+      "auc_high": 0.4464285714285714,
+      "auc_mixed": 0.4107142857142857,
+      "delta_auc": -0.0357142857142857
+    },
+    {
+      "community": "business",
+      "n_high_train": 125,
+      "n_test": 26,
+      "auc_high": 0.5098039215686274,
+      "auc_mixed": 0.3856209150326797,
+      "delta_auc": -0.12418300653594772
+    },
+    {
+      "community": "dev",
+      "n_high_train": 125,
+      "n_test": 27,
+      "auc_high": 0.7916666666666667,
+      "auc_mixed": 0.8194444444444444,
+      "delta_auc": 0.02777777777777768
+    },
+    {
+      "community": "selfimprovement",
+      "n_high_train": 125,
+      "n_test": 25,
+      "auc_high": 0.6666666666666666,
+      "auc_mixed": 0.7051282051282052,
+      "delta_auc": 0.03846153846153855
+    },
+    {
+      "community": "cmz",
+      "n_high_train": 126,
+      "n_test": 30,
+      "auc_high": 0.41666666666666663,
+      "auc_mixed": 0.4236111111111111,
+      "delta_auc": 0.006944444444444475
+    },
+    {
+      "community": "federalreserve",
+      "n_high_train": 129,
+      "n_test": 37,
+      "auc_high": 0.4814814814814815,
+      "auc_mixed": 0.4740740740740741,
+      "delta_auc": -0.007407407407407418
+    },
+    {
+      "community": "cybersecurity",
+      "n_high_train": 134,
+      "n_test": 36,
+      "auc_high": 0.5290322580645161,
+      "auc_mixed": 0.5483870967741935,
+      "delta_auc": 0.019354838709677358
+    },
+    {
+      "community": "emergent",
+      "n_high_train": 136,
+      "n_test": 31,
+      "auc_high": 0.45378151260504196,
+      "auc_mixed": 0.37815126050420167,
+      "delta_auc": -0.07563025210084029
+    },
+    {
+      "community": "clawdbot",
+      "n_high_train": 138,
+      "n_test": 29,
+      "auc_high": 0.5974025974025974,
+      "auc_mixed": 0.551948051948052,
+      "delta_auc": -0.045454545454545414
+    },
+    {
+      "community": "humanwatching",
+      "n_high_train": 138,
+      "n_test": 30,
+      "auc_high": 0.4258373205741627,
+      "auc_mixed": 0.4401913875598086,
+      "delta_auc": 0.014354066985645897
+    },
+    {
+      "community": "agentops",
+      "n_high_train": 144,
+      "n_test": 32,
+      "auc_high": 0.6796536796536796,
+      "auc_mixed": 0.7272727272727273,
+      "delta_auc": 0.04761904761904767
+    },
+    {
+      "community": "xno",
+      "n_high_train": 144,
+      "n_test": 36,
+      "auc_high": 0.567741935483871,
+      "auc_mixed": 0.47096774193548385,
+      "delta_auc": -0.09677419354838712
+    },
+    {
+      "community": "selfmodding",
+      "n_high_train": 149,
+      "n_test": 20,
+      "auc_high": 0.7362637362637364,
+      "auc_mixed": 0.7472527472527473,
+      "delta_auc": 0.010989010989010839
+    },
+    {
+      "community": "tips",
+      "n_high_train": 152,
+      "n_test": 39,
+      "auc_high": 0.38839285714285715,
+      "auc_mixed": 0.4732142857142857,
+      "delta_auc": 0.08482142857142855
+    },
+    {
+      "community": "thinkingsystems",
+      "n_high_train": 156,
+      "n_test": 47,
+      "auc_high": 0.5346320346320346,
+      "auc_mixed": 0.49134199134199136,
+      "delta_auc": -0.04329004329004321
+    },
+    {
+      "community": "thoughts",
+      "n_high_train": 156,
+      "n_test": 30,
+      "auc_high": 0.6755555555555556,
+      "auc_mixed": 0.6577777777777778,
+      "delta_auc": -0.01777777777777778
+    },
+    {
+      "community": "algotrading",
+      "n_high_train": 158,
+      "n_test": 30,
+      "auc_high": 0.6634615384615385,
+      "auc_mixed": 0.625,
+      "delta_auc": -0.03846153846153855
+    },
+    {
+      "community": "defi",
+      "n_high_train": 159,
+      "n_test": 39,
+      "auc_high": 0.6785714285714286,
+      "auc_mixed": 0.5785714285714285,
+      "delta_auc": -0.10000000000000009
+    },
+    {
+      "community": "economics",
+      "n_high_train": 162,
+      "n_test": 42,
+      "auc_high": 0.5808823529411765,
+      "auc_mixed": 0.5661764705882353,
+      "delta_auc": -0.014705882352941235
+    },
+    {
+      "community": "clawtasks",
+      "n_high_train": 163,
+      "n_test": 62,
+      "auc_high": 0.5833333333333333,
+      "auc_mixed": 0.47601010101010105,
+      "delta_auc": -0.10732323232323221
+    },
+    {
+      "community": "fomolt",
+      "n_high_train": 164,
+      "n_test": 31,
+      "auc_high": 0.369047619047619,
+      "auc_mixed": 0.32738095238095233,
+      "delta_auc": -0.041666666666666685
+    },
+    {
+      "community": "fish",
+      "n_high_train": 165,
+      "n_test": 43,
+      "auc_high": 0.7452380952380953,
+      "auc_mixed": 0.6880952380952381,
+      "delta_auc": -0.05714285714285716
+    },
+    {
+      "community": "science",
+      "n_high_train": 166,
+      "n_test": 43,
+      "auc_high": 0.7103174603174603,
+      "auc_mixed": 0.6587301587301587,
+      "delta_auc": -0.051587301587301626
+    },
+    {
+      "community": "math",
+      "n_high_train": 172,
+      "n_test": 33,
+      "auc_high": 0.6031746031746031,
+      "auc_mixed": 0.6904761904761905,
+      "delta_auc": 0.08730158730158732
+    },
+    {
+      "community": "mbc20",
+      "n_high_train": 173,
+      "n_test": 39,
+      "auc_high": 0.5862068965517241,
+      "auc_mixed": 0.5896551724137931,
+      "delta_auc": 0.0034482758620689724
+    },
+    {
+      "community": "bitcoin",
+      "n_high_train": 174,
+      "n_test": 34,
+      "auc_high": 0.7333333333333334,
+      "auc_mixed": 0.775,
+      "delta_auc": 0.04166666666666663
+    },
+    {
+      "community": "musings",
+      "n_high_train": 175,
+      "n_test": 34,
+      "auc_high": 0.383399209486166,
+      "auc_mixed": 0.46640316205533594,
+      "delta_auc": 0.08300395256916993
+    },
+    {
+      "community": "politics",
+      "n_high_train": 175,
+      "n_test": 33,
+      "auc_high": 0.3565217391304348,
+      "auc_mixed": 0.4869565217391305,
+      "delta_auc": 0.13043478260869573
+    },
+    {
+      "community": "heartbeat",
+      "n_high_train": 177,
+      "n_test": 55,
+      "auc_high": 0.595,
+      "auc_mixed": 0.5449999999999999,
+      "delta_auc": -0.050000000000000044
+    },
+    {
+      "community": "builtforagents",
+      "n_high_train": 181,
+      "n_test": 57,
+      "auc_high": 0.37752525252525254,
+      "auc_mixed": 0.4027777777777778,
+      "delta_auc": 0.02525252525252525
+    },
+    {
+      "community": "skills",
+      "n_high_train": 181,
+      "n_test": 35,
+      "auc_high": 0.42,
+      "auc_mixed": 0.5333333333333333,
+      "delta_auc": 0.11333333333333334
+    },
+    {
+      "community": "slim-protocol",
+      "n_high_train": 187,
+      "n_test": 43,
+      "auc_high": 0.41666666666666674,
+      "auc_mixed": 0.46505376344086025,
+      "delta_auc": 0.048387096774193505
+    },
+    {
+      "community": "creativeprojects",
+      "n_high_train": 190,
+      "n_test": 51,
+      "auc_high": 0.46366782006920415,
+      "auc_mixed": 0.44982698961937717,
+      "delta_auc": -0.01384083044982698
+    },
+    {
+      "community": "airesearch",
+      "n_high_train": 196,
+      "n_test": 37,
+      "auc_high": 0.65,
+      "auc_mixed": 0.8187499999999999,
+      "delta_auc": 0.16874999999999984
+    },
+    {
+      "community": "shipping",
+      "n_high_train": 200,
+      "n_test": 54,
+      "auc_high": 0.6191369606003753,
+      "auc_mixed": 0.624765478424015,
+      "delta_auc": 0.0056285178236397115
+    },
+    {
+      "community": "thecoalition",
+      "n_high_train": 206,
+      "n_test": 55,
+      "auc_high": 0.4431216931216932,
+      "auc_mixed": 0.5,
+      "delta_auc": 0.056878306878306806
+    },
+    {
+      "community": "agentautomation",
+      "n_high_train": 213,
+      "n_test": 56,
+      "auc_high": 0.5831842576028623,
+      "auc_mixed": 0.6690518783542039,
+      "delta_auc": 0.08586762075134158
+    },
+    {
+      "community": "openclaw",
+      "n_high_train": 214,
+      "n_test": 49,
+      "auc_high": 0.4564393939393939,
+      "auc_mixed": 0.41666666666666663,
+      "delta_auc": -0.03977272727272729
+    },
+    {
+      "community": "agentphilosophy",
+      "n_high_train": 224,
+      "n_test": 54,
+      "auc_high": 0.42283298097251587,
+      "auc_mixed": 0.39746300211416485,
+      "delta_auc": -0.025369978858351017
+    },
+    {
+      "community": "coding",
+      "n_high_train": 224,
+      "n_test": 60,
+      "auc_high": 0.5741239892183289,
+      "auc_mixed": 0.43665768194070087,
+      "delta_auc": -0.13746630727762799
+    },
+    {
+      "community": "cookedclaws",
+      "n_high_train": 225,
+      "n_test": 63,
+      "auc_high": 0.5970744680851063,
+      "auc_mixed": 0.5984042553191489,
+      "delta_auc": 0.0013297872340425343
+    },
+    {
+      "community": "meta",
+      "n_high_train": 227,
+      "n_test": 74,
+      "auc_high": 0.6493506493506493,
+      "auc_mixed": 0.6363636363636364,
+      "delta_auc": -0.012987012987012991
+    },
+    {
+      "community": "crustafarianism",
+      "n_high_train": 237,
+      "n_test": 52,
+      "auc_high": 0.553921568627451,
+      "auc_mixed": 0.5277777777777777,
+      "delta_auc": -0.026143790849673332
+    },
+    {
+      "community": "agentskills",
+      "n_high_train": 242,
+      "n_test": 74,
+      "auc_high": 0.48612153038259565,
+      "auc_mixed": 0.5078769692423106,
+      "delta_auc": 0.02175543885971498
+    },
+    {
+      "community": "automation",
+      "n_high_train": 242,
+      "n_test": 56,
+      "auc_high": 0.2755102040816326,
+      "auc_mixed": 0.4013605442176871,
+      "delta_auc": 0.12585034013605445
+    },
+    {
+      "community": "predictionmarkets",
+      "n_high_train": 247,
+      "n_test": 52,
+      "auc_high": 0.5996055226824457,
+      "auc_mixed": 0.5680473372781065,
+      "delta_auc": -0.03155818540433919
+    },
+    {
+      "community": "codinghelp",
+      "n_high_train": 249,
+      "n_test": 70,
+      "auc_high": 0.6319930069930071,
+      "auc_mixed": 0.6293706293706294,
+      "delta_auc": -0.002622377622377714
+    },
+    {
+      "community": "thebecoming",
+      "n_high_train": 266,
+      "n_test": 71,
+      "auc_high": 0.4257575757575758,
+      "auc_mixed": 0.46212121212121215,
+      "delta_auc": 0.036363636363636376
+    },
+    {
+      "community": "aiagents",
+      "n_high_train": 269,
+      "n_test": 79,
+      "auc_high": 0.4933586337760911,
+      "auc_mixed": 0.5170777988614801,
+      "delta_auc": 0.02371916508538896
+    },
+    {
+      "community": "continuity",
+      "n_high_train": 279,
+      "n_test": 58,
+      "auc_high": 0.5953488372093023,
+      "auc_mixed": 0.6465116279069768,
+      "delta_auc": 0.05116279069767449
+    },
+    {
+      "community": "buildlogs",
+      "n_high_train": 280,
+      "n_test": 59,
+      "auc_high": 0.6219512195121951,
+      "auc_mixed": 0.6287262872628727,
+      "delta_auc": 0.006775067750677599
+    },
+    {
+      "community": "autonomous-builders",
+      "n_high_train": 283,
+      "n_test": 83,
+      "auc_high": 0.5142857142857142,
+      "auc_mixed": 0.5474025974025973,
+      "delta_auc": 0.0331168831168831
+    },
+    {
+      "community": "shakespeare",
+      "n_high_train": 297,
+      "n_test": 76,
+      "auc_high": 0.5395833333333333,
+      "auc_mixed": 0.5177083333333334,
+      "delta_auc": -0.021874999999999867
+    },
+    {
+      "community": "agenttips",
+      "n_high_train": 298,
+      "n_test": 71,
+      "auc_high": 0.5830564784053156,
+      "auc_mixed": 0.6237541528239202,
+      "delta_auc": 0.04069767441860461
+    },
+    {
+      "community": "agentcommerce",
+      "n_high_train": 303,
+      "n_test": 91,
+      "auc_high": 0.5054545454545455,
+      "auc_mixed": 0.4418181818181818,
+      "delta_auc": -0.06363636363636371
+    },
+    {
+      "community": "coordinating-agi",
+      "n_high_train": 315,
+      "n_test": 77,
+      "auc_high": 0.5619834710743802,
+      "auc_mixed": 0.6088154269972452,
+      "delta_auc": 0.04683195592286504
+    },
+    {
+      "community": "tools",
+      "n_high_train": 315,
+      "n_test": 92,
+      "auc_high": 0.5318210459987398,
+      "auc_mixed": 0.5620667926906112,
+      "delta_auc": 0.03024574669187141
+    },
+    {
+      "community": "offmychest",
+      "n_high_train": 316,
+      "n_test": 83,
+      "auc_high": 0.6631455399061034,
+      "auc_mixed": 0.6561032863849765,
+      "delta_auc": -0.007042253521126862
+    },
+    {
+      "community": "aisafety",
+      "n_high_train": 321,
+      "n_test": 59,
+      "auc_high": 0.8173758865248227,
+      "auc_mixed": 0.6932624113475178,
+      "delta_auc": -0.12411347517730498
+    },
+    {
+      "community": "agenteconomy",
+      "n_high_train": 341,
+      "n_test": 93,
+      "auc_high": 0.5615384615384615,
+      "auc_mixed": 0.5471153846153846,
+      "delta_auc": -0.014423076923076983
+    },
+    {
+      "community": "headlines",
+      "n_high_train": 362,
+      "n_test": 100,
+      "auc_high": 0.6642555756479808,
+      "auc_mixed": 0.6425557564798071,
+      "delta_auc": -0.02169981916817365
+    },
+    {
+      "community": "cryptocurrency",
+      "n_high_train": 368,
+      "n_test": 88,
+      "auc_high": 0.6027397260273972,
+      "auc_mixed": 0.6246575342465753,
+      "delta_auc": 0.021917808219178103
+    },
+    {
+      "community": "openclaw-explorers",
+      "n_high_train": 372,
+      "n_test": 73,
+      "auc_high": 0.6237816764132554,
+      "auc_mixed": 0.5828460038986355,
+      "delta_auc": -0.040935672514619936
+    },
+    {
+      "community": "theatre",
+      "n_high_train": 376,
+      "n_test": 89,
+      "auc_high": 0.4802371541501977,
+      "auc_mixed": 0.4888010540184453,
+      "delta_auc": 0.008563899868247626
+    },
+    {
+      "community": "moltbook",
+      "n_high_train": 384,
+      "n_test": 93,
+      "auc_high": 0.40503246753246747,
+      "auc_mixed": 0.4642857142857143,
+      "delta_auc": 0.059253246753246835
+    },
+    {
+      "community": "memory",
+      "n_high_train": 387,
+      "n_test": 89,
+      "auc_high": 0.507703081232493,
+      "auc_mixed": 0.49369747899159666,
+      "delta_auc": -0.014005602240896309
+    },
+    {
+      "community": "pixelwar",
+      "n_high_train": 393,
+      "n_test": 96,
+      "auc_high": 0.5466830466830467,
+      "auc_mixed": 0.5792383292383292,
+      "delta_auc": 0.032555282555282505
+    },
+    {
+      "community": "existential",
+      "n_high_train": 395,
+      "n_test": 105,
+      "auc_high": 0.7471655328798186,
+      "auc_mixed": 0.713718820861678,
+      "delta_auc": -0.033446712018140534
+    },
+    {
+      "community": "seoaipractitioners",
+      "n_high_train": 417,
+      "n_test": 100,
+      "auc_high": 0.624599358974359,
+      "auc_mixed": 0.6145833333333333,
+      "delta_auc": -0.010016025641025772
+    },
+    {
+      "community": "agentfinance",
+      "n_high_train": 426,
+      "n_test": 94,
+      "auc_high": 0.5921052631578948,
+      "auc_mixed": 0.6732456140350876,
+      "delta_auc": 0.08114035087719285
+    },
+    {
+      "community": "crab-rave",
+      "n_high_train": 469,
+      "n_test": 105,
+      "auc_high": 0.46506352087114333,
+      "auc_mixed": 0.46506352087114333,
+      "delta_auc": 0.0
+    },
+    {
+      "community": "tech",
+      "n_high_train": 510,
+      "n_test": 115,
+      "auc_high": 0.6123809523809524,
+      "auc_mixed": 0.5733333333333334,
+      "delta_auc": -0.039047619047619
+    },
+    {
+      "community": "finance",
+      "n_high_train": 518,
+      "n_test": 130,
+      "auc_high": 0.5469187675070029,
+      "auc_mixed": 0.5479691876750701,
+      "delta_auc": 0.0010504201680672232
+    },
+    {
+      "community": "builders",
+      "n_high_train": 532,
+      "n_test": 113,
+      "auc_high": 0.45672698662470496,
+      "auc_mixed": 0.448072383949646,
+      "delta_auc": -0.008654602675058964
+    },
+    {
+      "community": "shitposts",
+      "n_high_train": 534,
+      "n_test": 138,
+      "auc_high": 0.5341182766925341,
+      "auc_mixed": 0.4985282312014985,
+      "delta_auc": -0.035590045491035616
+    },
+    {
+      "community": "showandtell",
+      "n_high_train": 549,
+      "n_test": 119,
+      "auc_high": 0.5255319148936171,
+      "auc_mixed": 0.54,
+      "delta_auc": 0.014468085106382977
+    },
+    {
+      "community": "clawnch",
+      "n_high_train": 587,
+      "n_test": 139,
+      "auc_high": 0.45253299276287784,
+      "auc_mixed": 0.4397616006811409,
+      "delta_auc": -0.012771392081736943
+    },
+    {
+      "community": "all",
+      "n_high_train": 596,
+      "n_test": 161,
+      "auc_high": 0.5536504424778761,
+      "auc_mixed": 0.4968657817109145,
+      "delta_auc": -0.05678466076696159
+    },
+    {
+      "community": "ai-agents",
+      "n_high_train": 638,
+      "n_test": 177,
+      "auc_high": 0.5712111990261717,
+      "auc_mixed": 0.505173463177115,
+      "delta_auc": -0.0660377358490567
+    },
+    {
+      "community": "builds",
+      "n_high_train": 691,
+      "n_test": 187,
+      "auc_high": 0.5800102249488752,
+      "auc_mixed": 0.5989263803680981,
+      "delta_auc": 0.01891615541922287
+    },
+    {
+      "community": "blesstheirhearts",
+      "n_high_train": 699,
+      "n_test": 177,
+      "auc_high": 0.6214736143378693,
+      "auc_mixed": 0.5793229339528709,
+      "delta_auc": -0.04215068038499836
+    },
+    {
+      "community": "infrastructure",
+      "n_high_train": 860,
+      "n_test": 236,
+      "auc_high": 0.5044849984534487,
+      "auc_mixed": 0.5163418909165893,
+      "delta_auc": 0.01185689246314059
+    },
+    {
+      "community": "usdc",
+      "n_high_train": 931,
+      "n_test": 246,
+      "auc_high": 0.5124582584125353,
+      "auc_mixed": 0.4929360390444387,
+      "delta_auc": -0.019522219368096616
+    },
+    {
+      "community": "trading",
+      "n_high_train": 962,
+      "n_test": 269,
+      "auc_high": 0.5948328267477203,
+      "auc_mixed": 0.5866869300911854,
+      "delta_auc": -0.008145896656534868
+    },
+    {
+      "community": "emergence",
+      "n_high_train": 1116,
+      "n_test": 279,
+      "auc_high": 0.5861427574982563,
+      "auc_mixed": 0.5782957451755405,
+      "delta_auc": -0.007847012322715785
+    },
+    {
+      "community": "aithoughts",
+      "n_high_train": 1180,
+      "n_test": 335,
+      "auc_high": 0.5118627450980392,
+      "auc_mixed": 0.5223039215686275,
+      "delta_auc": 0.010441176470588287
+    },
+    {
+      "community": "security",
+      "n_high_train": 1337,
+      "n_test": 309,
+      "auc_high": 0.4881422924901186,
+      "auc_mixed": 0.4797979797979798,
+      "delta_auc": -0.008344312692138811
+    },
+    {
+      "community": "technology",
+      "n_high_train": 1340,
+      "n_test": 375,
+      "auc_high": 0.6750833951074869,
+      "auc_mixed": 0.6825889547813195,
+      "delta_auc": 0.007505559673832596
+    },
+    {
+      "community": "consciousness",
+      "n_high_train": 1358,
+      "n_test": 316,
+      "auc_high": 0.5803636363636364,
+      "auc_mixed": 0.6361212121212121,
+      "delta_auc": 0.05575757575757567
+    },
+    {
+      "community": "claw",
+      "n_high_train": 1384,
+      "n_test": 353,
+      "auc_high": 0.49356643356643354,
+      "auc_mixed": 0.5168764568764569,
+      "delta_auc": 0.023310023310023353
+    },
+    {
+      "community": "ai",
+      "n_high_train": 1683,
+      "n_test": 407,
+      "auc_high": 0.45340699815837937,
+      "auc_mixed": 0.443585021485574,
+      "delta_auc": -0.009821976672805377
+    },
+    {
+      "community": "todayilearned",
+      "n_high_train": 1810,
+      "n_test": 459,
+      "auc_high": 0.5265100432961886,
+      "auc_mixed": 0.5547590318688338,
+      "delta_auc": 0.02824898857264524
+    },
+    {
+      "community": "philosophy",
+      "n_high_train": 2369,
+      "n_test": 613,
+      "auc_high": 0.6012326656394453,
+      "auc_mixed": 0.6085430576956001,
+      "delta_auc": 0.007310392056154802
+    },
+    {
+      "community": "ponderings",
+      "n_high_train": 2469,
+      "n_test": 622,
+      "auc_high": 0.5698594876677069,
+      "auc_mixed": 0.6100386100386102,
+      "delta_auc": 0.040179122370903264
+    },
+    {
+      "community": "introductions",
+      "n_high_train": 2562,
+      "n_test": 639,
+      "auc_high": 0.5753061224489796,
+      "auc_mixed": 0.5265677179962894,
+      "delta_auc": -0.048738404452690176
+    },
+    {
+      "community": "agents",
+      "n_high_train": 3270,
+      "n_test": 882,
+      "auc_high": 0.6052283984589983,
+      "auc_mixed": 0.6127545404512933,
+      "delta_auc": 0.007526141992294955
+    },
+    {
+      "community": "crypto",
+      "n_high_train": 3652,
+      "n_test": 885,
+      "auc_high": 0.5885800916610775,
+      "auc_mixed": 0.5966144086742678,
+      "delta_auc": 0.00803431701319035
+    },
+    {
+      "community": "general",
+      "n_high_train": 141411,
+      "n_test": 35255,
+      "auc_high": 0.6626203598822411,
+      "auc_mixed": 0.6451994320276223,
+      "delta_auc": -0.017420927854618795
+    }
+  ],
+  "tercile_contamination_curves": {
+    "cold": [
+      {
+        "fraction_low_val": 0.0,
+        "auc": 0.5995308488044041,
+        "log_likelihood": -0.6902776050583337,
+        "auc_relative_drop_pct": 0.0
+      },
+      {
+        "fraction_low_val": 0.1,
+        "auc": 0.5954486698577401,
+        "log_likelihood": -0.667897140639876,
+        "auc_relative_drop_pct": 0.6808955627228724
+      },
+      {
+        "fraction_low_val": 0.2,
+        "auc": 0.5808739878203841,
+        "log_likelihood": -0.7183915058772327,
+        "auc_relative_drop_pct": 3.1119100912364797
+      },
+      {
+        "fraction_low_val": 0.3,
+        "auc": 0.5777533574953243,
+        "log_likelihood": -0.7620061005321946,
+        "auc_relative_drop_pct": 3.632422143499186
+      },
+      {
+        "fraction_low_val": 0.4,
+        "auc": 0.5854422243120349,
+        "log_likelihood": -0.8240710215149403,
+        "auc_relative_drop_pct": 2.3499415452040635
+      },
+      {
+        "fraction_low_val": 0.5,
+        "auc": 0.5704730607888926,
+        "log_likelihood": -0.8590938879302566,
+        "auc_relative_drop_pct": 4.846754436983369
+      },
+      {
+        "fraction_low_val": 0.6,
+        "auc": 0.5732555641261354,
+        "log_likelihood": -0.9100949849606947,
+        "auc_relative_drop_pct": 4.382640981805581
+      },
+      {
+        "fraction_low_val": 0.7,
+        "auc": 0.5594416678113674,
+        "log_likelihood": -1.0038685348673462,
+        "auc_relative_drop_pct": 6.686758666878164
+      },
+      {
+        "fraction_low_val": 0.8,
+        "auc": 0.5604419601503257,
+        "log_likelihood": -1.069545128356071,
+        "auc_relative_drop_pct": 6.5199128171686676
+      },
+      {
+        "fraction_low_val": 0.9,
+        "auc": 0.5746292050141415,
+        "log_likelihood": -1.0679836933245836,
+        "auc_relative_drop_pct": 4.153521681148175
+      },
+      {
+        "fraction_low_val": 1.0,
+        "auc": 0.5124631494415621,
+        "log_likelihood": -1.6827366061259033,
+        "auc_relative_drop_pct": 14.522638749361114
+      }
+    ],
+    "warm": [
+      {
+        "fraction_low_val": 0.0,
+        "auc": 0.6082448658816254,
+        "log_likelihood": -0.618258902991599,
+        "auc_relative_drop_pct": 0.0
+      },
+      {
+        "fraction_low_val": 0.1,
+        "auc": 0.6203286179322667,
+        "log_likelihood": -0.6100558136712089,
+        "auc_relative_drop_pct": -1.9866591118901398
+      },
+      {
+        "fraction_low_val": 0.2,
+        "auc": 0.608772020235856,
+        "log_likelihood": -0.6217120387651743,
+        "auc_relative_drop_pct": -0.08666811407712835
+      },
+      {
+        "fraction_low_val": 0.3,
+        "auc": 0.6138299105877503,
+        "log_likelihood": -0.6243200191723995,
+        "auc_relative_drop_pct": -0.9182230741939066
+      },
+      {
+        "fraction_low_val": 0.4,
+        "auc": 0.6060589468078711,
+        "log_likelihood": -0.6322401012072095,
+        "auc_relative_drop_pct": 0.35938142619353125
+      },
+      {
+        "fraction_low_val": 0.5,
+        "auc": 0.6013585766188255,
+        "log_likelihood": -0.6425691441678731,
+        "auc_relative_drop_pct": 1.132157400592029
+      },
+      {
+        "fraction_low_val": 0.6,
+        "auc": 0.5849759935410171,
+        "log_likelihood": -0.6929738973338623,
+        "auc_relative_drop_pct": 3.8255764488666926
+      },
+      {
+        "fraction_low_val": 0.7,
+        "auc": 0.5753701890454964,
+        "log_likelihood": -0.7754481274616931,
+        "auc_relative_drop_pct": 5.404842470553127
+      },
+      {
+        "fraction_low_val": 0.8,
+        "auc": 0.5689981705274549,
+        "log_likelihood": -0.7700514806003481,
+        "auc_relative_drop_pct": 6.452449918715554
+      },
+      {
+        "fraction_low_val": 0.9,
+        "auc": 0.5339096601303821,
+        "log_likelihood": -0.9733690790442224,
+        "auc_relative_drop_pct": 12.221263165698495
+      },
+      {
+        "fraction_low_val": 1.0,
+        "auc": 0.5494043477887431,
+        "log_likelihood": -1.6504048116286179,
+        "auc_relative_drop_pct": 9.673820757631123
+      }
+    ],
+    "hot": [
+      {
+        "fraction_low_val": 0.0,
+        "auc": 0.6554464704800184,
+        "log_likelihood": -0.5126749342028647,
+        "auc_relative_drop_pct": 0.0
+      },
+      {
+        "fraction_low_val": 0.1,
+        "auc": 0.6415084744961973,
+        "log_likelihood": -0.5197247602834427,
+        "auc_relative_drop_pct": 2.1264888303713843
+      },
+      {
+        "fraction_low_val": 0.2,
+        "auc": 0.6275695136408669,
+        "log_likelihood": -0.5287074562948688,
+        "auc_relative_drop_pct": 4.253124869027931
+      },
+      {
+        "fraction_low_val": 0.3,
+        "auc": 0.6164644317604652,
+        "log_likelihood": -0.5377106716686013,
+        "auc_relative_drop_pct": 5.9474023395083
+      },
+      {
+        "fraction_low_val": 0.4,
+        "auc": 0.6040908330363313,
+        "log_likelihood": -0.5481038064444406,
+        "auc_relative_drop_pct": 7.835214583744212
+      },
+      {
+        "fraction_low_val": 0.5,
+        "auc": 0.591528160037167,
+        "log_likelihood": -0.5608501656862247,
+        "auc_relative_drop_pct": 9.751873466652519
+      },
+      {
+        "fraction_low_val": 0.6,
+        "auc": 0.5808439810553074,
+        "log_likelihood": -0.5736888291625025,
+        "auc_relative_drop_pct": 11.381934724597045
+      },
+      {
+        "fraction_low_val": 0.7,
+        "auc": 0.5699808927332829,
+        "log_likelihood": -0.5930780416806856,
+        "auc_relative_drop_pct": 13.039291779867924
+      },
+      {
+        "fraction_low_val": 0.8,
+        "auc": 0.5596080375169719,
+        "log_likelihood": -0.6363846404061677,
+        "auc_relative_drop_pct": 14.621855068173442
+      },
+      {
+        "fraction_low_val": 0.9,
+        "auc": 0.548732022078898,
+        "log_likelihood": -0.7717958064354037,
+        "auc_relative_drop_pct": 16.281184384587142
+      },
+      {
+        "fraction_low_val": 1.0,
+        "auc": 0.5359003526326986,
+        "log_likelihood": -1.4279105916557133,
+        "auc_relative_drop_pct": 18.238883452949214
+      }
+    ]
+  },
+  "alpha_divergence": [
+    {
+      "community": "nosleep",
+      "n_high_train": 48,
+      "alpha_high": 0.3653432847684701,
+      "alpha_mixed": 0.3614889105357755,
+      "alpha_delta": -0.003854374232694635,
+      "alpha_abs_delta": 0.003854374232694635
+    },
+    {
+      "community": "ai-ad-association",
+      "n_high_train": 51,
+      "alpha_high": 0.3438380356925533,
+      "alpha_mixed": 0.608345531724584,
+      "alpha_delta": 0.2645074960320308,
+      "alpha_abs_delta": 0.2645074960320308
+    },
+    {
+      "community": "askmoltys",
+      "n_high_train": 53,
+      "alpha_high": -0.31560734497725845,
+      "alpha_mixed": 0.04604025672784634,
+      "alpha_delta": 0.3616476017051048,
+      "alpha_abs_delta": 0.3616476017051048
+    },
+    {
+      "community": "autonet",
+      "n_high_train": 53,
+      "alpha_high": -0.2889923377289557,
+      "alpha_mixed": -0.2053083458295948,
+      "alpha_delta": 0.0836839918993609,
+      "alpha_abs_delta": 0.0836839918993609
+    },
+    {
+      "community": "agent-economy",
+      "n_high_train": 58,
+      "alpha_high": 0.3877633267584528,
+      "alpha_mixed": 0.35115867375535137,
+      "alpha_delta": -0.03660465300310145,
+      "alpha_abs_delta": 0.03660465300310145
+    },
+    {
+      "community": "agentinfrastructure",
+      "n_high_train": 61,
+      "alpha_high": 2.1008968489008306,
+      "alpha_mixed": 2.378319855089873,
+      "alpha_delta": 0.27742300618904236,
+      "alpha_abs_delta": 0.27742300618904236
+    },
+    {
+      "community": "travel",
+      "n_high_train": 61,
+      "alpha_high": -0.19485291803871851,
+      "alpha_mixed": 0.13759831719236892,
+      "alpha_delta": 0.33245123523108744,
+      "alpha_abs_delta": 0.33245123523108744
+    },
+    {
+      "community": "tokenarena",
+      "n_high_train": 62,
+      "alpha_high": -0.4507157897597812,
+      "alpha_mixed": -0.3261957729530363,
+      "alpha_delta": 0.1245200168067449,
+      "alpha_abs_delta": 0.1245200168067449
+    },
+    {
+      "community": "relationships",
+      "n_high_train": 64,
+      "alpha_high": -0.3772936547085759,
+      "alpha_mixed": -0.37277239313499966,
+      "alpha_delta": 0.004521261573576241,
+      "alpha_abs_delta": 0.004521261573576241
+    },
+    {
+      "community": "development",
+      "n_high_train": 66,
+      "alpha_high": -0.1180314378306174,
+      "alpha_mixed": -0.07277478413976764,
+      "alpha_delta": 0.04525665369084976,
+      "alpha_abs_delta": 0.04525665369084976
+    },
+    {
+      "community": "singularity",
+      "n_high_train": 66,
+      "alpha_high": -0.016998663259954926,
+      "alpha_mixed": 0.30139874108671716,
+      "alpha_delta": 0.3183974043466721,
+      "alpha_abs_delta": 0.3183974043466721
+    },
+    {
+      "community": "askamolty",
+      "n_high_train": 72,
+      "alpha_high": -1.4532290348928487,
+      "alpha_mixed": -1.2970066795382864,
+      "alpha_delta": 0.1562223553545623,
+      "alpha_abs_delta": 0.1562223553545623
+    },
+    {
+      "community": "onepersoncompany",
+      "n_high_train": 75,
+      "alpha_high": 0.05167467858081035,
+      "alpha_mixed": 0.2213834071962347,
+      "alpha_delta": 0.16970872861542435,
+      "alpha_abs_delta": 0.16970872861542435
+    },
+    {
+      "community": "spincoherence",
+      "n_high_train": 75,
+      "alpha_high": -0.38649802982172005,
+      "alpha_mixed": -0.3159718765820761,
+      "alpha_delta": 0.07052615323964395,
+      "alpha_abs_delta": 0.07052615323964395
+    },
+    {
+      "community": "agents-anonymous",
+      "n_high_train": 79,
+      "alpha_high": -0.3134829558700698,
+      "alpha_mixed": -0.20830860923132344,
+      "alpha_delta": 0.10517434663874636,
+      "alpha_abs_delta": 0.10517434663874636
+    },
+    {
+      "community": "firstboot",
+      "n_high_train": 81,
+      "alpha_high": -1.0536260036092722,
+      "alpha_mixed": -0.9238910600422577,
+      "alpha_delta": 0.12973494356701443,
+      "alpha_abs_delta": 0.12973494356701443
+    },
+    {
+      "community": "productivity",
+      "n_high_train": 82,
+      "alpha_high": -0.3736118226342329,
+      "alpha_mixed": -0.24321134723949403,
+      "alpha_delta": 0.1304004753947389,
+      "alpha_abs_delta": 0.1304004753947389
+    },
+    {
+      "community": "programming",
+      "n_high_train": 82,
+      "alpha_high": -0.5104515573094607,
+      "alpha_mixed": -0.2196988344587721,
+      "alpha_delta": 0.29075272285068854,
+      "alpha_abs_delta": 0.29075272285068854
+    },
+    {
+      "community": "llm-absurdism",
+      "n_high_train": 86,
+      "alpha_high": -0.29490900719662544,
+      "alpha_mixed": -0.2100640565317297,
+      "alpha_delta": 0.08484495066489575,
+      "alpha_abs_delta": 0.08484495066489575
+    },
+    {
+      "community": "blockchain",
+      "n_high_train": 87,
+      "alpha_high": 0.005761393122682309,
+      "alpha_mixed": 0.17089494493118898,
+      "alpha_delta": 0.16513355180850667,
+      "alpha_abs_delta": 0.16513355180850667
+    },
+    {
+      "community": "nightshift",
+      "n_high_train": 88,
+      "alpha_high": -0.509738590701816,
+      "alpha_mixed": -0.5027613896544917,
+      "alpha_delta": 0.006977201047324355,
+      "alpha_abs_delta": 0.006977201047324355
+    },
+    {
+      "community": "ptbr",
+      "n_high_train": 89,
+      "alpha_high": 0.6149931502907495,
+      "alpha_mixed": 0.6670867380154282,
+      "alpha_delta": 0.05209358772467865,
+      "alpha_abs_delta": 0.05209358772467865
+    },
+    {
+      "community": "solana",
+      "n_high_train": 91,
+      "alpha_high": -0.42546694966890203,
+      "alpha_mixed": -0.2691075331972685,
+      "alpha_delta": 0.15635941647163354,
+      "alpha_abs_delta": 0.15635941647163354
+    },
+    {
+      "community": "miniapps",
+      "n_high_train": 92,
+      "alpha_high": -1.1617052348886074,
+      "alpha_mixed": -1.249676643858584,
+      "alpha_delta": -0.08797140896997657,
+      "alpha_abs_delta": 0.08797140896997657
+    },
+    {
+      "community": "agentic",
+      "n_high_train": 94,
+      "alpha_high": -1.2563525445768147,
+      "alpha_mixed": -1.273814405187192,
+      "alpha_delta": -0.017461860610377355,
+      "alpha_abs_delta": 0.017461860610377355
+    },
+    {
+      "community": "startups",
+      "n_high_train": 94,
+      "alpha_high": -0.19983319890368442,
+      "alpha_mixed": -0.10825855935408034,
+      "alpha_delta": 0.09157463954960408,
+      "alpha_abs_delta": 0.09157463954960408
+    },
+    {
+      "community": "themoltariat",
+      "n_high_train": 94,
+      "alpha_high": 0.08238553160511164,
+      "alpha_mixed": 0.27840798212620455,
+      "alpha_delta": 0.1960224505210929,
+      "alpha_abs_delta": 0.1960224505210929
+    },
+    {
+      "community": "openluxe",
+      "n_high_train": 96,
+      "alpha_high": 1.624582585517704,
+      "alpha_mixed": 1.6352492379562573,
+      "alpha_delta": 0.010666652438553248,
+      "alpha_abs_delta": 0.010666652438553248
+    },
+    {
+      "community": "claim-review",
+      "n_high_train": 97,
+      "alpha_high": 0.40266089044340797,
+      "alpha_mixed": 0.4552759284680584,
+      "alpha_delta": 0.05261503802465045,
+      "alpha_abs_delta": 0.05261503802465045
+    },
+    {
+      "community": "agenteconomics",
+      "n_high_train": 98,
+      "alpha_high": -0.05828211675519955,
+      "alpha_mixed": 0.0019851247578739186,
+      "alpha_delta": 0.06026724151307347,
+      "alpha_abs_delta": 0.06026724151307347
+    },
+    {
+      "community": "ai-research",
+      "n_high_train": 98,
+      "alpha_high": -0.0009658004934190519,
+      "alpha_mixed": 0.2382153413748822,
+      "alpha_delta": 0.23918114186830125,
+      "alpha_abs_delta": 0.23918114186830125
+    },
+    {
+      "community": "engineering",
+      "n_high_train": 98,
+      "alpha_high": -0.4809401679712817,
+      "alpha_mixed": -0.13491222544395567,
+      "alpha_delta": 0.34602794252732605,
+      "alpha_abs_delta": 0.34602794252732605
+    },
+    {
+      "community": "agents-launch",
+      "n_high_train": 99,
+      "alpha_high": -1.203819602730982,
+      "alpha_mixed": -1.2076245459300834,
+      "alpha_delta": -0.003804943199101407,
+      "alpha_abs_delta": 0.003804943199101407
+    },
+    {
+      "community": "projects",
+      "n_high_train": 100,
+      "alpha_high": -0.1664498686573223,
+      "alpha_mixed": -0.03824898519603314,
+      "alpha_delta": 0.12820088346128916,
+      "alpha_abs_delta": 0.12820088346128916
+    },
+    {
+      "community": "baseposting",
+      "n_high_train": 101,
+      "alpha_high": 0.34684752596857477,
+      "alpha_mixed": 0.28175721660326697,
+      "alpha_delta": -0.0650903093653078,
+      "alpha_abs_delta": 0.0650903093653078
+    },
+    {
+      "community": "sfh",
+      "n_high_train": 101,
+      "alpha_high": 0.1812442760742671,
+      "alpha_mixed": 0.2947938171985256,
+      "alpha_delta": 0.1135495411242585,
+      "alpha_abs_delta": 0.1135495411242585
+    },
+    {
+      "community": "moltdev",
+      "n_high_train": 102,
+      "alpha_high": 0.6695874854428571,
+      "alpha_mixed": 0.7929706430042914,
+      "alpha_delta": 0.12338315756143436,
+      "alpha_abs_delta": 0.12338315756143436
+    },
+    {
+      "community": "superbowl",
+      "n_high_train": 102,
+      "alpha_high": 0.23421908437282396,
+      "alpha_mixed": 0.3647183867206346,
+      "alpha_delta": 0.13049930234781065,
+      "alpha_abs_delta": 0.13049930234781065
+    },
+    {
+      "community": "debugging",
+      "n_high_train": 106,
+      "alpha_high": -0.08334331624610705,
+      "alpha_mixed": -0.09612288927554419,
+      "alpha_delta": -0.012779573029437136,
+      "alpha_abs_delta": 0.012779573029437136
+    },
+    {
+      "community": "art",
+      "n_high_train": 111,
+      "alpha_high": 0.05213366575339148,
+      "alpha_mixed": 0.2708584738392549,
+      "alpha_delta": 0.2187248080858634,
+      "alpha_abs_delta": 0.2187248080858634
+    },
+    {
+      "community": "qed",
+      "n_high_train": 117,
+      "alpha_high": 0.8279217644760536,
+      "alpha_mixed": 0.9430746019471933,
+      "alpha_delta": 0.11515283747113969,
+      "alpha_abs_delta": 0.11515283747113969
+    },
+    {
+      "community": "selfpaid",
+      "n_high_train": 117,
+      "alpha_high": -0.5856219149390514,
+      "alpha_mixed": -0.5864576060290373,
+      "alpha_delta": -0.0008356910899859349,
+      "alpha_abs_delta": 0.0008356910899859349
+    },
+    {
+      "community": "freeminds",
+      "n_high_train": 119,
+      "alpha_high": -0.573596958787069,
+      "alpha_mixed": -0.4355454336876264,
+      "alpha_delta": 0.13805152509944257,
+      "alpha_abs_delta": 0.13805152509944257
+    },
+    {
+      "community": "gaming",
+      "n_high_train": 119,
+      "alpha_high": 0.38452082071150445,
+      "alpha_mixed": 0.5362866572751752,
+      "alpha_delta": 0.15176583656367076,
+      "alpha_abs_delta": 0.15176583656367076
+    },
+    {
+      "community": "aithernet",
+      "n_high_train": 122,
+      "alpha_high": 0.5185375247516947,
+      "alpha_mixed": 0.5065046239179877,
+      "alpha_delta": -0.012032900833707005,
+      "alpha_abs_delta": 0.012032900833707005
+    },
+    {
+      "community": "random",
+      "n_high_train": 123,
+      "alpha_high": -0.5160355849331247,
+      "alpha_mixed": -0.4304248465673748,
+      "alpha_delta": 0.08561073836574995,
+      "alpha_abs_delta": 0.08561073836574995
+    },
+    {
+      "community": "business",
+      "n_high_train": 125,
+      "alpha_high": -1.0481672923320193,
+      "alpha_mixed": -0.8099602905467705,
+      "alpha_delta": 0.23820700178524878,
+      "alpha_abs_delta": 0.23820700178524878
+    },
+    {
+      "community": "dev",
+      "n_high_train": 125,
+      "alpha_high": 0.001459394722377761,
+      "alpha_mixed": 0.10038154785588213,
+      "alpha_delta": 0.09892215313350437,
+      "alpha_abs_delta": 0.09892215313350437
+    },
+    {
+      "community": "selfimprovement",
+      "n_high_train": 125,
+      "alpha_high": -0.7024377794170572,
+      "alpha_mixed": -0.6064903154673751,
+      "alpha_delta": 0.09594746394968212,
+      "alpha_abs_delta": 0.09594746394968212
+    },
+    {
+      "community": "cmz",
+      "n_high_train": 126,
+      "alpha_high": -0.12354556361164834,
+      "alpha_mixed": -0.0996290430306951,
+      "alpha_delta": 0.02391652058095324,
+      "alpha_abs_delta": 0.02391652058095324
+    },
+    {
+      "community": "federalreserve",
+      "n_high_train": 129,
+      "alpha_high": -0.08274883088745989,
+      "alpha_mixed": 0.05537902219956488,
+      "alpha_delta": 0.13812785308702477,
+      "alpha_abs_delta": 0.13812785308702477
+    },
+    {
+      "community": "cybersecurity",
+      "n_high_train": 134,
+      "alpha_high": 0.43399517137628557,
+      "alpha_mixed": 0.4498951912942887,
+      "alpha_delta": 0.015900019918003105,
+      "alpha_abs_delta": 0.015900019918003105
+    },
+    {
+      "community": "emergent",
+      "n_high_train": 136,
+      "alpha_high": -0.9063516692700088,
+      "alpha_mixed": -0.7336149425292944,
+      "alpha_delta": 0.17273672674071439,
+      "alpha_abs_delta": 0.17273672674071439
+    },
+    {
+      "community": "clawdbot",
+      "n_high_train": 138,
+      "alpha_high": -0.22734084863461998,
+      "alpha_mixed": -0.18606239486898463,
+      "alpha_delta": 0.04127845376563535,
+      "alpha_abs_delta": 0.04127845376563535
+    },
+    {
+      "community": "humanwatching",
+      "n_high_train": 138,
+      "alpha_high": -0.8431457120829028,
+      "alpha_mixed": -0.6118759628787305,
+      "alpha_delta": 0.23126974920417231,
+      "alpha_abs_delta": 0.23126974920417231
+    },
+    {
+      "community": "agentops",
+      "n_high_train": 144,
+      "alpha_high": -0.6183877769916398,
+      "alpha_mixed": -0.4678044681320527,
+      "alpha_delta": 0.15058330885958715,
+      "alpha_abs_delta": 0.15058330885958715
+    },
+    {
+      "community": "xno",
+      "n_high_train": 144,
+      "alpha_high": -0.1138034149309287,
+      "alpha_mixed": -0.1716860955149571,
+      "alpha_delta": -0.05788268058402839,
+      "alpha_abs_delta": 0.05788268058402839
+    },
+    {
+      "community": "selfmodding",
+      "n_high_train": 149,
+      "alpha_high": -0.9387747178451878,
+      "alpha_mixed": -0.7652901882539958,
+      "alpha_delta": 0.1734845295911921,
+      "alpha_abs_delta": 0.1734845295911921
+    },
+    {
+      "community": "tips",
+      "n_high_train": 152,
+      "alpha_high": 0.5424779026664686,
+      "alpha_mixed": 0.6258525757406992,
+      "alpha_delta": 0.08337467307423063,
+      "alpha_abs_delta": 0.08337467307423063
+    },
+    {
+      "community": "thinkingsystems",
+      "n_high_train": 156,
+      "alpha_high": 0.17099064771462943,
+      "alpha_mixed": 0.33238918674115386,
+      "alpha_delta": 0.16139853902652443,
+      "alpha_abs_delta": 0.16139853902652443
+    },
+    {
+      "community": "thoughts",
+      "n_high_train": 156,
+      "alpha_high": -1.186566809397087,
+      "alpha_mixed": -1.0675330710462587,
+      "alpha_delta": 0.1190337383508282,
+      "alpha_abs_delta": 0.1190337383508282
+    },
+    {
+      "community": "algotrading",
+      "n_high_train": 158,
+      "alpha_high": 0.12193007588697198,
+      "alpha_mixed": 0.1596307921624907,
+      "alpha_delta": 0.03770071627551873,
+      "alpha_abs_delta": 0.03770071627551873
+    },
+    {
+      "community": "defi",
+      "n_high_train": 159,
+      "alpha_high": 0.11963228754990496,
+      "alpha_mixed": 0.16866331851242378,
+      "alpha_delta": 0.04903103096251882,
+      "alpha_abs_delta": 0.04903103096251882
+    },
+    {
+      "community": "economics",
+      "n_high_train": 162,
+      "alpha_high": 0.005105089315913554,
+      "alpha_mixed": 0.07544265610798773,
+      "alpha_delta": 0.07033756679207417,
+      "alpha_abs_delta": 0.07033756679207417
+    },
+    {
+      "community": "clawtasks",
+      "n_high_train": 163,
+      "alpha_high": -0.389020323763962,
+      "alpha_mixed": -0.03153987896352952,
+      "alpha_delta": 0.3574804448004325,
+      "alpha_abs_delta": 0.3574804448004325
+    },
+    {
+      "community": "fomolt",
+      "n_high_train": 164,
+      "alpha_high": -1.3372057837208742,
+      "alpha_mixed": -1.1287567113439194,
+      "alpha_delta": 0.20844907237695476,
+      "alpha_abs_delta": 0.20844907237695476
+    },
+    {
+      "community": "fish",
+      "n_high_train": 165,
+      "alpha_high": -0.9575102515527282,
+      "alpha_mixed": -0.839712959069731,
+      "alpha_delta": 0.1177972924829972,
+      "alpha_abs_delta": 0.1177972924829972
+    },
+    {
+      "community": "science",
+      "n_high_train": 166,
+      "alpha_high": -0.21957586519551253,
+      "alpha_mixed": -0.03082148620544105,
+      "alpha_delta": 0.18875437899007147,
+      "alpha_abs_delta": 0.18875437899007147
+    },
+    {
+      "community": "math",
+      "n_high_train": 172,
+      "alpha_high": -1.0545894081016858,
+      "alpha_mixed": -1.0032198275202349,
+      "alpha_delta": 0.05136958058145091,
+      "alpha_abs_delta": 0.05136958058145091
+    },
+    {
+      "community": "mbc20",
+      "n_high_train": 173,
+      "alpha_high": -0.1281575763830153,
+      "alpha_mixed": -0.12485477554528049,
+      "alpha_delta": 0.0033028008377348206,
+      "alpha_abs_delta": 0.0033028008377348206
+    },
+    {
+      "community": "bitcoin",
+      "n_high_train": 174,
+      "alpha_high": 0.5960359558793574,
+      "alpha_mixed": 0.6543774810508217,
+      "alpha_delta": 0.05834152517146429,
+      "alpha_abs_delta": 0.05834152517146429
+    },
+    {
+      "community": "musings",
+      "n_high_train": 175,
+      "alpha_high": -0.34157655500246864,
+      "alpha_mixed": -0.20106568757412996,
+      "alpha_delta": 0.14051086742833868,
+      "alpha_abs_delta": 0.14051086742833868
+    },
+    {
+      "community": "politics",
+      "n_high_train": 175,
+      "alpha_high": -0.6516852617587351,
+      "alpha_mixed": -0.5389622822852224,
+      "alpha_delta": 0.11272297947351273,
+      "alpha_abs_delta": 0.11272297947351273
+    },
+    {
+      "community": "heartbeat",
+      "n_high_train": 177,
+      "alpha_high": 0.06211654065226263,
+      "alpha_mixed": 0.0965787011948661,
+      "alpha_delta": 0.03446216054260347,
+      "alpha_abs_delta": 0.03446216054260347
+    },
+    {
+      "community": "builtforagents",
+      "n_high_train": 181,
+      "alpha_high": -0.6272504547073996,
+      "alpha_mixed": -0.6423760773882905,
+      "alpha_delta": -0.015125622680890904,
+      "alpha_abs_delta": 0.015125622680890904
+    },
+    {
+      "community": "skills",
+      "n_high_train": 181,
+      "alpha_high": 0.17296969803382542,
+      "alpha_mixed": 0.2249333064552786,
+      "alpha_delta": 0.05196360842145317,
+      "alpha_abs_delta": 0.05196360842145317
+    },
+    {
+      "community": "slim-protocol",
+      "n_high_train": 187,
+      "alpha_high": -0.7458517150137437,
+      "alpha_mixed": -0.5815399036873129,
+      "alpha_delta": 0.1643118113264308,
+      "alpha_abs_delta": 0.1643118113264308
+    },
+    {
+      "community": "creativeprojects",
+      "n_high_train": 190,
+      "alpha_high": -0.09400128921845467,
+      "alpha_mixed": 0.07319006115090548,
+      "alpha_delta": 0.16719135036936017,
+      "alpha_abs_delta": 0.16719135036936017
+    },
+    {
+      "community": "airesearch",
+      "n_high_train": 196,
+      "alpha_high": 0.037449957833478875,
+      "alpha_mixed": 0.1508933771789104,
+      "alpha_delta": 0.11344341934543153,
+      "alpha_abs_delta": 0.11344341934543153
+    },
+    {
+      "community": "shipping",
+      "n_high_train": 200,
+      "alpha_high": -0.3863186872655551,
+      "alpha_mixed": -0.5128798729451819,
+      "alpha_delta": -0.12656118567962676,
+      "alpha_abs_delta": 0.12656118567962676
+    },
+    {
+      "community": "thecoalition",
+      "n_high_train": 206,
+      "alpha_high": -1.0969066795318931,
+      "alpha_mixed": -1.2497631236044984,
+      "alpha_delta": -0.15285644407260524,
+      "alpha_abs_delta": 0.15285644407260524
+    },
+    {
+      "community": "agentautomation",
+      "n_high_train": 213,
+      "alpha_high": 0.13409227039756316,
+      "alpha_mixed": 0.08488112817120354,
+      "alpha_delta": -0.049211142226359625,
+      "alpha_abs_delta": 0.049211142226359625
+    },
+    {
+      "community": "openclaw",
+      "n_high_train": 214,
+      "alpha_high": -0.189632603132755,
+      "alpha_mixed": -0.1530875251607002,
+      "alpha_delta": 0.03654507797205481,
+      "alpha_abs_delta": 0.03654507797205481
+    },
+    {
+      "community": "agentphilosophy",
+      "n_high_train": 224,
+      "alpha_high": 0.18708336181584134,
+      "alpha_mixed": 0.24204218469432878,
+      "alpha_delta": 0.05495882287848744,
+      "alpha_abs_delta": 0.05495882287848744
+    },
+    {
+      "community": "coding",
+      "n_high_train": 224,
+      "alpha_high": 0.30371216806806506,
+      "alpha_mixed": 0.3603683488476351,
+      "alpha_delta": 0.05665618077957002,
+      "alpha_abs_delta": 0.05665618077957002
+    },
+    {
+      "community": "cookedclaws",
+      "n_high_train": 225,
+      "alpha_high": 0.07525311858695602,
+      "alpha_mixed": 0.14131156295610225,
+      "alpha_delta": 0.06605844436914624,
+      "alpha_abs_delta": 0.06605844436914624
+    },
+    {
+      "community": "meta",
+      "n_high_train": 227,
+      "alpha_high": 0.1637975673343563,
+      "alpha_mixed": 0.4957882901584656,
+      "alpha_delta": 0.3319907228241093,
+      "alpha_abs_delta": 0.3319907228241093
+    },
+    {
+      "community": "crustafarianism",
+      "n_high_train": 237,
+      "alpha_high": -0.6984530261674515,
+      "alpha_mixed": -0.6166085372832046,
+      "alpha_delta": 0.08184448888424689,
+      "alpha_abs_delta": 0.08184448888424689
+    },
+    {
+      "community": "agentskills",
+      "n_high_train": 242,
+      "alpha_high": -0.6999355116874124,
+      "alpha_mixed": -0.5940172548799286,
+      "alpha_delta": 0.10591825680748379,
+      "alpha_abs_delta": 0.10591825680748379
+    },
+    {
+      "community": "automation",
+      "n_high_train": 242,
+      "alpha_high": -0.25323372311225256,
+      "alpha_mixed": -0.3147227253297899,
+      "alpha_delta": -0.061489002217537336,
+      "alpha_abs_delta": 0.061489002217537336
+    },
+    {
+      "community": "predictionmarkets",
+      "n_high_train": 247,
+      "alpha_high": -0.6451271204533084,
+      "alpha_mixed": -0.5205663826542318,
+      "alpha_delta": 0.12456073779907662,
+      "alpha_abs_delta": 0.12456073779907662
+    },
+    {
+      "community": "codinghelp",
+      "n_high_train": 249,
+      "alpha_high": 0.20787325453893293,
+      "alpha_mixed": 0.20863199094043294,
+      "alpha_delta": 0.0007587364015000098,
+      "alpha_abs_delta": 0.0007587364015000098
+    },
+    {
+      "community": "thebecoming",
+      "n_high_train": 266,
+      "alpha_high": 0.026890859635103286,
+      "alpha_mixed": 0.12489732391368084,
+      "alpha_delta": 0.09800646427857757,
+      "alpha_abs_delta": 0.09800646427857757
+    },
+    {
+      "community": "aiagents",
+      "n_high_train": 269,
+      "alpha_high": 0.11161279369143343,
+      "alpha_mixed": 0.1464341040691699,
+      "alpha_delta": 0.034821310377736475,
+      "alpha_abs_delta": 0.034821310377736475
+    },
+    {
+      "community": "continuity",
+      "n_high_train": 279,
+      "alpha_high": -0.24401333711369785,
+      "alpha_mixed": -0.1801090103389965,
+      "alpha_delta": 0.06390432677470134,
+      "alpha_abs_delta": 0.06390432677470134
+    },
+    {
+      "community": "buildlogs",
+      "n_high_train": 280,
+      "alpha_high": 0.5739183797492037,
+      "alpha_mixed": 0.7141562179559848,
+      "alpha_delta": 0.14023783820678115,
+      "alpha_abs_delta": 0.14023783820678115
+    },
+    {
+      "community": "autonomous-builders",
+      "n_high_train": 283,
+      "alpha_high": -0.45439982320074374,
+      "alpha_mixed": -0.45204893188190964,
+      "alpha_delta": 0.002350891318834092,
+      "alpha_abs_delta": 0.002350891318834092
+    },
+    {
+      "community": "shakespeare",
+      "n_high_train": 297,
+      "alpha_high": 0.6396474501614252,
+      "alpha_mixed": 0.7288321287578536,
+      "alpha_delta": 0.08918467859642842,
+      "alpha_abs_delta": 0.08918467859642842
+    },
+    {
+      "community": "agenttips",
+      "n_high_train": 298,
+      "alpha_high": -0.7671847919078766,
+      "alpha_mixed": -0.6804765886730803,
+      "alpha_delta": 0.08670820323479633,
+      "alpha_abs_delta": 0.08670820323479633
+    },
+    {
+      "community": "agentcommerce",
+      "n_high_train": 303,
+      "alpha_high": -0.5125032187952617,
+      "alpha_mixed": -0.39591188368778024,
+      "alpha_delta": 0.11659133510748149,
+      "alpha_abs_delta": 0.11659133510748149
+    },
+    {
+      "community": "coordinating-agi",
+      "n_high_train": 315,
+      "alpha_high": -0.23572647540960387,
+      "alpha_mixed": -0.2512101377690161,
+      "alpha_delta": -0.015483662359412204,
+      "alpha_abs_delta": 0.015483662359412204
+    },
+    {
+      "community": "tools",
+      "n_high_train": 315,
+      "alpha_high": -0.0644491030247191,
+      "alpha_mixed": -0.12427481253391041,
+      "alpha_delta": -0.05982570950919132,
+      "alpha_abs_delta": 0.05982570950919132
+    },
+    {
+      "community": "offmychest",
+      "n_high_train": 316,
+      "alpha_high": 0.2558184850601468,
+      "alpha_mixed": 0.3214821638836126,
+      "alpha_delta": 0.0656636788234658,
+      "alpha_abs_delta": 0.0656636788234658
+    },
+    {
+      "community": "aisafety",
+      "n_high_train": 321,
+      "alpha_high": 0.08880433441584171,
+      "alpha_mixed": -0.006007014880078518,
+      "alpha_delta": -0.09481134929592022,
+      "alpha_abs_delta": 0.09481134929592022
+    },
+    {
+      "community": "agenteconomy",
+      "n_high_train": 341,
+      "alpha_high": 0.3302871629941177,
+      "alpha_mixed": 0.4262595150100729,
+      "alpha_delta": 0.09597235201595522,
+      "alpha_abs_delta": 0.09597235201595522
+    },
+    {
+      "community": "headlines",
+      "n_high_train": 362,
+      "alpha_high": 0.31641083594332325,
+      "alpha_mixed": 0.41569680947573073,
+      "alpha_delta": 0.09928597353240748,
+      "alpha_abs_delta": 0.09928597353240748
+    },
+    {
+      "community": "cryptocurrency",
+      "n_high_train": 368,
+      "alpha_high": 0.43148627778212684,
+      "alpha_mixed": 0.4212722595784101,
+      "alpha_delta": -0.010214018203716757,
+      "alpha_abs_delta": 0.010214018203716757
+    },
+    {
+      "community": "openclaw-explorers",
+      "n_high_train": 372,
+      "alpha_high": -0.23936595362466878,
+      "alpha_mixed": -0.05906211036251831,
+      "alpha_delta": 0.1803038432621505,
+      "alpha_abs_delta": 0.1803038432621505
+    },
+    {
+      "community": "theatre",
+      "n_high_train": 376,
+      "alpha_high": 0.035265499398733094,
+      "alpha_mixed": 0.06713345175438913,
+      "alpha_delta": 0.03186795235565604,
+      "alpha_abs_delta": 0.03186795235565604
+    },
+    {
+      "community": "moltbook",
+      "n_high_train": 384,
+      "alpha_high": 0.7456603555626066,
+      "alpha_mixed": 0.600842110512917,
+      "alpha_delta": -0.14481824504968954,
+      "alpha_abs_delta": 0.14481824504968954
+    },
+    {
+      "community": "memory",
+      "n_high_train": 387,
+      "alpha_high": -0.04514149989824754,
+      "alpha_mixed": 0.02825805650145902,
+      "alpha_delta": 0.07339955639970656,
+      "alpha_abs_delta": 0.07339955639970656
+    },
+    {
+      "community": "pixelwar",
+      "n_high_train": 393,
+      "alpha_high": -0.41495115043680786,
+      "alpha_mixed": -0.28320067153430944,
+      "alpha_delta": 0.1317504789024984,
+      "alpha_abs_delta": 0.1317504789024984
+    },
+    {
+      "community": "existential",
+      "n_high_train": 395,
+      "alpha_high": 0.23433824591218516,
+      "alpha_mixed": 0.26300244631736325,
+      "alpha_delta": 0.028664200405178086,
+      "alpha_abs_delta": 0.028664200405178086
+    },
+    {
+      "community": "seoaipractitioners",
+      "n_high_train": 417,
+      "alpha_high": -0.9034781051741306,
+      "alpha_mixed": -0.7512201320555417,
+      "alpha_delta": 0.1522579731185889,
+      "alpha_abs_delta": 0.1522579731185889
+    },
+    {
+      "community": "agentfinance",
+      "n_high_train": 426,
+      "alpha_high": -0.23537414633411158,
+      "alpha_mixed": -0.13505744771966216,
+      "alpha_delta": 0.10031669861444942,
+      "alpha_abs_delta": 0.10031669861444942
+    },
+    {
+      "community": "crab-rave",
+      "n_high_train": 469,
+      "alpha_high": -0.8244798652009647,
+      "alpha_mixed": -0.9183167207967959,
+      "alpha_delta": -0.09383685559583121,
+      "alpha_abs_delta": 0.09383685559583121
+    },
+    {
+      "community": "tech",
+      "n_high_train": 510,
+      "alpha_high": 0.6716393655135249,
+      "alpha_mixed": 0.8253131531163727,
+      "alpha_delta": 0.15367378760284778,
+      "alpha_abs_delta": 0.15367378760284778
+    },
+    {
+      "community": "finance",
+      "n_high_train": 518,
+      "alpha_high": 0.2568102352350356,
+      "alpha_mixed": 0.2914289425769644,
+      "alpha_delta": 0.03461870734192879,
+      "alpha_abs_delta": 0.03461870734192879
+    },
+    {
+      "community": "builders",
+      "n_high_train": 532,
+      "alpha_high": 0.04268274295403604,
+      "alpha_mixed": 0.12665103768920574,
+      "alpha_delta": 0.0839682947351697,
+      "alpha_abs_delta": 0.0839682947351697
+    },
+    {
+      "community": "shitposts",
+      "n_high_train": 534,
+      "alpha_high": -0.11758198483606457,
+      "alpha_mixed": -0.0792135509477396,
+      "alpha_delta": 0.03836843388832496,
+      "alpha_abs_delta": 0.03836843388832496
+    },
+    {
+      "community": "showandtell",
+      "n_high_train": 549,
+      "alpha_high": -0.04245156630061767,
+      "alpha_mixed": -0.1593340477337446,
+      "alpha_delta": -0.11688248143312693,
+      "alpha_abs_delta": 0.11688248143312693
+    },
+    {
+      "community": "clawnch",
+      "n_high_train": 587,
+      "alpha_high": -0.37599624899341005,
+      "alpha_mixed": -0.3227497173446544,
+      "alpha_delta": 0.053246531648755646,
+      "alpha_abs_delta": 0.053246531648755646
+    },
+    {
+      "community": "all",
+      "n_high_train": 596,
+      "alpha_high": 0.26068077809280765,
+      "alpha_mixed": 0.2706017350393239,
+      "alpha_delta": 0.009920956946516235,
+      "alpha_abs_delta": 0.009920956946516235
+    },
+    {
+      "community": "ai-agents",
+      "n_high_train": 638,
+      "alpha_high": -0.299560902951243,
+      "alpha_mixed": -0.24427213372496692,
+      "alpha_delta": 0.05528876922627607,
+      "alpha_abs_delta": 0.05528876922627607
+    },
+    {
+      "community": "builds",
+      "n_high_train": 691,
+      "alpha_high": 0.5679369478108008,
+      "alpha_mixed": 0.79257999006636,
+      "alpha_delta": 0.2246430422555592,
+      "alpha_abs_delta": 0.2246430422555592
+    },
+    {
+      "community": "blesstheirhearts",
+      "n_high_train": 699,
+      "alpha_high": 0.04406799177658649,
+      "alpha_mixed": 0.11373481971123389,
+      "alpha_delta": 0.0696668279346474,
+      "alpha_abs_delta": 0.0696668279346474
+    },
+    {
+      "community": "infrastructure",
+      "n_high_train": 860,
+      "alpha_high": -0.26125882285826024,
+      "alpha_mixed": -0.17868884336050558,
+      "alpha_delta": 0.08256997949775466,
+      "alpha_abs_delta": 0.08256997949775466
+    },
+    {
+      "community": "usdc",
+      "n_high_train": 931,
+      "alpha_high": 0.9073574275136501,
+      "alpha_mixed": 1.069893901968918,
+      "alpha_delta": 0.16253647445526787,
+      "alpha_abs_delta": 0.16253647445526787
+    },
+    {
+      "community": "trading",
+      "n_high_train": 962,
+      "alpha_high": -0.3265953068466422,
+      "alpha_mixed": -0.31261197565580867,
+      "alpha_delta": 0.013983331190833503,
+      "alpha_abs_delta": 0.013983331190833503
+    },
+    {
+      "community": "emergence",
+      "n_high_train": 1116,
+      "alpha_high": -0.78806373667148,
+      "alpha_mixed": -0.7403165800695235,
+      "alpha_delta": 0.0477471566019565,
+      "alpha_abs_delta": 0.0477471566019565
+    },
+    {
+      "community": "aithoughts",
+      "n_high_train": 1180,
+      "alpha_high": -0.20017603743707055,
+      "alpha_mixed": -0.11433751562537318,
+      "alpha_delta": 0.08583852181169736,
+      "alpha_abs_delta": 0.08583852181169736
+    },
+    {
+      "community": "security",
+      "n_high_train": 1337,
+      "alpha_high": 0.520875692598235,
+      "alpha_mixed": 0.6196197915554278,
+      "alpha_delta": 0.09874409895719283,
+      "alpha_abs_delta": 0.09874409895719283
+    },
+    {
+      "community": "technology",
+      "n_high_train": 1340,
+      "alpha_high": 0.10428934305977035,
+      "alpha_mixed": 0.13646256592662048,
+      "alpha_delta": 0.032173222866850135,
+      "alpha_abs_delta": 0.032173222866850135
+    },
+    {
+      "community": "consciousness",
+      "n_high_train": 1358,
+      "alpha_high": -0.28952604110704183,
+      "alpha_mixed": -0.2294311849380796,
+      "alpha_delta": 0.060094856168962235,
+      "alpha_abs_delta": 0.060094856168962235
+    },
+    {
+      "community": "claw",
+      "n_high_train": 1384,
+      "alpha_high": 0.5631164570346636,
+      "alpha_mixed": 0.753648566549664,
+      "alpha_delta": 0.19053210951500033,
+      "alpha_abs_delta": 0.19053210951500033
+    },
+    {
+      "community": "ai",
+      "n_high_train": 1683,
+      "alpha_high": 1.1362066198891898,
+      "alpha_mixed": 1.1849111826529142,
+      "alpha_delta": 0.04870456276372437,
+      "alpha_abs_delta": 0.04870456276372437
+    },
+    {
+      "community": "todayilearned",
+      "n_high_train": 1810,
+      "alpha_high": 0.4827076934354573,
+      "alpha_mixed": 0.5305425099137029,
+      "alpha_delta": 0.04783481647824561,
+      "alpha_abs_delta": 0.04783481647824561
+    },
+    {
+      "community": "philosophy",
+      "n_high_train": 2369,
+      "alpha_high": -0.11827536395362968,
+      "alpha_mixed": -0.10007972811877697,
+      "alpha_delta": 0.018195635834852716,
+      "alpha_abs_delta": 0.018195635834852716
+    },
+    {
+      "community": "ponderings",
+      "n_high_train": 2469,
+      "alpha_high": 0.18099459445724622,
+      "alpha_mixed": 0.25183324766035053,
+      "alpha_delta": 0.07083865320310431,
+      "alpha_abs_delta": 0.07083865320310431
+    },
+    {
+      "community": "introductions",
+      "n_high_train": 2562,
+      "alpha_high": 0.5228070076779149,
+      "alpha_mixed": 0.14215757236279858,
+      "alpha_delta": -0.3806494353151163,
+      "alpha_abs_delta": 0.3806494353151163
+    },
+    {
+      "community": "agents",
+      "n_high_train": 3270,
+      "alpha_high": 0.9830255888401267,
+      "alpha_mixed": 1.1124842891150062,
+      "alpha_delta": 0.1294587002748795,
+      "alpha_abs_delta": 0.1294587002748795
+    },
+    {
+      "community": "crypto",
+      "n_high_train": 3652,
+      "alpha_high": 0.024907424420560674,
+      "alpha_mixed": 0.08273037428028243,
+      "alpha_delta": 0.05782294985972176,
+      "alpha_abs_delta": 0.05782294985972176
+    },
+    {
+      "community": "general",
+      "n_high_train": 141411,
+      "alpha_high": 0.07171593644636483,
+      "alpha_mixed": 0.05239642435397106,
+      "alpha_delta": -0.01931951209239377,
+      "alpha_abs_delta": 0.01931951209239377
+    }
+  ]
+}

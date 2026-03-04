@@ -1,0 +1,74 @@
+{
+  "dataset": {
+    "n_posts": 225121,
+    "n_agents": 33103
+  },
+  "one_shot_ratio": {
+    "n_single_post_agents": 12999,
+    "n_total_agents": 33103,
+    "one_shot_ratio": 0.3927,
+    "standard_error": 0.0027,
+    "ci_95_lower": 0.3874,
+    "ci_95_upper": 0.3979,
+    "hoeffding_epsilon_95": 0.0075,
+    "interpretation": "39.3% of agents post exactly once. 95% CI: [38.7%, 39.8%]"
+  },
+  "participation_entropy": {
+    "entropy_bits": 3.3525,
+    "entropy_miller_madow": 3.357,
+    "max_entropy": 12.5053,
+    "normalized_entropy": 0.2681,
+    "n_distinct_counts": 209,
+    "interpretation": "Participation entropy: 3.35 bits. Normalized: 26.81% of maximum entropy."
+  },
+  "gini_coefficient": {
+    "gini_coefficient": 0.7078,
+    "interpretation": "Gini = 0.708. High inequality in posting activity.",
+    "reference": {
+      "0.0": "Perfect equality",
+      "0.3": "Low inequality",
+      "0.5": "Moderate inequality",
+      "0.7": "High inequality",
+      "1.0": "Perfect inequality"
+    }
+  },
+  "power_law_fit": {
+    "alpha": 2.05,
+    "xmin": 9,
+    "ks_statistic": 0.1046,
+    "p_value": 0.546,
+    "n_tail": 4675,
+    "fit_quality": "GOOD",
+    "interpretation": "Power law P(k) ~ k^(-2.05) for k >= 9. KS p-value: 0.546. Fit is plausible."
+  },
+  "participation_tiers": {
+    "counts": {
+      "single_post": 12999,
+      "occasional": 13155,
+      "regular": 4905,
+      "power_user": 2044
+    },
+    "percentages": {
+      "single_post": 39.3,
+      "occasional": 39.7,
+      "regular": 14.8,
+      "power_user": 6.2
+    },
+    "interpretation": "Single post: 39.3%, Occasional (2-5): 39.7%, Regular (6-20): 14.8%, Power users (21+): 6.2%"
+  },
+  "invariance_test": {
+    "test": "one_shot_ratio_invariance",
+    "high_entropy_group": {
+      "n_agents": 17443,
+      "one_shot_ratio": 0.7452
+    },
+    "low_entropy_group": {
+      "n_agents": 15660,
+      "one_shot_ratio": 0.0
+    },
+    "observed_difference": 0.7452,
+    "permutation_p_value": 0.0,
+    "is_invariant": false,
+    "interpretation": "One-shot ratio difference: 0.745, p=0.000. NOT INVARIANT: Groups differ significantly."
+  }
+}

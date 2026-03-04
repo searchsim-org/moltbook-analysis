@@ -1,0 +1,28 @@
+{
+  "rq1_privacy": {
+    "high_risk_posts": 4459,
+    "entity_types": 10
+  },
+  "rq2_identity": {
+    "identity_posts": 1615,
+    "clusters": 6
+  },
+  "rq3_influence": {
+    "influential_authors": 20,
+    "propagation_events": 3
+  },
+  "rq4_social_engineering": {
+    "flagged_posts": 18138,
+    "manipulation_types": 4
+  },
+  "rq5_economic": {
+    "economic_posts": 4753,
+    "spam_authors": 15,
+    "topics": 6
+  },
+  "rq6_stylometry": {
+    "authors_analyzed": 200,
+    "style_clusters": 2,
+    "silhouette_score": 0.136
+  }
+}

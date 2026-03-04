@@ -1,0 +1,218 @@
+{
+  "n_proofs": 8,
+  "proofs": [
+    {
+      "field": "actor_id",
+      "task": "diffusion_characterization",
+      "is_necessary": true,
+      "proof_type": "constructive",
+      "proof_statement": "THEOREM: Without actor_id, cross-community diffusion paths cannot be reconstructed.\n\nPROOF: Diffusion is defined as the same agent posting similar content in different communities.\nLet D be a dataset with actor_id and D' = \u03c0_{-actor_id}(D) be D without actor_id.\nIn D', each post is an independent observation with no linkage between posts.\nFor any two posts (p_i, p_j) in different communities:\n  P(same_agent(p_i, p_j) | D') = P(same_agent(p_i, p_j)) = 1/|Actors|\nThus, without actor_id, we can only estimate diffusion at population level,\nlosing the ability to trace individual propagation chains. QED.",
+      "counterexample": "Without actor_id: Two posts in r/technology and r/programming cannot be linked to the same person, even if posted by the same agent."
+    },
+    {
+      "field": "actor_id",
+      "task": "coordination_detection",
+      "is_necessary": true,
+      "proof_type": "constructive",
+      "proof_statement": "THEOREM: Without actor_id, coordinated behavior patterns cannot be distinguished from independent agent behavior.\n\nPROOF: Coordination is defined as multiple distinct actors exhibiting synchronized behavior.\nWithout actor_id:\n1. We cannot determine if 10 posts at time T are from 10 actors or 1 actor\n2. A single prolific agent looks identical to 10 coordinated agents\n3. The null hypothesis (independent behavior) cannot be tested\nTherefore actor_id is necessary for coordination detection. QED.",
+      "counterexample": null
+    },
+    {
+      "field": "created_at",
+      "task": "coordination_detection",
+      "is_necessary": true,
+      "proof_type": "information_theoretic",
+      "proof_statement": "THEOREM: Without created_at timestamps, temporal coordination cannot be distinguished from organic growth.\n\nPROOF: Let B = (\u03c3 - \u03bc) / (\u03c3 + \u03bc) be the burstiness coefficient.\nWithout timestamps:\n  - Inter-event times \u03c4_i = t_{i+1} - t_i are undefined\n  - \u03bc = E[\u03c4] and \u03c3 = std(\u03c4) cannot be computed\n  - B is undefined\nTherefore, the core metric for coordination (temporal clustering) cannot be computed without timestamps. QED.",
+      "counterexample": "Without timestamps: A burst of 100 posts in 5 minutes is indistinguishable from 100 posts spread over 5 months."
+    },
+    {
+      "field": "parent_id",
+      "task": "leakage_assessment",
+      "is_necessary": true,
+      "proof_type": "constructive",
+      "proof_statement": "THEOREM: Without parent_id, reply tree structure cannot be reconstructed.\n\nPROOF: The conversation graph G = (V, E) where:\n  V = set of posts\n  E = {(p, q) : q is a reply to p}\nWithout parent_id:\n  - E is empty (no edges can be inferred)\n  - Reply chains cannot be computed\n  - Information flow through conversations is unobservable\nTherefore parent_id is necessary for any analysis requiring conversational causality. QED.",
+      "counterexample": "Without parent_id: A thread with 50 replies appears as 51 independent posts. Cross-community reply chains (leakage risk) cannot be detected."
+    },
+    {
+      "field": "community_id",
+      "task": "diffusion_characterization",
+      "is_necessary": true,
+      "proof_type": "constructive",
+      "proof_statement": "THEOREM: Without community_id, cross-community patterns are unobservable.\n\nPROOF: By definition:\n  - Cross-community diffusion: content spreading from c_1 to c_2\n  - Community bridge actor: agent posting in both c_1 and c_2\nWithout community_id:\n  - c_1 and c_2 are undefined\n  - 'Cross-community' has no meaning\nThis is a definitional necessity. QED.",
+      "counterexample": null
+    },
+    {
+      "field": "score",
+      "task": "engagement_estimation",
+      "is_necessary": true,
+      "proof_type": "empirical",
+      "proof_statement": "THEOREM: Without score (vote counts), engagement cannot be measured.\n\nPROOF: Engagement is defined as E = score + \u03b1\u00b7reply_count.\nWithout score:\n  - E reduces to \u03b1\u00b7reply_count\n  - Loses the primary signal of community approval/disapproval\n  - Cannot distinguish upvoted vs downvoted content\nEmpirically: 0.0% of posts have score data. When available, it is the primary engagement signal. QED.",
+      "counterexample": null
+    },
+    {
+      "field": "content_length",
+      "task": "coordination_detection",
+      "is_necessary": false,
+      "proof_type": "constructive",
+      "proof_statement": "CLAIM: content_length is NOT necessary for coordination detection.\n\nPROOF: Coordination can be detected via:\n  1. Temporal clustering (requires only timestamps)\n  2. Actor co-occurrence (requires only actor_id)\n  3. Content hashing (requires content_hash, not length)\nContent_length is a useful supplementary feature but the task can be performed without it. QED.",
+      "counterexample": null
+    },
+    {
+      "field": "thread_root_id",
+      "task": "leakage_assessment",
+      "is_necessary": false,
+      "proof_type": "constructive",
+      "proof_statement": "CLAIM: thread_root_id is NOT necessary; it can be derived from parent_id.\n\nPROOF: Given parent_id for each post, thread_root_id can be computed:\n  function find_root(post):\n    while post.parent_id exists:\n      post = get_post(post.parent_id)\n    return post.id\nTherefore thread_root_id provides convenience but is not necessary. QED.",
+      "counterexample": null
+    }
+  ],
+  "necessity_matrix": {
+    "actor_id": {
+      "coordination_detection": {
+        "necessary": true,
+        "proof_type": "constructive"
+      },
+      "diffusion_characterization": {
+        "necessary": true,
+        "proof_type": "constructive"
+      },
+      "engagement_estimation": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "leakage_assessment": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      }
+    },
+    "community_id": {
+      "coordination_detection": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "diffusion_characterization": {
+        "necessary": true,
+        "proof_type": "constructive"
+      },
+      "engagement_estimation": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "leakage_assessment": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      }
+    },
+    "content_length": {
+      "coordination_detection": {
+        "necessary": false,
+        "proof_type": "constructive"
+      },
+      "diffusion_characterization": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "engagement_estimation": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "leakage_assessment": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      }
+    },
+    "created_at": {
+      "coordination_detection": {
+        "necessary": true,
+        "proof_type": "information_theoretic"
+      },
+      "diffusion_characterization": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "engagement_estimation": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "leakage_assessment": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      }
+    },
+    "parent_id": {
+      "coordination_detection": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "diffusion_characterization": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "engagement_estimation": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "leakage_assessment": {
+        "necessary": true,
+        "proof_type": "constructive"
+      }
+    },
+    "score": {
+      "coordination_detection": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "diffusion_characterization": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "engagement_estimation": {
+        "necessary": true,
+        "proof_type": "empirical"
+      },
+      "leakage_assessment": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      }
+    },
+    "thread_root_id": {
+      "coordination_detection": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "diffusion_characterization": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "engagement_estimation": {
+        "necessary": null,
+        "proof_type": "not_analyzed"
+      },
+      "leakage_assessment": {
+        "necessary": false,
+        "proof_type": "constructive"
+      }
+    }
+  },
+  "summary": {
+    "necessary_fields": [
+      "actor_id",
+      "community_id",
+      "created_at",
+      "parent_id",
+      "score"
+    ],
+    "non_necessary_fields": [
+      "content_length",
+      "thread_root_id"
+    ],
+    "n_necessary": 5,
+    "n_non_necessary": 2
+  },
+  "key_theorems": {
+    "actor_id_necessity": "actor_id is necessary for diffusion and coordination - without it, posts cannot be linked to agents",
+    "timestamp_necessity": "created_at is necessary for coordination detection - without it, temporal patterns are unobservable",
+    "parent_id_necessity": "parent_id is necessary for conversational analysis - without it, reply structure is lost",
+    "community_id_necessity": "community_id is necessary for cross-community analysis - this is definitionally required"
+  }
+}

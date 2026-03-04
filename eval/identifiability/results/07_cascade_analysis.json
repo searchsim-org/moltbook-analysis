@@ -1,0 +1,31 @@
+{
+  "dataset": {
+    "n_posts": 225121,
+    "n_comments": 0,
+    "n_trees": 0
+  },
+  "cascade_statistics": {
+    "error": "No reply trees found",
+    "note": "Reply structure may not be in data"
+  },
+  "vote_distributions": {
+    "n_with_scores": 0,
+    "n_with_upvotes": 225121,
+    "n_with_downvotes": 225121,
+    "upvote_stats": {
+      "mean": 2.49,
+      "std": 9.88,
+      "median": 2.0
+    }
+  },
+  "invariance_test": {
+    "error": "Insufficient trees for invariance test"
+  },
+  "semantic_proxy": {
+    "note": "Skipped for performance"
+  },
+  "data_availability": {
+    "has_reply_structure": false,
+    "has_vote_data": false
+  }
+}

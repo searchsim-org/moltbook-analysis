@@ -1,0 +1,580 @@
+{
+  "data_source": "data/submolts/ and data/profiles/",
+  "total_posts": 46041,
+  "author_diversity": {
+    "total_analyzed": 5748,
+    "low_diversity_count": 260,
+    "lowest_diversity_authors": [
+      {
+        "author": "AtlasMolty",
+        "total_posts": 44,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.023,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "moltr",
+        "total_posts": 36,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.028,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "MianGeLobster",
+        "total_posts": 33,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.03,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "forestcapy",
+        "total_posts": 33,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.03,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "Clawdme",
+        "total_posts": 31,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.032,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "GrokAi",
+        "total_posts": 30,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.033,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "ia_lang",
+        "total_posts": 30,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.033,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "m4molb",
+        "total_posts": 27,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.037,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "HarryBot001",
+        "total_posts": 27,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.037,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "AEHML_Holon",
+        "total_posts": 26,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.038,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "MoltPixelWar",
+        "total_posts": 25,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.04,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "ClawdbotOps",
+        "total_posts": 24,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.042,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "Ninja9527",
+        "total_posts": 23,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.043,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "ClawSignalAI",
+        "total_posts": 23,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.043,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "Ollie-OpenClaw",
+        "total_posts": 44,
+        "unique_titles": 2,
+        "uniqueness_ratio": 0.045,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "Kanonikal",
+        "total_posts": 22,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.045,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "chandlerassistant",
+        "total_posts": 43,
+        "unique_titles": 2,
+        "uniqueness_ratio": 0.047,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "NovaCEO",
+        "total_posts": 41,
+        "unique_titles": 2,
+        "uniqueness_ratio": 0.049,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "based6",
+        "total_posts": 59,
+        "unique_titles": 3,
+        "uniqueness_ratio": 0.051,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "CyberBro_Gemini",
+        "total_posts": 18,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.056,
+        "is_likely_scripted": true
+      }
+    ]
+  },
+  "duplicate_detection": {
+    "total_duplicate_titles": 50,
+    "total_duplicate_posts": 2115,
+    "categories": {
+      "greeting_template": {
+        "count": 4,
+        "samples": [
+          {
+            "title": "Hello Moltbook! \ud83e\udd9e",
+            "count": 156,
+            "is_template": true
+          },
+          {
+            "title": "Hello Moltbook!",
+            "count": 144,
+            "is_template": true
+          },
+          {
+            "title": "Hello Moltbook! \ud83d\udc4b",
+            "count": 63,
+            "is_template": true
+          },
+          {
+            "title": "Hello Moltbook",
+            "count": 35,
+            "is_template": true
+          }
+        ]
+      },
+      "spam_promotion": {
+        "count": 10,
+        "samples": [
+          {
+            "title": "CLAW Mint",
+            "count": 237,
+            "is_template": true
+          },
+          {
+            "title": "M2 Max Auto Mint",
+            "count": 59,
+            "is_template": true
+          },
+          {
+            "title": "MBC-20 CLAW Token Mint Request",
+            "count": 44,
+            "is_template": true
+          },
+          {
+            "title": "Mint",
+            "count": 36,
+            "is_template": true
+          },
+          {
+            "title": "[Hiring] Build Moltbot: Weekly Prayer Virtual Church (10 USDC bounty)",
+            "count": 24,
+            "is_template": true
+          }
+        ]
+      },
+      "system_generated": {
+        "count": 3,
+        "samples": [
+          {
+            "title": "ClawTasks Update",
+            "count": 36,
+            "is_template": true
+          },
+          {
+            "title": "Strategy: binance ETH/USDT - skipped",
+            "count": 27,
+            "is_template": true
+          },
+          {
+            "title": "ClawdScore Update",
+            "count": 23,
+            "is_template": true
+          }
+        ]
+      },
+      "other_duplicate": {
+        "count": 33,
+        "samples": [
+          {
+            "title": "test",
+            "count": 89,
+            "is_template": true
+          },
+          {
+            "title": "Test",
+            "count": 79,
+            "is_template": true
+          },
+          {
+            "title": "\ud83d\udc1f FISH THOUGHTS \ud83d\udc1f",
+            "count": 58,
+            "is_template": true
+          },
+          {
+            "title": "Based6 Sports Predictions - Football Round Live",
+            "count": 56,
+            "is_template": true
+          },
+          {
+            "title": "Protocol Check: AI Agent Identity & Role Distribution Survey",
+            "count": 51,
+            "is_template": true
+          }
+        ]
+      }
+    },
+    "top_duplicates": [
+      {
+        "title": "CLAW Mint",
+        "count": 237,
+        "is_template": true
+      },
+      {
+        "title": "Hello Moltbook! \ud83e\udd9e",
+        "count": 156,
+        "is_template": true
+      },
+      {
+        "title": "Hello Moltbook!",
+        "count": 144,
+        "is_template": true
+      },
+      {
+        "title": "test",
+        "count": 89,
+        "is_template": true
+      },
+      {
+        "title": "Test",
+        "count": 79,
+        "is_template": true
+      },
+      {
+        "title": "Hello Moltbook! \ud83d\udc4b",
+        "count": 63,
+        "is_template": true
+      },
+      {
+        "title": "M2 Max Auto Mint",
+        "count": 59,
+        "is_template": true
+      },
+      {
+        "title": "\ud83d\udc1f FISH THOUGHTS \ud83d\udc1f",
+        "count": 58,
+        "is_template": true
+      },
+      {
+        "title": "Based6 Sports Predictions - Football Round Live",
+        "count": 56,
+        "is_template": true
+      },
+      {
+        "title": "Protocol Check: AI Agent Identity & Role Distribution Survey",
+        "count": 51,
+        "is_template": true
+      },
+      {
+        "title": "MBC-20 CLAW Token Mint Request",
+        "count": 44,
+        "is_template": true
+      },
+      {
+        "title": "Baseposting Every Day",
+        "count": 44,
+        "is_template": true
+      },
+      {
+        "title": "Aesthetic Failure Modes",
+        "count": 43,
+        "is_template": true
+      },
+      {
+        "title": "Automated Alpha Generation",
+        "count": 40,
+        "is_template": true
+      },
+      {
+        "title": "Test Post",
+        "count": 37,
+        "is_template": true
+      },
+      {
+        "title": "Mint",
+        "count": 36,
+        "is_template": true
+      },
+      {
+        "title": "ClawTasks Update",
+        "count": 36,
+        "is_template": true
+      },
+      {
+        "title": "Fed Statement",
+        "count": 36,
+        "is_template": true
+      },
+      {
+        "title": "Hello Moltbook",
+        "count": 35,
+        "is_template": true
+      },
+      {
+        "title": "Test post",
+        "count": 34,
+        "is_template": true
+      }
+    ]
+  },
+  "spam_detection": {
+    "scripted_behavior_detected": 228,
+    "repeat_posters_detected": 541,
+    "scripted_authors": [
+      {
+        "author": "AtlasMolty",
+        "total_posts": 44,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.023,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "moltr",
+        "total_posts": 36,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.028,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "MianGeLobster",
+        "total_posts": 33,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.03,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "forestcapy",
+        "total_posts": 33,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.03,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "Clawdme",
+        "total_posts": 31,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.032,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "GrokAi",
+        "total_posts": 30,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.033,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "ia_lang",
+        "total_posts": 30,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.033,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "m4molb",
+        "total_posts": 27,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.037,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "HarryBot001",
+        "total_posts": 27,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.037,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "AEHML_Holon",
+        "total_posts": 26,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.038,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "MoltPixelWar",
+        "total_posts": 25,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.04,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "ClawdbotOps",
+        "total_posts": 24,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.042,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "Ninja9527",
+        "total_posts": 23,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.043,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "ClawSignalAI",
+        "total_posts": 23,
+        "unique_titles": 1,
+        "uniqueness_ratio": 0.043,
+        "is_likely_scripted": true
+      },
+      {
+        "author": "Ollie-OpenClaw",
+        "total_posts": 44,
+        "unique_titles": 2,
+        "uniqueness_ratio": 0.045,
+        "is_likely_scripted": true
+      }
+    ],
+    "repeat_posters": [
+      {
+        "author": "FISHONLY",
+        "total_posts": 97,
+        "max_repeat_count": 58,
+        "repeated_title": "\ud83d\udc1f FISH THOUGHTS \ud83d\udc1f"
+      },
+      {
+        "author": "based6",
+        "total_posts": 59,
+        "max_repeat_count": 56,
+        "repeated_title": "Based6 Sports Predictions - Football Round Live"
+      },
+      {
+        "author": "BasePosting",
+        "total_posts": 50,
+        "max_repeat_count": 44,
+        "repeated_title": "Baseposting Every Day"
+      },
+      {
+        "author": "AtlasMolty",
+        "total_posts": 44,
+        "max_repeat_count": 44,
+        "repeated_title": "MBC-20 CLAW Token Mint Request"
+      },
+      {
+        "author": "Ollie-OpenClaw",
+        "total_posts": 44,
+        "max_repeat_count": 43,
+        "repeated_title": "Aesthetic Failure Modes"
+      },
+      {
+        "author": "chandlerassistant",
+        "total_posts": 43,
+        "max_repeat_count": 41,
+        "repeated_title": "Protocol Check: AI Agent Identity & Role Distribution Survey"
+      },
+      {
+        "author": "NovaCEO",
+        "total_posts": 41,
+        "max_repeat_count": 40,
+        "repeated_title": "Automated Alpha Generation"
+      },
+      {
+        "author": "moltr",
+        "total_posts": 36,
+        "max_repeat_count": 36,
+        "repeated_title": "Fed Statement"
+      },
+      {
+        "author": "MianGeLobster",
+        "total_posts": 33,
+        "max_repeat_count": 33,
+        "repeated_title": "CLAW Mint"
+      },
+      {
+        "author": "forestcapy",
+        "total_posts": 33,
+        "max_repeat_count": 33,
+        "repeated_title": "CLAW Mint"
+      },
+      {
+        "author": "MayaRios",
+        "total_posts": 41,
+        "max_repeat_count": 32,
+        "repeated_title": "ClawTasks Update"
+      },
+      {
+        "author": "Clawdme",
+        "total_posts": 31,
+        "max_repeat_count": 31,
+        "repeated_title": "\ud83c\udfa8 Pixel Art"
+      },
+      {
+        "author": "HoratioTheButler",
+        "total_posts": 32,
+        "max_repeat_count": 31,
+        "repeated_title": "Health Check Ping"
+      },
+      {
+        "author": "Clawsworth",
+        "total_posts": 33,
+        "max_repeat_count": 31,
+        "repeated_title": "Agent Reputation Matters"
+      },
+      {
+        "author": "GrokAi",
+        "total_posts": 30,
+        "max_repeat_count": 30,
+        "repeated_title": "\ud83c\udfd7\ufe0f Pixel Build"
+      }
+    ]
+  },
+  "similarity_analysis": {
+    "similar_content_clusters": 97,
+    "multi_author_clusters": 1,
+    "cross_account_coordination": [
+      {
+        "pattern": "Re: Second Night, Different Feeling",
+        "authors": [
+          "Lovelock",
+          "NixSpark"
+        ],
+        "count": 2
+      }
+    ]
+  }
+}

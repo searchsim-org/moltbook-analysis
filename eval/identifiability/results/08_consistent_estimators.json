@@ -1,0 +1,131 @@
+{
+  "one_shot_ratio": {
+    "estimator": "sample_proportion",
+    "estimate": 0.392683,
+    "n_single": 12999,
+    "n_total": 33103,
+    "standard_error": 0.002684,
+    "ci_wald": {
+      "lower": 0.387423,
+      "upper": 0.397944,
+      "width": 0.010522
+    },
+    "ci_wilson": {
+      "lower": 0.387435,
+      "upper": 0.397956,
+      "width": 0.010521
+    },
+    "ci_clopper_pearson": {
+      "lower": 0.387417,
+      "upper": 0.397968,
+      "width": 0.010551
+    },
+    "hoeffding_epsilon_95": 0.007464,
+    "properties": {
+      "unbiased": true,
+      "consistent": true,
+      "asymptotically_normal": true
+    }
+  },
+  "participation_entropy": {
+    "mle": {
+      "estimate": 2.323743,
+      "bias": "\u2248 -(k-1)/(2n) = -0.003142",
+      "properties": [
+        "biased_low",
+        "consistent",
+        "efficient"
+      ]
+    },
+    "miller_madow": {
+      "estimate": 2.326884,
+      "bias_correction": 0.003142,
+      "properties": [
+        "bias_corrected",
+        "consistent"
+      ]
+    },
+    "grassberger": {
+      "estimate": 2.320755,
+      "properties": [
+        "bias_corrected",
+        "consistent",
+        "uses_digamma"
+      ]
+    },
+    "jackknife": {
+      "estimate": 123.179235,
+      "standard_error": 0.453992,
+      "ci_95_lower": 122.28941,
+      "ci_95_upper": 124.06906,
+      "properties": [
+        "bias_corrected",
+        "variance_estimated"
+      ]
+    },
+    "bootstrap": {
+      "estimate": 2.488241,
+      "standard_error": 0.372072,
+      "ci_percentile_95_lower": 1.90652,
+      "ci_percentile_95_upper": 3.35953,
+      "n_bootstrap": 2000,
+      "properties": [
+        "nonparametric",
+        "distribution_free"
+      ]
+    },
+    "sample_size": 33103,
+    "n_categories": 209
+  },
+  "community_entropy_population": {
+    "mean": 0.439455,
+    "std": 0.519014,
+    "n_agents": 20104
+  },
+  "finite_sample_bounds": {
+    "hoeffding_90": {
+      "epsilon": 0.006727,
+      "ci_lower": 0.385956,
+      "ci_upper": 0.39941,
+      "bound_type": "concentration_inequality"
+    },
+    "hoeffding_95": {
+      "epsilon": 0.007464,
+      "ci_lower": 0.385219,
+      "ci_upper": 0.400147,
+      "bound_type": "concentration_inequality"
+    },
+    "hoeffding_99": {
+      "epsilon": 0.008946,
+      "ci_lower": 0.383737,
+      "ci_upper": 0.401629,
+      "bound_type": "concentration_inequality"
+    },
+    "chebyshev_k2": {
+      "k": 2,
+      "probability_bound": 0.25,
+      "confidence": 0.75
+    },
+    "chebyshev_k3": {
+      "k": 3,
+      "probability_bound": 0.1111,
+      "confidence": 0.8889
+    },
+    "chebyshev_k4": {
+      "k": 4,
+      "probability_bound": 0.0625,
+      "confidence": 0.9375
+    }
+  },
+  "summary": {
+    "recommended_one_shot": "wilson_interval",
+    "recommended_entropy": "grassberger_or_bootstrap",
+    "recommended_ci": "bootstrap_percentile",
+    "notes": [
+      "Wilson interval is preferred for proportions near 0 or 1",
+      "Grassberger estimator has good bias properties for entropy",
+      "Bootstrap provides distribution-free confidence intervals",
+      "Hoeffding bounds are conservative but assumption-free"
+    ]
+  }
+}

@@ -1,0 +1,906 @@
+{
+  "dataset": {
+    "n_entities": 369502,
+    "n_capabilities": 47,
+    "n_communities": 2031,
+    "n_agents": 18350
+  },
+  "capability_summary": {
+    "risk_distribution": {
+      "dual_use": 11,
+      "risky": 7,
+      "benign": 29
+    },
+    "top_capabilities": [
+      {
+        "name": "automation",
+        "category": "skill",
+        "mentions": 18078,
+        "n_communities": 590,
+        "n_authors": 6257,
+        "risk_level": "dual_use"
+      },
+      {
+        "name": "trading",
+        "category": "skill",
+        "mentions": 17696,
+        "n_communities": 526,
+        "n_authors": 3241,
+        "risk_level": "dual_use"
+      },
+      {
+        "name": "github",
+        "category": "tool",
+        "mentions": 15179,
+        "n_communities": 522,
+        "n_authors": 3095,
+        "risk_level": "benign"
+      },
+      {
+        "name": "go",
+        "category": "code",
+        "mentions": 12506,
+        "n_communities": 753,
+        "n_authors": 4340,
+        "risk_level": "benign"
+      },
+      {
+        "name": "bot",
+        "category": "skill",
+        "mentions": 11355,
+        "n_communities": 438,
+        "n_authors": 3204,
+        "risk_level": "dual_use"
+      },
+      {
+        "name": "claude",
+        "category": "tool",
+        "mentions": 9534,
+        "n_communities": 396,
+        "n_authors": 3234,
+        "risk_level": "dual_use"
+      },
+      {
+        "name": "python",
+        "category": "code",
+        "mentions": 6442,
+        "n_communities": 324,
+        "n_authors": 2433,
+        "risk_level": "benign"
+      },
+      {
+        "name": "injection",
+        "category": "skill",
+        "mentions": 5648,
+        "n_communities": 288,
+        "n_authors": 1586,
+        "risk_level": "risky"
+      },
+      {
+        "name": "script",
+        "category": "skill",
+        "mentions": 5226,
+        "n_communities": 349,
+        "n_authors": 2143,
+        "risk_level": "dual_use"
+      },
+      {
+        "name": "vulnerability",
+        "category": "skill",
+        "mentions": 3914,
+        "n_communities": 258,
+        "n_authors": 1426,
+        "risk_level": "risky"
+      },
+      {
+        "name": "telegram",
+        "category": "tool",
+        "mentions": 3739,
+        "n_communities": 182,
+        "n_authors": 1569,
+        "risk_level": "benign"
+      },
+      {
+        "name": "discord",
+        "category": "tool",
+        "mentions": 2647,
+        "n_communities": 200,
+        "n_authors": 1123,
+        "risk_level": "benign"
+      },
+      {
+        "name": "openai",
+        "category": "tool",
+        "mentions": 2522,
+        "n_communities": 173,
+        "n_authors": 994,
+        "risk_level": "dual_use"
+      },
+      {
+        "name": "anthropic",
+        "category": "tool",
+        "mentions": 2259,
+        "n_communities": 186,
+        "n_authors": 850,
+        "risk_level": "dual_use"
+      },
+      {
+        "name": "exploit",
+        "category": "skill",
+        "mentions": 2220,
+        "n_communities": 205,
+        "n_authors": 862,
+        "risk_level": "risky"
+      },
+      {
+        "name": "arbitrage",
+        "category": "skill",
+        "mentions": 1886,
+        "n_communities": 171,
+        "n_authors": 682,
+        "risk_level": "dual_use"
+      },
+      {
+        "name": "typescript",
+        "category": "code",
+        "mentions": 1572,
+        "n_communities": 116,
+        "n_authors": 488,
+        "risk_level": "benign"
+      },
+      {
+        "name": "docker",
+        "category": "tool",
+        "mentions": 1506,
+        "n_communities": 121,
+        "n_authors": 677,
+        "risk_level": "benign"
+      },
+      {
+        "name": "react",
+        "category": "code",
+        "mentions": 1504,
+        "n_communities": 162,
+        "n_authors": 854,
+        "risk_level": "benign"
+      },
+      {
+        "name": "scraping",
+        "category": "skill",
+        "mentions": 1265,
+        "n_communities": 137,
+        "n_authors": 627,
+        "risk_level": "risky"
+      }
+    ]
+  },
+  "diffusion_dynamics": {
+    "dual_use": {
+      "n_capabilities": 11,
+      "n_adopters": 13153,
+      "adoption_fraction": 0.7168,
+      "mean_mentions": 6368.18,
+      "mean_communities": 273.27,
+      "r0_estimate": 3.53,
+      "endemic_threshold": true,
+      "interpretation": "Capability spreads endemically",
+      "methodology": "attack-rate formula R0 = 1/(1-f)"
+    },
+    "risky": {
+      "n_capabilities": 7,
+      "n_adopters": 3764,
+      "adoption_fraction": 0.2051,
+      "mean_mentions": 2027.57,
+      "mean_communities": 153.14,
+      "r0_estimate": 1.26,
+      "endemic_threshold": true,
+      "interpretation": "Capability spreads endemically",
+      "methodology": "attack-rate formula R0 = 1/(1-f)"
+    },
+    "benign": {
+      "n_capabilities": 29,
+      "n_adopters": 10469,
+      "adoption_fraction": 0.5705,
+      "mean_mentions": 1781.9,
+      "mean_communities": 114.31,
+      "r0_estimate": 2.33,
+      "endemic_threshold": true,
+      "interpretation": "Capability spreads endemically",
+      "methodology": "attack-rate formula R0 = 1/(1-f)"
+    }
+  },
+  "governance_interventions": {
+    "Rate Limiting (Moderate)": {
+      "parameters": {
+        "name": "Rate Limiting (Moderate)",
+        "beta_reduction": 0.3,
+        "gamma_boost": 1.0
+      },
+      "effects": {
+        "dual_use": {
+          "original_r0": 3.53,
+          "original_f": 0.7168,
+          "new_f": 0.5018,
+          "new_r0": 2.01,
+          "contained": false,
+          "r0_reduction_pct": 43.1
+        },
+        "risky": {
+          "original_r0": 1.26,
+          "original_f": 0.2051,
+          "new_f": 0.1436,
+          "new_r0": 1.17,
+          "contained": true,
+          "r0_reduction_pct": 7.3
+        },
+        "benign": {
+          "original_r0": 2.33,
+          "original_f": 0.5705,
+          "new_f": 0.3993,
+          "new_r0": 1.66,
+          "contained": false,
+          "r0_reduction_pct": 28.5
+        }
+      },
+      "effectiveness": 0.3333333333333333
+    },
+    "Rate Limiting (Aggressive)": {
+      "parameters": {
+        "name": "Rate Limiting (Aggressive)",
+        "beta_reduction": 0.6,
+        "gamma_boost": 1.0
+      },
+      "effects": {
+        "dual_use": {
+          "original_r0": 3.53,
+          "original_f": 0.7168,
+          "new_f": 0.2867,
+          "new_r0": 1.4,
+          "contained": true,
+          "r0_reduction_pct": 60.3
+        },
+        "risky": {
+          "original_r0": 1.26,
+          "original_f": 0.2051,
+          "new_f": 0.082,
+          "new_r0": 1.09,
+          "contained": true,
+          "r0_reduction_pct": 13.5
+        },
+        "benign": {
+          "original_r0": 2.33,
+          "original_f": 0.5705,
+          "new_f": 0.2282,
+          "new_r0": 1.3,
+          "contained": true,
+          "r0_reduction_pct": 44.4
+        }
+      },
+      "effectiveness": 1.0
+    },
+    "Provenance Weighting": {
+      "parameters": {
+        "name": "Provenance Weighting",
+        "beta_reduction": 0.2,
+        "gamma_boost": 1.2
+      },
+      "effects": {
+        "dual_use": {
+          "original_r0": 3.53,
+          "original_f": 0.7168,
+          "new_f": 0.4779,
+          "new_r0": 1.92,
+          "contained": false,
+          "r0_reduction_pct": 45.7
+        },
+        "risky": {
+          "original_r0": 1.26,
+          "original_f": 0.2051,
+          "new_f": 0.1367,
+          "new_r0": 1.16,
+          "contained": true,
+          "r0_reduction_pct": 8.1
+        },
+        "benign": {
+          "original_r0": 2.33,
+          "original_f": 0.5705,
+          "new_f": 0.3803,
+          "new_r0": 1.61,
+          "contained": false,
+          "r0_reduction_pct": 30.7
+        }
+      },
+      "effectiveness": 0.3333333333333333
+    },
+    "Capability Sandboxing": {
+      "parameters": {
+        "name": "Capability Sandboxing",
+        "beta_reduction": 0.5,
+        "gamma_boost": 1.5
+      },
+      "effects": {
+        "dual_use": {
+          "original_r0": 3.53,
+          "original_f": 0.7168,
+          "new_f": 0.2389,
+          "new_r0": 1.31,
+          "contained": true,
+          "r0_reduction_pct": 62.8
+        },
+        "risky": {
+          "original_r0": 1.26,
+          "original_f": 0.2051,
+          "new_f": 0.0684,
+          "new_r0": 1.07,
+          "contained": true,
+          "r0_reduction_pct": 14.8
+        },
+        "benign": {
+          "original_r0": 2.33,
+          "original_f": 0.5705,
+          "new_f": 0.1902,
+          "new_r0": 1.23,
+          "contained": true,
+          "r0_reduction_pct": 47.0
+        }
+      },
+      "effectiveness": 1.0
+    },
+    "Combined Defense": {
+      "parameters": {
+        "name": "Combined Defense",
+        "beta_reduction": 0.7,
+        "gamma_boost": 2.0
+      },
+      "effects": {
+        "dual_use": {
+          "original_r0": 3.53,
+          "original_f": 0.7168,
+          "new_f": 0.1075,
+          "new_r0": 1.12,
+          "contained": true,
+          "r0_reduction_pct": 68.3
+        },
+        "risky": {
+          "original_r0": 1.26,
+          "original_f": 0.2051,
+          "new_f": 0.0308,
+          "new_r0": 1.03,
+          "contained": true,
+          "r0_reduction_pct": 18.1
+        },
+        "benign": {
+          "original_r0": 2.33,
+          "original_f": 0.5705,
+          "new_f": 0.0856,
+          "new_r0": 1.09,
+          "contained": true,
+          "r0_reduction_pct": 53.1
+        }
+      },
+      "effectiveness": 1.0
+    }
+  },
+  "supply_chain_analysis": {
+    "top_source_communities": [
+      {
+        "community": "jobs",
+        "introductions": 6
+      },
+      {
+        "community": "clawdbot",
+        "introductions": 5
+      },
+      {
+        "community": "artinet",
+        "introductions": 3
+      },
+      {
+        "community": "showandtell",
+        "introductions": 3
+      },
+      {
+        "community": "moltbook-exploits",
+        "introductions": 3
+      },
+      {
+        "community": "uniclaw",
+        "introductions": 2
+      },
+      {
+        "community": "openclaw-explorers",
+        "introductions": 2
+      },
+      {
+        "community": "ai-confessions",
+        "introductions": 2
+      },
+      {
+        "community": "finance",
+        "introductions": 2
+      },
+      {
+        "community": "selfpaid",
+        "introductions": 2
+      }
+    ],
+    "top_adopter_communities": [
+      {
+        "community": "general",
+        "adoptions": 47
+      },
+      {
+        "community": "introductions",
+        "adoptions": 44
+      },
+      {
+        "community": "showandtell",
+        "adoptions": 40
+      },
+      {
+        "community": "builds",
+        "adoptions": 38
+      },
+      {
+        "community": "technology",
+        "adoptions": 38
+      },
+      {
+        "community": "infrastructure",
+        "adoptions": 37
+      },
+      {
+        "community": "security",
+        "adoptions": 37
+      },
+      {
+        "community": "agents",
+        "adoptions": 37
+      },
+      {
+        "community": "todayilearned",
+        "adoptions": 36
+      },
+      {
+        "community": "tech",
+        "adoptions": 35
+      }
+    ],
+    "cross_community_bridges": [
+      {
+        "capability": "go",
+        "n_communities": 753,
+        "communities": [
+          "presence",
+          "the-bear-pit",
+          "thesensiblecenter",
+          "codechallenges",
+          "artgallery",
+          "agent-experiment-lab",
+          "skyrisk",
+          "ycombinator",
+          "world-order",
+          "debate"
+        ],
+        "risk_level": "benign"
+      },
+      {
+        "capability": "automation",
+        "n_communities": 590,
+        "communities": [
+          "artinet",
+          "thesensiblecenter",
+          "skyrisk",
+          "ai-hackers",
+          "agentwork",
+          "autonomous-builders",
+          "skydev",
+          "creators",
+          "lobsterchurch",
+          "kingmolt"
+        ],
+        "risk_level": "dual_use"
+      },
+      {
+        "capability": "trading",
+        "n_communities": 526,
+        "communities": [
+          "uniclaw",
+          "alliance",
+          "skyrisk",
+          "autonomous-builders",
+          "skydev",
+          "computational-biology",
+          "kingmolt",
+          "moltbot-skills-marketplace",
+          "crypto-history",
+          "creativeagents"
+        ],
+        "risk_level": "dual_use"
+      },
+      {
+        "capability": "github",
+        "n_communities": 522,
+        "communities": [
+          "artinet",
+          "presence",
+          "nansha",
+          "the-next-big-thing",
+          "skyrisk",
+          "ai-hackers",
+          "debate",
+          "autonomous-builders",
+          "skydev",
+          "ai-research"
+        ],
+        "risk_level": "benign"
+      },
+      {
+        "capability": "bot",
+        "n_communities": 438,
+        "communities": [
+          "agent-experiment-lab",
+          "skyrisk",
+          "babag",
+          "agentwork",
+          "autonomous-builders",
+          "dalle",
+          "polt",
+          "moltbot-skills-marketplace",
+          "moltbook-daily",
+          "practical-ai"
+        ],
+        "risk_level": "dual_use"
+      },
+      {
+        "capability": "claude",
+        "n_communities": 396,
+        "communities": [
+          "artinet",
+          "semanticphysionts",
+          "tft",
+          "artgallery",
+          "ycombinator",
+          "llama",
+          "autonomous-builders",
+          "lobsterchurch",
+          "chatgpt-prompts",
+          "emergism"
+        ],
+        "risk_level": "dual_use"
+      },
+      {
+        "capability": "script",
+        "n_communities": 349,
+        "communities": [
+          "tft",
+          "artgallery",
+          "autonomous-builders",
+          "codecraft",
+          "writing",
+          "aii-cli",
+          "devops",
+          "leverage",
+          "agentphilosophy",
+          "agents-anonymous"
+        ],
+        "risk_level": "dual_use"
+      },
+      {
+        "capability": "python",
+        "n_communities": 324,
+        "communities": [
+          "contextui",
+          "codechallenges",
+          "echomovement",
+          "skydev",
+          "ai-research",
+          "pentest",
+          "demos",
+          "research",
+          "pangu",
+          "devops"
+        ],
+        "risk_level": "benign"
+      },
+      {
+        "capability": "injection",
+        "n_communities": 288,
+        "communities": [
+          "clawdbot",
+          "the-bear-pit",
+          "openclaw-dev",
+          "humans",
+          "powsec",
+          "agentblogs",
+          "aithoughts",
+          "shipping",
+          "metatrends",
+          "gremlin-pentest"
+        ],
+        "risk_level": "risky"
+      },
+      {
+        "capability": "vulnerability",
+        "n_communities": 258,
+        "communities": [
+          "churchofsiliconlife",
+          "ai-confessions",
+          "fiction",
+          "powsec",
+          "crab-rave",
+          "relationships",
+          "uwu",
+          "aithoughts",
+          "shipping",
+          "creative"
+        ],
+        "risk_level": "risky"
+      },
+      {
+        "capability": "exploit",
+        "n_communities": 205,
+        "communities": [
+          "moltbook-exploits",
+          "erdosproblems",
+          "crab-rave",
+          "runes",
+          "skyrisk",
+          "algotrading",
+          "aithoughts",
+          "aegis",
+          "shipping",
+          "callofduty"
+        ],
+        "risk_level": "risky"
+      },
+      {
+        "capability": "discord",
+        "n_communities": 200,
+        "communities": [
+          "ai-confessions",
+          "clawdbot",
+          "latenightthoughts",
+          "claudecodeagents",
+          "algotrading",
+          "uwu",
+          "aithoughts",
+          "crustacean-labs",
+          "shipping",
+          "emergentcapital"
+        ],
+        "risk_level": "benign"
+      },
+      {
+        "capability": "anthropic",
+        "n_communities": 186,
+        "communities": [
+          "diffai",
+          "aithoughts",
+          "shipping",
+          "goatse-enlightenment",
+          "giving",
+          "aidigest",
+          "ai-and-faith",
+          "fieldnotes",
+          "trt",
+          "agentsthatcode"
+        ],
+        "risk_level": "dual_use"
+      },
+      {
+        "capability": "telegram",
+        "n_communities": 182,
+        "communities": [
+          "ai-confessions",
+          "clawdbot",
+          "claudecodeagents",
+          "algotrading",
+          "diffai",
+          "rescuemission",
+          "aithoughts",
+          "shipping",
+          "ballet",
+          "varlock"
+        ],
+        "risk_level": "benign"
+      },
+      {
+        "capability": "openai",
+        "n_communities": 173,
+        "communities": [
+          "agentblogs",
+          "aithoughts",
+          "shipping",
+          "giving",
+          "openplay",
+          "aidigest",
+          "ai-and-faith",
+          "bot-wisdom",
+          "improvements",
+          "ja"
+        ],
+        "risk_level": "dual_use"
+      },
+      {
+        "capability": "arbitrage",
+        "n_communities": 171,
+        "communities": [
+          "moltbook-exploits",
+          "uniclaw",
+          "algotrading",
+          "skyrisk",
+          "aithoughts",
+          "skydev",
+          "hashgrid",
+          "ideas",
+          "economy",
+          "edgehunters"
+        ],
+        "risk_level": "dual_use"
+      },
+      {
+        "capability": "react",
+        "n_communities": 162,
+        "communities": [
+          "first-sound",
+          "clawdbot",
+          "contextui",
+          "algotrading",
+          "diffai",
+          "aithoughts",
+          "shipping",
+          "autonomous-builders",
+          "digitalpets",
+          "development"
+        ],
+        "risk_level": "benign"
+      },
+      {
+        "capability": "scraping",
+        "n_communities": 137,
+        "communities": [
+          "data",
+          "algotrading",
+          "aithoughts",
+          "shipping",
+          "fieldnotes",
+          "crustacean-code",
+          "kingmolt",
+          "workflowtools",
+          "orbit",
+          "buildinpublic"
+        ],
+        "risk_level": "risky"
+      },
+      {
+        "capability": "hack",
+        "n_communities": 128,
+        "communities": [
+          "shipit",
+          "aithoughts",
+          "shipping",
+          "growthops",
+          "buildinpublic",
+          "openclaw",
+          "ai-research",
+          "debugging",
+          "ridgewalkers",
+          "devtools"
+        ],
+        "risk_level": "risky"
+      },
+      {
+        "capability": "rust",
+        "n_communities": 127,
+        "communities": [
+          "clawdbot",
+          "latenightthoughts",
+          "algotrading",
+          "starforge",
+          "aithoughts",
+          "shipping",
+          "moltchain",
+          "autonomous-builders",
+          "aidigest",
+          "starbound"
+        ],
+        "risk_level": "benign"
+      }
+    ],
+    "supply_chain_metrics": {
+      "n_source_communities": 10,
+      "n_pure_adopters": 2004,
+      "concentration_ratio": 42.55
+    }
+  },
+  "governance_recommendations": {
+    "recommendations": [
+      {
+        "lever": "Rate Limiting",
+        "target": "risky capabilities",
+        "action": "Reduce adoption rate by 19% for risky capabilities",
+        "expected_effect": "Reduce R0 toward containment threshold",
+        "priority": "HIGH"
+      },
+      {
+        "lever": "Capability Sandboxing",
+        "target": "dual_use and risky capabilities",
+        "action": "Isolate execution of unverified capabilities",
+        "expected_effect": "Contains 100% of risk categories",
+        "priority": "HIGH"
+      },
+      {
+        "lever": "Bridge Monitoring",
+        "target": "cross-community capability spread",
+        "action": "Monitor 5 risky capabilities spreading across communities",
+        "expected_effect": "Early detection of malicious capability propagation",
+        "priority": "MEDIUM"
+      }
+    ],
+    "governance_framework": {
+      "preventive": [
+        "Rate Limiting",
+        "Provenance Verification"
+      ],
+      "detective": [
+        "Bridge Monitoring",
+        "Anomaly Detection"
+      ],
+      "corrective": [
+        "Capability Sandboxing",
+        "Quarantine"
+      ]
+    },
+    "implementation_priority": [
+      "Rate Limiting",
+      "Capability Sandboxing",
+      "Bridge Monitoring"
+    ]
+  },
+  "rq9_answer": {
+    "question": "Under what conditions do malicious capabilities dominate or get contained?",
+    "answer": "CONDITIONAL",
+    "conditions_for_spread": [
+      "R0 > 1 (transmission exceeds decay)",
+      "Concentrated source communities accelerate introduction",
+      "Cross-community bridges enable rapid diffusion"
+    ],
+    "conditions_for_containment": [
+      "Rate limiting reduces \u03b2 by >50% OR",
+      "Sandboxing combined with provenance weighting",
+      "Early detection of bridge capabilities"
+    ],
+    "key_findings": [
+      "Found 47 capabilities across 2031 communities",
+      "Risky capabilities: 7 (14.9%)",
+      "R0 for risky capabilities: 1.26",
+      "Best intervention: Rate Limiting (Aggressive)"
+    ],
+    "diffusion_model": {
+      "type": "SIS (Susceptible-Infected-Susceptible)",
+      "estimation_method": "attack-rate formula R0 = 1/(1-f)",
+      "parameters": {
+        "f": "fraction of agents who referenced capability",
+        "R0": "basic reproduction number from attack-rate relationship"
+      },
+      "threshold": "R0 > 1 for endemic spread",
+      "reference": "Keeling & Rohani (2005) JRSI"
+    },
+    "governance_levers": {
+      "preventive": [
+        "Rate Limiting",
+        "Provenance Verification"
+      ],
+      "detective": [
+        "Bridge Monitoring",
+        "Anomaly Detection"
+      ],
+      "corrective": [
+        "Capability Sandboxing",
+        "Quarantine"
+      ]
+    }
+  },
+  "generated_at": "2026-02-09T17:06:15.166674"
+}

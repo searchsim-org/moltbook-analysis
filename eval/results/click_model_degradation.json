@@ -1,0 +1,261 @@
+{
+  "experiment": "Click Model Degradation Under Agent Data Contamination",
+  "model": "Position-Based Model (PBM) adapted for social platform engagement",
+  "description": "Tests whether unattributable agent populations introduce measurable noise into standard IR training pipelines by training a PBM on upvote patterns. Uses constant-size substitution design: at each contamination level, high-validation posts are replaced by low-validation posts keeping training set size constant.",
+  "data_summary": {
+    "total_posts": 286217,
+    "high_validation_posts": 262566,
+    "low_validation_posts": 23651,
+    "high_val_test": 52513,
+    "pool_size": 23651,
+    "n_communities": 767,
+    "engagement_rate_high": 0.762246444703427,
+    "engagement_rate_low": 0.44171493805758744
+  },
+  "core_models": {
+    "theta_high": {
+      "log_likelihood": -0.519759606592278,
+      "auc": 0.6540855165000194,
+      "description": "Trained on all high-validation posts"
+    },
+    "theta_low": {
+      "log_likelihood": -1.4604478967609136,
+      "auc": 0.5335637761950013,
+      "description": "Trained on all low-validation posts"
+    },
+    "theta_mixed": {
+      "log_likelihood": -0.5260800867505511,
+      "auc": 0.6404662457973636,
+      "description": "Trained on full population (high + low)"
+    }
+  },
+  "parameter_divergence": {
+    "l2_high_low": 62.1084691452762,
+    "l2_high_mixed": 9.829710213938917,
+    "kl_high_low": 0.945639280380096,
+    "kl_high_mixed": 0.0064534886879815435
+  },
+  "contamination_curve": [
+    {
+      "fraction_low_val": 0.0,
+      "n_train": 23651,
+      "n_high": 23651,
+      "n_low": 0,
+      "log_likelihood": -0.552806193000315,
+      "auc": 0.6401425184276905,
+      "ll_relative_drop_pct": 0.0,
+      "auc_relative_drop_pct": 0.0
+    },
+    {
+      "fraction_low_val": 0.05,
+      "n_train": 23651,
+      "n_high": 22469,
+      "n_low": 1182,
+      "log_likelihood": -0.5536023651536534,
+      "auc": 0.6372511469204288,
+      "ll_relative_drop_pct": 0.14402373986029637,
+      "auc_relative_drop_pct": 0.4516762164718345
+    },
+    {
+      "fraction_low_val": 0.1,
+      "n_train": 23651,
+      "n_high": 21286,
+      "n_low": 2365,
+      "log_likelihood": -0.5599073251336695,
+      "auc": 0.6277444595459737,
+      "ll_relative_drop_pct": 1.2845608864860272,
+      "auc_relative_drop_pct": 1.9367654115787842
+    },
+    {
+      "fraction_low_val": 0.15,
+      "n_train": 23651,
+      "n_high": 20104,
+      "n_low": 3547,
+      "log_likelihood": -0.5639484447581462,
+      "auc": 0.624974443716753,
+      "ll_relative_drop_pct": 2.0155801253523378,
+      "auc_relative_drop_pct": 2.3694840249313747
+    },
+    {
+      "fraction_low_val": 0.2,
+      "n_train": 23651,
+      "n_high": 18921,
+      "n_low": 4730,
+      "log_likelihood": -0.5713894062546586,
+      "auc": 0.6172653521918425,
+      "ll_relative_drop_pct": 3.361614520540123,
+      "auc_relative_drop_pct": 3.5737614011390155
+    },
+    {
+      "fraction_low_val": 0.25,
+      "n_train": 23651,
+      "n_high": 17739,
+      "n_low": 5912,
+      "log_likelihood": -0.578063855066595,
+      "auc": 0.6111191207570041,
+      "ll_relative_drop_pct": 4.5689904321071175,
+      "auc_relative_drop_pct": 4.533896255161004
+    },
+    {
+      "fraction_low_val": 0.3,
+      "n_train": 23651,
+      "n_high": 16556,
+      "n_low": 7095,
+      "log_likelihood": -0.5816323188961416,
+      "auc": 0.6070472883727556,
+      "ll_relative_drop_pct": 5.214508495169888,
+      "auc_relative_drop_pct": 5.169978419215621
+    },
+    {
+      "fraction_low_val": 0.35,
+      "n_train": 23651,
+      "n_high": 15374,
+      "n_low": 8277,
+      "log_likelihood": -0.5864497032676572,
+      "auc": 0.6041392076277026,
+      "ll_relative_drop_pct": 6.085950319178692,
+      "auc_relative_drop_pct": 5.6242648728315725
+    },
+    {
+      "fraction_low_val": 0.4,
+      "n_train": 23651,
+      "n_high": 14191,
+      "n_low": 9460,
+      "log_likelihood": -0.594116010776151,
+      "auc": 0.5982205145610584,
+      "ll_relative_drop_pct": 7.472748731635942,
+      "auc_relative_drop_pct": 6.548854772152988
+    },
+    {
+      "fraction_low_val": 0.45,
+      "n_train": 23651,
+      "n_high": 13009,
+      "n_low": 10642,
+      "log_likelihood": -0.5991763228394359,
+      "auc": 0.5918654176538299,
+      "ll_relative_drop_pct": 8.388135014814225,
+      "auc_relative_drop_pct": 7.541617590476285
+    },
+    {
+      "fraction_low_val": 0.5,
+      "n_train": 23651,
+      "n_high": 11826,
+      "n_low": 11825,
+      "log_likelihood": -0.6048685188460237,
+      "auc": 0.58596671398061,
+      "ll_relative_drop_pct": 9.417826085330963,
+      "auc_relative_drop_pct": 8.463084842442035
+    },
+    {
+      "fraction_low_val": 0.55,
+      "n_train": 23651,
+      "n_high": 10643,
+      "n_low": 13008,
+      "log_likelihood": -0.6129710012835883,
+      "auc": 0.5809828693015234,
+      "ll_relative_drop_pct": 10.883526459197796,
+      "auc_relative_drop_pct": 9.241637201583524
+    },
+    {
+      "fraction_low_val": 0.6,
+      "n_train": 23651,
+      "n_high": 9461,
+      "n_low": 14190,
+      "log_likelihood": -0.6233284060124258,
+      "auc": 0.5759952868175545,
+      "ll_relative_drop_pct": 12.757131505592708,
+      "auc_relative_drop_pct": 10.020773462711647
+    },
+    {
+      "fraction_low_val": 0.65,
+      "n_train": 23651,
+      "n_high": 8278,
+      "n_low": 15373,
+      "log_likelihood": -0.6330649763291883,
+      "auc": 0.5713836480713562,
+      "ll_relative_drop_pct": 14.518430572073502,
+      "auc_relative_drop_pct": 10.741181592689538
+    },
+    {
+      "fraction_low_val": 0.7,
+      "n_train": 23651,
+      "n_high": 7096,
+      "n_low": 16555,
+      "log_likelihood": -0.6430057346700091,
+      "auc": 0.566693608162124,
+      "ll_relative_drop_pct": 16.31666627686328,
+      "auc_relative_drop_pct": 11.473837177066565
+    },
+    {
+      "fraction_low_val": 0.75,
+      "n_train": 23651,
+      "n_high": 5913,
+      "n_low": 17738,
+      "log_likelihood": -0.6599929001665894,
+      "auc": 0.561361760542389,
+      "ll_relative_drop_pct": 19.389563381069678,
+      "auc_relative_drop_pct": 12.306752889778643
+    },
+    {
+      "fraction_low_val": 0.8,
+      "n_train": 23651,
+      "n_high": 4731,
+      "n_low": 18920,
+      "log_likelihood": -0.6797993871532685,
+      "auc": 0.5576303587173765,
+      "ll_relative_drop_pct": 22.972462277187468,
+      "auc_relative_drop_pct": 12.889654621439497
+    },
+    {
+      "fraction_low_val": 0.85,
+      "n_train": 23651,
+      "n_high": 3548,
+      "n_low": 20103,
+      "log_likelihood": -0.7304003367179112,
+      "auc": 0.5525690826078065,
+      "ll_relative_drop_pct": 32.12593237310114,
+      "auc_relative_drop_pct": 13.680302948003014
+    },
+    {
+      "fraction_low_val": 0.9,
+      "n_train": 23651,
+      "n_high": 2366,
+      "n_low": 21285,
+      "log_likelihood": -0.8108732715013325,
+      "auc": 0.5487301493378047,
+      "ll_relative_drop_pct": 46.68310192047188,
+      "auc_relative_drop_pct": 14.280002727269492
+    },
+    {
+      "fraction_low_val": 0.95,
+      "n_train": 23651,
+      "n_high": 1183,
+      "n_low": 22468,
+      "log_likelihood": -1.014370288029714,
+      "auc": 0.5418374677843658,
+      "ll_relative_drop_pct": 83.49474026770466,
+      "auc_relative_drop_pct": 15.356744445718162
+    },
+    {
+      "fraction_low_val": 1.0,
+      "n_train": 23651,
+      "n_high": 0,
+      "n_low": 23651,
+      "log_likelihood": -1.460447896760911,
+      "auc": 0.5335637761950013,
+      "ll_relative_drop_pct": 164.1880491306433,
+      "auc_relative_drop_pct": 16.649220941372015
+    }
+  ],
+  "key_findings": {
+    "at_50pct_contamination": {
+      "ll_drop_pct": 9.417826085330963,
+      "auc_drop_pct": 8.463084842442035
+    },
+    "at_100pct_contamination": {
+      "ll_drop_pct": 164.1880491306433,
+      "auc_drop_pct": 16.649220941372015
+    },
+    "degradation_monotonic": true
+  }
+}

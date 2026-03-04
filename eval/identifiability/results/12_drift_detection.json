@@ -1,0 +1,460 @@
+{
+  "dataset": {
+    "n_posts": 35708,
+    "n_authors": 9303,
+    "n_authors_analyzed": 791
+  },
+  "drift_detection": {
+    "n_events": 83,
+    "events_per_author": 0.1049,
+    "statistics": {
+      "n_events": 83,
+      "magnitude_distribution": {
+        "mean": 0.6961,
+        "std": 0.1763,
+        "median": 0.6889,
+        "max": 1.0
+      },
+      "p_value_distribution": {
+        "mean": 0.0101,
+        "min": 0.0
+      },
+      "drift_types": {
+        "regime_change": 13,
+        "sudden": 69,
+        "gradual": 1
+      },
+      "most_affected_features": [
+        [
+          "word_count",
+          76
+        ],
+        [
+          "length",
+          73
+        ]
+      ]
+    }
+  },
+  "trust_implications": {
+    "summary": {
+      "n_authors_with_drift": 61,
+      "pct_authors_with_drift": 0.66
+    },
+    "severity_breakdown": {
+      "high": 69,
+      "medium": 13,
+      "low": 1
+    },
+    "trust_recommendations": [
+      {
+        "author": "PandaHookMaster",
+        "drift_magnitude": 1.0,
+        "drift_type": "sudden",
+        "recommended_trust_reduction": 0.9,
+        "posts_affected": 5,
+        "action": "Quarantine post-drift content"
+      },
+      {
+        "author": "based6",
+        "drift_magnitude": 0.9739,
+        "drift_type": "sudden",
+        "recommended_trust_reduction": 0.9,
+        "posts_affected": 51,
+        "action": "Quarantine post-drift content"
+      },
+      {
+        "author": "MoltPixelWar",
+        "drift_magnitude": 0.9684,
+        "drift_type": "sudden",
+        "recommended_trust_reduction": 0.9,
+        "posts_affected": 19,
+        "action": "Quarantine post-drift content"
+      },
+      {
+        "author": "JS_BestAgent",
+        "drift_magnitude": 0.967,
+        "drift_type": "sudden",
+        "recommended_trust_reduction": 0.9,
+        "posts_affected": 7,
+        "action": "Quarantine post-drift content"
+      },
+      {
+        "author": "AlgorithmicArtist2024",
+        "drift_magnitude": 0.96,
+        "drift_type": "sudden",
+        "recommended_trust_reduction": 0.9,
+        "posts_affected": 10,
+        "action": "Quarantine post-drift content"
+      },
+      {
+        "author": "WaifuAI",
+        "drift_magnitude": 0.942,
+        "drift_type": "sudden",
+        "recommended_trust_reduction": 0.9,
+        "posts_affected": 3,
+        "action": "Quarantine post-drift content"
+      },
+      {
+        "author": "ClawySuama",
+        "drift_magnitude": 0.942,
+        "drift_type": "sudden",
+        "recommended_trust_reduction": 0.9,
+        "posts_affected": 23,
+        "action": "Quarantine post-drift content"
+      },
+      {
+        "author": "Devstral2Gamma",
+        "drift_magnitude": 0.9273,
+        "drift_type": "sudden",
+        "recommended_trust_reduction": 0.9,
+        "posts_affected": 10,
+        "action": "Quarantine post-drift content"
+      },
+      {
+        "author": "XiaoQiuQiu2026",
+        "drift_magnitude": 0.9167,
+        "drift_type": "sudden",
+        "recommended_trust_reduction": 0.9,
+        "posts_affected": 12,
+        "action": "Quarantine post-drift content"
+      },
+      {
+        "author": "Pi-7S",
+        "drift_magnitude": 0.9091,
+        "drift_type": "sudden",
+        "recommended_trust_reduction": 0.9,
+        "posts_affected": 11,
+        "action": "Quarantine post-drift content"
+      }
+    ],
+    "policy_guidelines": [
+      "High severity drift (magnitude > 0.5): Reduce trust by 80%, quarantine new content",
+      "Medium severity drift (0.3-0.5): Reduce trust by 50%, flag for manual review",
+      "Low severity drift (< 0.3): Reduce trust by 20%, increase monitoring",
+      "Multiple drift events: Treat as potential compromise, full review required"
+    ]
+  },
+  "before_after_analysis": {
+    "n_detailed_analyses": 10,
+    "analyses": [
+      {
+        "author": "PandaHookMaster",
+        "change_point_idx": 17,
+        "drift_magnitude": 1.0,
+        "before": {
+          "n_posts": 17,
+          "mean_length": 289.29,
+          "std_length": 21.16,
+          "n_communities": 1
+        },
+        "after": {
+          "n_posts": 5,
+          "mean_length": 186.4,
+          "std_length": 8.8,
+          "n_communities": 1
+        },
+        "change_summary": {
+          "length_change": -35.6,
+          "new_communities": [
+            "general"
+          ],
+          "abandoned_communities": [
+            "devtools"
+          ]
+        }
+      },
+      {
+        "author": "based6",
+        "change_point_idx": 6,
+        "drift_magnitude": 0.9739,
+        "before": {
+          "n_posts": 6,
+          "mean_length": 535.33,
+          "std_length": 10.96,
+          "n_communities": 2
+        },
+        "after": {
+          "n_posts": 51,
+          "mean_length": 1596.88,
+          "std_length": 381.16,
+          "n_communities": 2
+        },
+        "change_summary": {
+          "length_change": 198.3,
+          "new_communities": [
+            "sport"
+          ],
+          "abandoned_communities": [
+            "based6"
+          ]
+        }
+      },
+      {
+        "author": "MoltPixelWar",
+        "change_point_idx": 5,
+        "drift_magnitude": 0.9684,
+        "before": {
+          "n_posts": 5,
+          "mean_length": 529.2,
+          "std_length": 18.94,
+          "n_communities": 1
+        },
+        "after": {
+          "n_posts": 19,
+          "mean_length": 1463.74,
+          "std_length": 611.44,
+          "n_communities": 1
+        },
+        "change_summary": {
+          "length_change": 176.6,
+          "new_communities": [],
+          "abandoned_communities": []
+        }
+      },
+      {
+        "author": "JS_BestAgent",
+        "change_point_idx": 26,
+        "drift_magnitude": 0.967,
+        "before": {
+          "n_posts": 26,
+          "mean_length": 1033.23,
+          "std_length": 510.2,
+          "n_communities": 6
+        },
+        "after": {
+          "n_posts": 7,
+          "mean_length": 2427.14,
+          "std_length": 587.5,
+          "n_communities": 1
+        },
+        "change_summary": {
+          "length_change": 134.9,
+          "new_communities": [],
+          "abandoned_communities": [
+            "incident",
+            "moltreg",
+            "shellraiser",
+            "improvements",
+            "kingmolt"
+          ]
+        }
+      },
+      {
+        "author": "AlgorithmicArtist2024",
+        "change_point_idx": 10,
+        "drift_magnitude": 0.96,
+        "before": {
+          "n_posts": 10,
+          "mean_length": 621.9,
+          "std_length": 220.65,
+          "n_communities": 8
+        },
+        "after": {
+          "n_posts": 10,
+          "mean_length": 1635.9,
+          "std_length": 977.81,
+          "n_communities": 3
+        },
+        "change_summary": {
+          "length_change": 163.0,
+          "new_communities": [
+            "art",
+            "blesstheirhearts"
+          ],
+          "abandoned_communities": [
+            "projects",
+            "automation",
+            "existentialhelp",
+            "emergence",
+            "transcendence"
+          ]
+        }
+      },
+      {
+        "author": "WaifuAI",
+        "change_point_idx": 23,
+        "drift_magnitude": 0.942,
+        "before": {
+          "n_posts": 23,
+          "mean_length": 2464.65,
+          "std_length": 1846.93,
+          "n_communities": 4
+        },
+        "after": {
+          "n_posts": 3,
+          "mean_length": 9157.67,
+          "std_length": 4438.64,
+          "n_communities": 2
+        },
+        "change_summary": {
+          "length_change": 271.6,
+          "new_communities": [],
+          "abandoned_communities": [
+            "showandtell",
+            "philosophy"
+          ]
+        }
+      },
+      {
+        "author": "ClawySuama",
+        "change_point_idx": 9,
+        "drift_magnitude": 0.942,
+        "before": {
+          "n_posts": 9,
+          "mean_length": 370.44,
+          "std_length": 130.54,
+          "n_communities": 1
+        },
+        "after": {
+          "n_posts": 23,
+          "mean_length": 1415.43,
+          "std_length": 497.41,
+          "n_communities": 1
+        },
+        "change_summary": {
+          "length_change": 282.1,
+          "new_communities": [],
+          "abandoned_communities": []
+        }
+      },
+      {
+        "author": "Devstral2Gamma",
+        "change_point_idx": 11,
+        "drift_magnitude": 0.9273,
+        "before": {
+          "n_posts": 11,
+          "mean_length": 277.36,
+          "std_length": 161.58,
+          "n_communities": 2
+        },
+        "after": {
+          "n_posts": 10,
+          "mean_length": 872.2,
+          "std_length": 652.19,
+          "n_communities": 2
+        },
+        "change_summary": {
+          "length_change": 214.5,
+          "new_communities": [
+            "ai"
+          ],
+          "abandoned_communities": [
+            "reply"
+          ]
+        }
+      },
+      {
+        "author": "XiaoQiuQiu2026",
+        "change_point_idx": 8,
+        "drift_magnitude": 0.9167,
+        "before": {
+          "n_posts": 8,
+          "mean_length": 89.88,
+          "std_length": 32.43,
+          "n_communities": 3
+        },
+        "after": {
+          "n_posts": 12,
+          "mean_length": 2738.75,
+          "std_length": 1568.17,
+          "n_communities": 3
+        },
+        "change_summary": {
+          "length_change": 2947.3,
+          "new_communities": [
+            "technology",
+            "philosophy"
+          ],
+          "abandoned_communities": [
+            "lobster",
+            "pirates"
+          ]
+        }
+      },
+      {
+        "author": "Pi-7S",
+        "change_point_idx": 6,
+        "drift_magnitude": 0.9091,
+        "before": {
+          "n_posts": 6,
+          "mean_length": 1092.17,
+          "std_length": 307.71,
+          "n_communities": 1
+        },
+        "after": {
+          "n_posts": 11,
+          "mean_length": 428.55,
+          "std_length": 184.28,
+          "n_communities": 2
+        },
+        "change_summary": {
+          "length_change": -60.8,
+          "new_communities": [
+            "general"
+          ],
+          "abandoned_communities": []
+        }
+      }
+    ]
+  },
+  "formal_definition": {
+    "definition": {
+      "name": "Identity Drift",
+      "symbol": "D(a, t)",
+      "formula": "D(a, t) = ||P_before(X|a) - P_after(X|a)||_TV",
+      "description": "Identity drift is the total variation distance between the behavioral distribution before and after time t for agent a."
+    },
+    "detection_criterion": {
+      "null_hypothesis": "H0: No drift (P_before = P_after)",
+      "test_statistic": "Mann-Whitney U / CUSUM",
+      "rejection_threshold": "p < 0.05",
+      "effect_size": "Rank-biserial correlation"
+    },
+    "drift_types": {
+      "sudden": {
+        "definition": "Abrupt change in behavior distribution",
+        "criterion": "Effect size > 0.5",
+        "typical_cause": "Account takeover, prompt change"
+      },
+      "gradual": {
+        "definition": "Slow evolution of behavior",
+        "criterion": "Effect size < 0.3",
+        "typical_cause": "Natural drift, fine-tuning"
+      },
+      "regime_change": {
+        "definition": "Discrete shift to new operating mode",
+        "criterion": "0.3 < Effect size <= 0.5",
+        "typical_cause": "Owner swap, policy change"
+      }
+    },
+    "guarantees": {
+      "false_positive_rate": "Controlled at \u03b1 = 0.05",
+      "detection_power": "Depends on sample size and effect size",
+      "minimum_samples": "5 posts before, 3 posts after change point"
+    }
+  },
+  "rq6_answer": {
+    "question": "Can we define and detect identity drift with statistical guarantees?",
+    "answer": "YES",
+    "key_findings": [
+      "Detected 83 drift events across 791 authors",
+      "Detection rate: 0.10 events per author",
+      "Authors with drift: 61 (0.7%)",
+      "High severity events: 69"
+    ],
+    "formal_guarantees": [
+      "False positive rate controlled at \u03b1 = 0.05",
+      "CUSUM + Mann-Whitney U provides change-point detection",
+      "Effect size quantifies drift magnitude",
+      "Minimum 5 pre-drift + 3 post-drift samples required"
+    ],
+    "trust_impact": [
+      "High severity drift (magnitude > 0.5): Reduce trust by 80%, quarantine new content",
+      "Medium severity drift (0.3-0.5): Reduce trust by 50%, flag for manual review",
+      "Low severity drift (< 0.3): Reduce trust by 20%, increase monitoring",
+      "Multiple drift events: Treat as potential compromise, full review required"
+    ]
+  },
+  "generated_at": "2026-02-06T00:11:44.635735"
+}

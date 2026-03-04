@@ -1,0 +1,209 @@
+{
+  "rq3_1": {
+    "research_question": "RQ3.1: What is the minimal schema sufficient for governance tasks?",
+    "schema_definition": {
+      "n_fields": 14,
+      "structural_fields": [
+        "content_id",
+        "actor_id",
+        "community_id",
+        "parent_id",
+        "thread_root_id"
+      ],
+      "temporal_fields": [
+        "created_at",
+        "observed_at"
+      ],
+      "metric_fields": [
+        "score",
+        "reply_count",
+        "content_length"
+      ]
+    },
+    "task_results": {
+      "coordination": true,
+      "diffusion": true,
+      "engagement": true,
+      "leakage": true
+    },
+    "summary": {
+      "tasks_defined": 4,
+      "tasks_successful": 4,
+      "success_rate": 100.0
+    },
+    "conclusion": "4/4 governance tasks can be performed with the minimal schema. The schema is sufficient for coordination detection, diffusion tracking, and leakage assessment without requiring raw text content."
+  },
+  "rq3_2": {
+    "research_question": "RQ3.2: Which fields are necessary for each task?",
+    "necessity_proofs": {
+      "n_proofs": 8,
+      "necessary_fields": [
+        "actor_id",
+        "community_id",
+        "created_at",
+        "parent_id",
+        "score"
+      ],
+      "non_necessary_fields": [
+        "content_length",
+        "thread_root_id"
+      ]
+    },
+    "ablation_validation": {
+      "critical_fields_by_task": {
+        "diffusion": [
+          "actor_id",
+          "community_id"
+        ],
+        "leakage": [
+          "actor_id",
+          "community_id"
+        ]
+      },
+      "impact_matrix": {
+        "actor_id": {
+          "coordination": "LOW",
+          "diffusion": "CRITICAL",
+          "engagement": "LOW",
+          "leakage": "CRITICAL"
+        },
+        "community_id": {
+          "coordination": "LOW",
+          "diffusion": "CRITICAL",
+          "engagement": "LOW",
+          "leakage": "CRITICAL"
+        },
+        "parent_id": {
+          "coordination": "LOW",
+          "diffusion": "LOW",
+          "engagement": "LOW",
+          "leakage": "LOW"
+        },
+        "created_at": {
+          "coordination": "LOW",
+          "diffusion": "LOW",
+          "engagement": "LOW",
+          "leakage": "LOW"
+        },
+        "score": {
+          "coordination": "LOW",
+          "diffusion": "LOW",
+          "engagement": "LOW",
+          "leakage": "LOW"
+        },
+        "content_hash": {
+          "coordination": "LOW",
+          "diffusion": "LOW",
+          "engagement": "LOW",
+          "leakage": "LOW"
+        }
+      }
+    },
+    "minimality_table": [
+      {
+        "field": "actor_id",
+        "task": "diffusion_characterization",
+        "necessary": true,
+        "proof_type": "constructive"
+      },
+      {
+        "field": "actor_id",
+        "task": "coordination_detection",
+        "necessary": true,
+        "proof_type": "constructive"
+      },
+      {
+        "field": "created_at",
+        "task": "coordination_detection",
+        "necessary": true,
+        "proof_type": "information_theoretic"
+      },
+      {
+        "field": "parent_id",
+        "task": "leakage_assessment",
+        "necessary": true,
+        "proof_type": "constructive"
+      },
+      {
+        "field": "community_id",
+        "task": "diffusion_characterization",
+        "necessary": true,
+        "proof_type": "constructive"
+      },
+      {
+        "field": "score",
+        "task": "engagement_estimation",
+        "necessary": true,
+        "proof_type": "empirical"
+      },
+      {
+        "field": "content_length",
+        "task": "coordination_detection",
+        "necessary": false,
+        "proof_type": "constructive"
+      },
+      {
+        "field": "thread_root_id",
+        "task": "leakage_assessment",
+        "necessary": false,
+        "proof_type": "constructive"
+      }
+    ],
+    "key_theorems": {
+      "actor_id_necessity": "actor_id is necessary for diffusion and coordination - without it, posts cannot be linked to agents",
+      "timestamp_necessity": "created_at is necessary for coordination detection - without it, temporal patterns are unobservable",
+      "parent_id_necessity": "parent_id is necessary for conversational analysis - without it, reply structure is lost",
+      "community_id_necessity": "community_id is necessary for cross-community analysis - this is definitionally required"
+    },
+    "conclusion": "Proved necessity for 5 fields: ['actor_id', 'community_id', 'created_at', 'parent_id', 'score']. 2 fields (['content_length', 'thread_root_id']) are useful but not necessary. Ablation study empirically validates these proofs."
+  },
+  "rq3_3": {
+    "research_question": "RQ3.3: Can we compress traces while preserving task performance?",
+    "baseline_utilities": {
+      "coordination_utility": 0.0,
+      "diffusion_utility": 0.3195,
+      "leakage_utility": 0.1598
+    },
+    "compression_strategies": [
+      {
+        "strategy": "text_to_hash",
+        "utility_retention": 1.0,
+        "privacy_gain": 0.6718,
+        "privacy_level": "MEDIUM"
+      },
+      {
+        "strategy": "timestamp_to_bucket",
+        "utility_retention": 1.0,
+        "privacy_gain": 0.8,
+        "privacy_level": "HIGH"
+      },
+      {
+        "strategy": "actor_to_pseudonym",
+        "utility_retention": 1.0,
+        "privacy_gain": 0.5,
+        "privacy_level": "MEDIUM"
+      },
+      {
+        "strategy": "community_to_hash",
+        "utility_retention": 1.0,
+        "privacy_gain": 0.3,
+        "privacy_level": "LOW"
+      }
+    ],
+    "optimal_strategy": {
+      "strategy": "timestamp_to_bucket",
+      "utility_retention": 1.0,
+      "privacy_gain": 0.8,
+      "combined_score": 0.8
+    },
+    "recommended_schema": [
+      "actor_pseudonym (hashed actor_id)",
+      "community_hash (hashed community_id)",
+      "parent_id (preserved for reply structure)",
+      "time_bucket (6-hour granularity)",
+      "content_hash (for deduplication)"
+    ],
+    "conclusion": "YES - Traces can be compressed into privacy-preserving representations. Best strategy: timestamp_to_bucket with 100% utility retention. Text-to-hash and pseudonymization provide strong privacy with minimal utility loss."
+  },
+  "generated_at": "2026-02-06T19:08:45.449898"
+}

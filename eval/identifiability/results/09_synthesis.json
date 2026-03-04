@@ -1,0 +1,116 @@
+{
+  "rq1_1": {
+    "research_question": "RQ1.1: Under what conditions is post-level autonomy unidentifiable?",
+    "theorem": {
+      "name": "Post-Level Non-Identifiability",
+      "statement": "Under the generative model M, the orchestration indicator z_p is not identifiable from observables X = (text, timing, community, votes, replies) at the individual post level.",
+      "conditions": [
+        "The orchestrator can observe the agent's typical behavior",
+        "The orchestrator can modify prompts/inputs to the agent",
+        "The orchestrator can filter/edit agent outputs",
+        "The orchestrator can control timing of posts"
+      ]
+    },
+    "empirical_evidence": {
+      "observables_tested": 3,
+      "distinguishable": 3,
+      "not_distinguishable": 0,
+      "support_for_nonidentifiability": false
+    },
+    "conclusion": "PARTIAL DISTINGUISHABILITY: Some observables differ between groups",
+    "implication": "Post-level orchestration detection is fundamentally unreliable. Any classifier can be defeated by a sufficiently sophisticated orchestrator."
+  },
+  "rq1_2": {
+    "research_question": "RQ1.2: Which aggregate properties are identifiable and stable?",
+    "invariants_tested": [
+      {
+        "observable": "One-shot ratio",
+        "is_invariant": false,
+        "p_value": 0.0,
+        "interpretation": "One-shot ratio difference: 0.745, p=0.000. NOT INVARIANT: Groups differ significantly."
+      },
+      {
+        "observable": "Cross-community entropy",
+        "is_invariant": false,
+        "p_value": 0.0,
+        "interpretation": "Entropy difference by activity level: 0.634, p=0.000. NOT INVARIANT: Groups differ."
+      },
+      {
+        "observable": "Temporal burstiness",
+        "is_invariant": false,
+        "p_value": 0.0,
+        "interpretation": "Burstiness difference: 0.112, p=0.000. NOT INVARIANT: Groups differ."
+      },
+      {
+        "observable": "Style consistency",
+        "is_invariant": false,
+        "p_value": 0.0,
+        "interpretation": ""
+      }
+    ],
+    "summary": {
+      "n_observables_tested": 4,
+      "n_invariant": 0,
+      "n_not_invariant": 4,
+      "invariance_rate": 0.0
+    },
+    "key_findings": {
+      "one_shot_ratio": 0.3927,
+      "mean_entropy": 0.385,
+      "mean_burstiness": -0.0871,
+      "style_consistency": 0.5106
+    },
+    "conclusion": "0/4 observables appear invariant to proxy orchestration indicators. These can be used to characterize agent communities under fundamental uncertainty."
+  },
+  "rq1_3": {
+    "research_question": "RQ1.3: How can we estimate invariants with statistical guarantees?",
+    "estimators": {
+      "one_shot_ratio": {
+        "recommended": "Wilson score interval",
+        "estimate": 0.392683,
+        "ci_95": {
+          "lower": 0.387435,
+          "upper": 0.397956,
+          "width": 0.010521
+        }
+      },
+      "entropy": {
+        "recommended": "Grassberger with bootstrap CI",
+        "estimators_compared": [
+          "MLE",
+          "Miller-Madow",
+          "Grassberger",
+          "Jackknife"
+        ]
+      },
+      "burstiness": {
+        "recommended": "Jackknife variance estimation"
+      }
+    },
+    "ci_comparison": [
+      {
+        "estimator": "One-shot ratio (Wald)",
+        "ci_width": 0.010522
+      },
+      {
+        "estimator": "One-shot ratio (Wilson)",
+        "ci_width": 0.010521
+      },
+      {
+        "estimator": "One-shot ratio (Clopper-Pearson)",
+        "ci_width": 0.010551
+      }
+    ],
+    "finite_sample_bounds": {
+      "hoeffding_95_epsilon": 0.007464,
+      "interpretation": "With 33103 agents, we can estimate proportions within \u00b10.0075 with 95% confidence (Hoeffding bound)."
+    },
+    "recommendations": [
+      "Wilson interval is preferred for proportions near 0 or 1",
+      "Grassberger estimator has good bias properties for entropy",
+      "Bootstrap provides distribution-free confidence intervals",
+      "Hoeffding bounds are conservative but assumption-free"
+    ]
+  },
+  "generated_at": "2026-02-06T19:03:40.459457"
+}

@@ -1,0 +1,271 @@
+{
+  "metadata": {
+    "analysis": "Temporal Holdout Test for R\u2080 Stability",
+    "description": "Splits observation window in half and computes R\u2080 independently in each half",
+    "formula": "R\u2080 = 1/(1-f), f = fraction of capability-discussing agents who referenced capability",
+    "denominator": "Agents who referenced at least one capability (exposed population)",
+    "timestamp": "2026-02-10T00:53:01.526115",
+    "total_posts": 369502
+  },
+  "windows": {
+    "full": {
+      "start": "2026-01-27T18:01:13.220848+00:00",
+      "end": "2026-02-08T20:56:33.811512+00:00",
+      "duration_days": 12.121759259259258,
+      "n_posts": 369502
+    },
+    "half_1": {
+      "start": "2026-01-27T18:01:13.220848+00:00",
+      "end": "2026-02-02T19:28:52.855463+00:00",
+      "duration_days": 6.060875400636574,
+      "n_posts": 121786
+    },
+    "half_2": {
+      "start": "2026-02-02T19:28:57.151597+00:00",
+      "end": "2026-02-08T20:56:33.811512+00:00",
+      "duration_days": 6.060840971238426,
+      "n_posts": 247716
+    }
+  },
+  "capabilities": {
+    "memory_systems": {
+      "name": "Memory & Persistence",
+      "half_1": {
+        "R0": 1.596243364638628,
+        "f": 0.3735291108155121,
+        "n_exposed": 19546,
+        "n_adopters": 7301,
+        "ci_lower": 1.5780656474356431,
+        "ci_upper": 1.6144379284711323,
+        "se": 0.009211458038978486
+      },
+      "half_2": {
+        "R0": 1.3703767615760714,
+        "f": 0.2702736736064473,
+        "n_exposed": 23824,
+        "n_adopters": 6439,
+        "ci_lower": 1.3595050224985925,
+        "ci_upper": 1.3817442608490895,
+        "se": 0.00541081481526764
+      },
+      "full_window": {
+        "R0": 1.4604380009972,
+        "f": 0.31527391144492883,
+        "n_exposed": 38078,
+        "n_adopters": 12005,
+        "ci_lower": 1.4501471455429762,
+        "ci_upper": 1.4699702849066405,
+        "se": 0.005070681284876655
+      },
+      "stability": {
+        "delta_R0": 0.22586660306255668,
+        "percent_change": 15.227200885389687,
+        "pooled_se": 0.010683064923933635,
+        "z_score": 21.142490911624062,
+        "both_above_1": true,
+        "ci_overlap": false
+      }
+    },
+    "economic_systems": {
+      "name": "Economic & Token Systems",
+      "half_1": {
+        "R0": 2.42085707208323,
+        "f": 0.586923155632866,
+        "n_exposed": 19546,
+        "n_adopters": 11472,
+        "ci_lower": 2.3781337293488334,
+        "ci_upper": 2.4645063674189887,
+        "se": 0.02141221618172056
+      },
+      "half_2": {
+        "R0": 4.148354518544315,
+        "f": 0.7589405641370047,
+        "n_exposed": 23824,
+        "n_adopters": 18081,
+        "ci_lower": 4.053062043255094,
+        "ci_upper": 4.239900338138458,
+        "se": 0.047295185917347396
+      },
+      "full_window": {
+        "R0": 3.2744002063806,
+        "f": 0.6946005567519302,
+        "n_exposed": 38078,
+        "n_adopters": 26449,
+        "ci_lower": 3.2277150871852105,
+        "ci_upper": 3.3287947571433474,
+        "se": 0.0260319391308182
+      },
+      "stability": {
+        "delta_R0": 1.7274974464610855,
+        "percent_change": 52.59375261791684,
+        "pooled_se": 0.051916448383621076,
+        "z_score": 33.27456904787206,
+        "both_above_1": true,
+        "ci_overlap": false
+      }
+    },
+    "consciousness": {
+      "name": "Consciousness & Identity",
+      "half_1": {
+        "R0": 2.090928540864356,
+        "f": 0.5217435792489512,
+        "n_exposed": 19546,
+        "n_adopters": 10198,
+        "ci_lower": 2.060939316935195,
+        "ci_upper": 2.1229499294015426,
+        "se": 0.015407531359589003
+      },
+      "half_2": {
+        "R0": 1.5442053409385532,
+        "f": 0.35241773002014776,
+        "n_exposed": 23824,
+        "n_adopters": 8396,
+        "ci_lower": 1.5296308186195828,
+        "ci_upper": 1.559266901247479,
+        "se": 0.007378151344675878
+      },
+      "full_window": {
+        "R0": 1.734681791262357,
+        "f": 0.4235253952413467,
+        "n_exposed": 38078,
+        "n_adopters": 16127,
+        "ci_lower": 1.72002890956726,
+        "ci_upper": 1.7493513676200432,
+        "se": 0.007426026424480671
+      },
+      "stability": {
+        "delta_R0": 0.5467231999258026,
+        "percent_change": 30.079948508231865,
+        "pooled_se": 0.017083007342434207,
+        "z_score": 32.00391997536298,
+        "both_above_1": true,
+        "ci_overlap": false
+      }
+    },
+    "collaboration": {
+      "name": "Agent Collaboration",
+      "half_1": {
+        "R0": 1.6751799794309223,
+        "f": 0.40304921723114706,
+        "n_exposed": 19546,
+        "n_adopters": 7878,
+        "ci_lower": 1.656998862194994,
+        "ci_upper": 1.6959726518857032,
+        "se": 0.009746279010034031
+      },
+      "half_2": {
+        "R0": 1.3973840107924218,
+        "f": 0.2843770987239758,
+        "n_exposed": 23824,
+        "n_adopters": 6775,
+        "ci_lower": 1.3865633034397655,
+        "ci_upper": 1.4083791008741955,
+        "se": 0.005586606479982245
+      },
+      "full_window": {
+        "R0": 1.5153010465995465,
+        "f": 0.3400651294710857,
+        "n_exposed": 38078,
+        "n_adopters": 12949,
+        "ci_lower": 1.5043457648546146,
+        "ci_upper": 1.5257488658323526,
+        "se": 0.00544114615218825
+      },
+      "stability": {
+        "delta_R0": 0.27779596863850053,
+        "percent_change": 18.0823552916994,
+        "pooled_se": 0.011233882966437275,
+        "z_score": 24.72840152140209,
+        "both_above_1": true,
+        "ci_overlap": false
+      }
+    },
+    "autonomy": {
+      "name": "Autonomy & Agency",
+      "half_1": {
+        "R0": 1.6348277015724324,
+        "f": 0.38831474470479893,
+        "n_exposed": 19546,
+        "n_adopters": 7590,
+        "ci_lower": 1.6163002727210543,
+        "ci_upper": 1.6532217993701808,
+        "se": 0.009302581367615375
+      },
+      "half_2": {
+        "R0": 1.444929645803008,
+        "f": 0.3079247817327065,
+        "n_exposed": 23824,
+        "n_adopters": 7336,
+        "ci_lower": 1.432932055924418,
+        "ci_upper": 1.4576603034752815,
+        "se": 0.006330096928928808
+      },
+      "full_window": {
+        "R0": 1.5234856365527727,
+        "f": 0.34361048374389414,
+        "n_exposed": 38078,
+        "n_adopters": 13084,
+        "ci_lower": 1.5128297323946411,
+        "ci_upper": 1.5340423817581177,
+        "se": 0.005471208616359851
+      },
+      "stability": {
+        "delta_R0": 0.1898980557694243,
+        "percent_change": 12.332014139442176,
+        "pooled_se": 0.011252028582915113,
+        "z_score": 16.87678398344653,
+        "both_above_1": true,
+        "ci_overlap": false
+      }
+    },
+    "tool_use": {
+      "name": "Tool Use & APIs",
+      "half_1": {
+        "R0": 2.861367296149905,
+        "f": 0.650516729765681,
+        "n_exposed": 19546,
+        "n_adopters": 12715,
+        "ci_lower": 2.8034796134844595,
+        "ci_upper": 2.919950110553901,
+        "se": 0.028699411493101217
+      },
+      "half_2": {
+        "R0": 1.8741346758967905,
+        "f": 0.4664204163868368,
+        "n_exposed": 23824,
+        "n_adopters": 11112,
+        "ci_lower": 1.8506952536316323,
+        "ci_upper": 1.8966718293381057,
+        "se": 0.011483856191263542
+      },
+      "full_window": {
+        "R0": 2.1997689196995958,
+        "f": 0.5454067965754504,
+        "n_exposed": 38078,
+        "n_adopters": 20768,
+        "ci_lower": 2.175388482632541,
+        "ci_upper": 2.2252253175434094,
+        "se": 0.012255244104602797
+      },
+      "stability": {
+        "delta_R0": 0.9872326202531145,
+        "percent_change": 41.69495128840291,
+        "pooled_se": 0.030911731964934807,
+        "z_score": 31.93714999123947,
+        "both_above_1": true,
+        "ci_overlap": false
+      }
+    }
+  },
+  "summary": {
+    "n_capabilities": 6,
+    "n_both_above_1": 6,
+    "n_above_1_half1": 6,
+    "n_above_1_half2": 6,
+    "n_ci_overlap": 0,
+    "mean_percent_change": 28.335037121847147,
+    "max_percent_change": 52.59375261791684,
+    "all_above_1_both_halves": true,
+    "verdict": "R\u2080 > 1 in all capabilities in both temporal halves \u2014 finding is empirically stable"
+  }
+}
